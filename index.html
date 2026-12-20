@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spiroweb – Fillo Këtu | Lajme, Radio, TV Shqip, Moti, Mediat Shqiptare</title>
+  <meta name="description" content="Spiroweb – portali shqiptar për informacion dhe argëtim: lajme të fundit, radio live, TV shqip, moti, lidhje të dobishme dhe mediat shqiptare. Pa reklama." />
+  <meta name="keywords" content="Spiroweb, lajme shqip, radio shqip, TV shqip live, moti në Kosovë, moti në Shqipëri, mediat shqiptare, Kosova, Shqipëria, Maqedonia" />
+  <meta property="og:title" content="Spiroweb – Fillo Këtu" />
+  <meta property="og:description" content="Lajme, radio live, TV shqip, moti dhe mediat shqiptare – të gjitha në një vend, pa reklama." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/spiroweb-og.png" />
+  <meta property="og:site_name" content="Spiroweb" />
+  <meta name="theme-color" content="#090c12" />
+
+  <link rel="icon" href="images/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="images/spiroweb-mark.svg" />
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+
+  <!-- Schriften wie im Silvester-Design – lokal gehostet (keine Anfrage an Google) -->
+  <link rel="preload" href="fonts/space-grotesk-normal-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="fonts/fonts.css" />
+
+  <!-- Design-Basis: style.css aus dem Ordner "silvester" + Portal-Erweiterung -->
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="portal.css" />
+</head>
+<body class="min-h-screen bg-charcoal selection:bg-gold selection:text-charcoal">
+
+  <a class="skip-link" href="#lajme">Kalo te lajmet</a>
+
+  <!-- Header (Silvester-Design) -->
+  <header id="main-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-transparent py-6">
+    <div class="max-w-7xl mx-auto px-4 flex justify-between items-center">
+      <button id="logo-home" type="button" class="logo-button" aria-label="Spiroweb – kthehu në fillim">
+        <span class="logo-chip">
+          <span class="brand">
+            <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="sw-grad-h" x1="8" y1="6" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+                  <stop offset="0" stop-color="#7dd3fc"/><stop offset=".55" stop-color="#67e8f9"/><stop offset="1" stop-color="#a78bfa"/>
+                </linearGradient>
+                <radialGradient id="sw-bg-h" cx=".28" cy=".18" r="1">
+                  <stop offset="0" stop-color="#172235"/><stop offset="1" stop-color="#080b11"/>
+                </radialGradient>
+              </defs>
+              <rect x="2" y="2" width="60" height="60" rx="18" fill="url(#sw-bg-h)" stroke="url(#sw-grad-h)" stroke-opacity=".55" stroke-width="2"/>
+              <path d="M32 32c0-4 3.2-7.2 7.2-7.2 5.6 0 10.2 4.6 10.2 10.2 0 7.2-5.9 13-13 13-9 0-16.3-7.3-16.3-16.3C20.1 22 28.3 13.5 38.7 13.5" fill="none" stroke="url(#sw-grad-h)" stroke-width="4.4" stroke-linecap="round"/>
+              <circle cx="38.7" cy="13.5" r="4" fill="#67e8f9"/>
+            </svg>
+            <span class="brand-word">
+              <span class="brand-name"><b>Spiro</b><em>web</em></span>
+              <small>Fillo këtu.</small>
+            </span>
+          </span>
+        </span>
+      </button>
+
+      <nav class="nav-main" aria-label="Navigimi kryesor">
+        <a href="#lajme" class="nav-link">Lajme</a>
+        <a href="#rubrikat" class="nav-link">Rubrikat</a>
+        <a href="#tv" class="nav-link">TV Live</a>
+        <a href="#moti" class="nav-link">Moti</a>
+        <a href="#mediat" class="nav-link">Mediat</a>
+        <a href="#lidhje" class="nav-link">Lidhje</a>
+        <a href="#radio" class="nav-cta">Radio Live</a>
+      </nav>
+
+      <button id="menu-toggle" class="menu-toggle" aria-label="Hap menunë" aria-controls="mobile-menu" aria-expanded="false">
+        <svg id="icon-menu" class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+        <svg id="icon-close" class="icon is-hidden" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="site-mobile-menu" aria-hidden="true">
+      <a href="#lajme" class="nav-mobile">Lajme</a>
+      <a href="#rubrikat" class="nav-mobile">Rubrikat</a>
+      <a href="#radio" class="nav-mobile">Radio Live</a>
+      <a href="#tv" class="nav-mobile">TV Live</a>
+      <a href="#moti" class="nav-mobile">Moti</a>
+      <a href="#vegla" class="nav-mobile">Fjalori &amp; Lojra</a>
+      <a href="#lidhje" class="nav-mobile">Lidhje të rekomanduara</a>
+      <a href="#mediat" class="nav-mobile">Mediat Shqiptare</a>
+      <p class="mobile-menu-note">Pa reklama · Pa gjurmues · Fillo këtu.</p>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Countdown (Silvester-Design) -->
+    <section class="newyear-countdown" aria-label="Numërimi mbrapsht për Vitin e Ri">
+      <div class="countdown-inner">
+        <div class="countdown-copy">
+          <span class="countdown-kicker"><i></i> NUMËRIMI · <span data-countdown-year>2027</span></span>
+          <h2><em>deri në 2027 kanë mbetur vetëm edhe</em></h2>
+          <p>Gëzuar festat dhe një fillim të mbarë – nga Spiroweb për ju.</p>
+        </div>
+        <div class="countdown-units" aria-live="off">
+          <div><b id="countdown-days">--</b><span>DITË</span></div>
+          <div><b id="countdown-hours">--</b><span>ORË</span></div>
+          <div><b id="countdown-minutes">--</b><span>MINUTA</span></div>
+          <div><b id="countdown-seconds">--</b><span>SEKONDA</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hero (Silvester-Design, Partikelfeld) -->
+    <section class="ember-hero relative overflow-hidden flex items-center" aria-label="Spiroweb – portali shqiptar">
+      <div class="hero-backdrop" aria-hidden="true">
+        <div class="ember-orb"></div>
+        <canvas id="ember-field" class="ember-field" aria-hidden="true"></canvas>
+        <div class="hero-shade"></div>
+        <div id="ember-pulse" class="ember-pulse"></div>
+      </div>
+      <div class="hero-layout">
+        <div class="hero-copy">
+          <div class="hero-kicker"><span class="signal-dot"></span> PORTAL SHQIPTAR · FILLO KËTU <span class="kicker-rule"></span> SPIROWEB</div>
+          <h1>Gjithçka shqip.<br/><span>Në një vend.</span></h1>
+          <p>Lajme të fundit, radio live, TV shqip, moti dhe mediat shqiptare – të pastra, të shpejta dhe pa asnjë reklamë.</p>
+          <div class="hero-actions">
+            <a href="#lajme" class="hero-cta">Lajmet e fundit <span aria-hidden="true">↗</span></a>
+            <a href="#radio" class="hero-cta ghost">Dëgjo Radio <span aria-hidden="true">▶</span></a>
+          </div>
+          <div class="hero-footnote"><span>01</span> LAJME <i></i> RADIO <i></i> TV <i></i> MOTI <i></i> MEDIAT</div>
+        </div>
+
+        <aside class="studio-panel" aria-label="Spiroweb Live përmbledhje">
+          <div class="panel-topline"><span><b class="signal-dot"></b> SPIROWEB · LIVE</span><span>SW / 01</span></div>
+          <div class="panel-heading">
+            <span class="panel-eyebrow">FILLO KËTU</span>
+            <h2>Spiroweb.<br/><em>Gjithmonë pranë.</em></h2>
+          </div>
+          <div class="panel-services">
+            <div><span>01</span><b>Lajme</b><i>Në kohë reale</i></div>
+            <div><span>02</span><b>Radio Live</b><i><span data-radio-count>77</span> stacione</i></div>
+            <div><span>03</span><b>TV Shqip</b><i><span data-tv-count>17</span> kanale</i></div>
+          </div>
+          <a href="#lajme" class="panel-footer"><span>FILLO KËTU</span><span class="panel-arrow">↗</span></a>
+        </aside>
+      </div>
+      <div class="field-dock" aria-label="Formacioni i grimcave">
+        <span>FORMACIONI</span>
+        <button type="button" data-field-mode="0" aria-pressed="true">Sferë</button>
+        <button type="button" data-field-mode="1" aria-pressed="false">Nebula</button>
+        <button type="button" data-field-mode="2" aria-pressed="false">Spiral</button>
+        <button type="button" data-field-mode="3" aria-pressed="false">Valë</button>
+        <i class="field-live"><b></b> GPU · LIVE</i>
+      </div>
+    </section>
+
+    <!-- 01 · Lajmet / Top-News -->
+    <section id="lajme" class="portal-section services-section">
+      <div class="portal-inner">
+        <header class="portal-head">
+          <p class="section-index">01 / LAJME</p>
+          <h2 class="portal-title">Në <span class="portal-accent">fokus</span></h2>
+          <p class="portal-sub">Titujt më të fundit nga mediat shqiptare – të përditësuar, pa reklama dhe pa ndërhyrje.</p>
+        </header>
+
+        <div class="news-ticker" aria-label="Titujt më të fundit">
+          <span class="ticker-label"><b></b> TANI</span>
+          <div class="ticker-viewport"><div class="ticker-track" id="news-ticker-track"></div></div>
+        </div>
+
+        <div id="news-lead" class="news-lead-wrap"></div>
+        <div id="news-grid" class="news-grid"></div>
+        <div id="news-more" class="news-more"></div>
+        <p class="data-note" id="news-updated"></p>
+      </div>
+    </section>
+
+    <!-- 02 · Lajmet e fundit sipas rubrikave -->
+    <section id="rubrikat" class="portal-section portal-section--alt">
+      <div class="portal-inner">
+        <header class="portal-head">
+          <p class="section-index">02 / RUBRIKAT</p>
+          <h2 class="portal-title">Lajmet <span class="portal-accent">e fundit</span></h2>
+          <p class="portal-sub">Kosovë, Shqipëri, Maqedoni, diasporë, showbiz, sport dhe teknologji – drejtpërdrejt nga burimet origjinale.</p>
+        </header>
+
+        <div class="tab-row" role="tablist" aria-label="Rubrikat e lajmeve" id="category-tabs"></div>
+        <div id="category-panels" class="category-panels"></div>
+      </div>
+    </section>
+
+    <!-- 03 · Radio Live -->
+    <section id="radio" class="portal-section">
+      <div class="portal-inner">
+        <header class="portal-head">
+          <p class="section-index">03 / RADIO LIVE</p>
+          <h2 class="portal-title">Radio <span class="portal-accent">Shqip</span></h2>
+          <p class="portal-sub">Dëgjo stacionet shqiptare direkt në shfletues. Kërko, rendit sipas dëshirës dhe luaj – pa pop-up dhe pa reklama.</p>
+        </header>
+
+        <div class="radio-layout">
+          <div class="panel-card radio-browser">
+            <div class="radio-toolbar">
+              <div class="sort-group" role="group" aria-label="Renditja e stacioneve">
+                <button type="button" class="sort-btn is-active" data-sort="default">Të parazgjedhur</button>
+                <button type="button" class="sort-btn" data-sort="name">Sipas alfabetit</button>
+                <button type="button" class="sort-btn" data-sort="listenings">Më të dëgjuarat</button>
+              </div>
+              <label class="radio-search">
+                <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <input type="search" id="radio-search" placeholder="Kërko radiot…" autocomplete="off" aria-label="Kërko radiot" />
+              </label>
+            </div>
+            <div id="radio-list" class="radio-list" role="group" aria-label="Lista e radiove"></div>
+            <p class="data-note" id="radio-count"></p>
+          </div>
+
+          <aside class="panel-card radio-player" id="radio-player" aria-label="Radio lojtari">
+            <div class="radio-now">
+              <div class="radio-cover" id="radio-cover">
+                <span>LIVE</span>
+              </div>
+              <div class="radio-meta">
+                <p class="radio-eyebrow">RADIO LIVE</p>
+                <h3 id="station-name">Zgjidh një stacion</h3>
+                <p class="radio-loc" id="station-location">77 stacione shqiptare presin ty</p>
+              </div>
+            </div>
+
+            <div class="radio-controls">
+              <button type="button" id="radio-toggle" class="play-btn" aria-label="Luaj stacionin" disabled>
+                <svg id="icon-play" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 21 12 7 20 7 4"/></svg>
+                <svg id="icon-pause" class="is-hidden" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>
+              </button>
+              <div class="volume-wrap">
+                <button type="button" id="volume-mute" class="icon-btn" aria-label="Fik volum-in" title="Volumi">
+                  <svg id="icon-vol-on" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                  <svg id="icon-vol-off" class="is-hidden" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="22" y1="9" x2="16" y2="15"/><line x1="16" y1="9" x2="22" y2="15"/></svg>
+                </button>
+                <input type="range" id="volume-slider" min="0" max="100" value="70" aria-label="Volumi" />
+              </div>
+            </div>
+
+            <div class="radio-status" id="radio-status" role="status">Zgjidh një radio nga lista për të filluar.</div>
+
+            <dl class="radio-facts">
+              <div><dt>Vendndodhja</dt><dd id="station-place">—</dd></div>
+              <div><dt>Dëgjime</dt><dd id="station-listenings">—</dd></div>
+              <div><dt>Faqja</dt><dd id="station-site">—</dd></div>
+            </dl>
+
+            <div class="radio-share">
+              <a id="share-facebook" class="share-link" href="https://www.facebook.com/sharer/sharer.php?u=" target="_blank" rel="noopener noreferrer">Shpërndaje në Facebook</a>
+              <a id="share-x" class="share-link" href="https://twitter.com/intent/tweet" target="_blank" rel="noopener noreferrer">Shpërndaje në X</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 · TV Live -->
+    <section id="tv" class="portal-section portal-section--alt">
+      <div class="portal-inner">
+        <header class="portal-head">
+          <p class="section-index">04 / TV LIVE</p>
+          <h2 class="portal-title">TV Shqip <span class="portal-accent">Live</span></h2>
+          <p class="portal-sub">Kanalet kryesore shqiptare nga Kosova, Shqipëria dhe Maqedonia. Kliko një kanal dhe ndiq transmetimin në faqen zyrtare.</p>
+        </header>
+        <div id="tv-grid" class="tv-grid"></div>
+      </div>
+    </section>
+
+    <!-- 05 · Moti -->
+    <section id="moti" class="portal-section">
+      <div class="portal-inner">
+        <header class="portal-head">
+          <p class="section-index">05 / MOTI</p>
+          <h2 class="portal-title">Moti <span class="portal-accent">sot</span></h2>
+          <p class="portal-sub">Parashikimi aktual dhe 5-ditor për qytetet kryesore të Kosovës, Shqipërisë dhe Maqedonisë.</p>
+        </header>
+
+        <div class="weather-toolbar">
+          <div class="pill-tabs" id="weather-countries" role="tablist" aria-label="Shteti"></div>
+          <label class="select-wrap">
+            <span>Qyteti</span>
+            <select id="weather-city" aria-label="Zgjidh qytetin"></select>
+          </label>
+        </div>
+
+        <div id="weather-panel" class="weather-panel" aria-live="polite">
+          <p class="loading-line">Duke ngarkuar motin…</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 · Fjalori & Lojra -->
+    <section id="vegla" class="portal-section portal-section--alt">
+      <div class="portal-inner">
+        <header class="portal-head">
+          <p class="section-index">06 / VEGLA</p>
+          <h2 class="portal-title">Fjalori &amp; <span class="portal-accent">Lojra</span></h2>
+          <p class="portal-sub">Përkthe shpejt nga çdo gjuhë në shqip dhe argëtohu me lojrat e preferuara.</p>
+        </header>
+
+        <div class="tools-layout">
+          <form class="panel-card tool-card" id="fjalori-form" novalidate>
+            <h3 class="panel-subtitle">Fjalori</h3>
+            <p class="tool-desc">Shkruaj një tekst, zgjidh gjuhët dhe vazhdo te Google Translate.</p>
+            <div class="trans-grid">
+              <label>Nga
+                <select id="lang1" name="lang1">
+                  <option value="auto" selected>Gjuhë e huaj</option>
+                  <option value="en">Anglisht</option>
+                  <option value="de">Gjermanisht</option>
+                  <option value="fr">Frëngjisht</option>
+                  <option value="it">Italisht</option>
+                  <option value="es">Spanjollisht</option>
+                  <option value="nl">Holandisht</option>
+                  <option value="sv">Suedisht</option>
+                  <option value="ja">Japonisht</option>
+                  <option value="zh-CN">Kinezisht</option>
+                  <option value="sq">Shqip</option>
+                </select>
+              </label>
+              <label>Në
+                <select id="lang2" name="lang2">
+                  <option value="sq" selected>Shqip</option>
+                  <option value="en">Anglisht</option>
+                  <option value="de">Gjermanisht</option>
+                  <option value="fr">Frëngjisht</option>
+                  <option value="it">Italisht</option>
+                  <option value="es">Spanjollisht</option>
+                  <option value="nl">Holandisht</option>
+                  <option value="sv">Suedisht</option>
+                  <option value="ja">Japonisht</option>
+                  <option value="zh-CN">Kinezisht</option>
+                </select>
+              </label>
+            </div>
+            <label class="sr-only" for="text">Teksti për përkthim</label>
+            <textarea id="text" name="text" rows="4" placeholder="Shkruaj tekstin këtu…"></textarea>
+            <button type="submit" id="submit" class="solid-btn" disabled>Përkthe <span aria-hidden="true">↗</span></button>
+            <p class="tool-hint">Hapet në një skedë të re · Google Translate</p>
+          </form>
+
+          <div class="panel-card tool-card">
+            <h3 class="panel-subtitle">Lojra Shqip Online</h3>
+            <p class="tool-desc">Logjikë, aksion dhe sport – pa instalim, direkt në shfletues.</p>
+            <div id="games-grid" class="games-grid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 · Lidhje të rekomanduara -->
+    <section id="lidhje" class="portal-section">
+      <div class="portal-inner">
+        <header class="portal-head">
+          <p class="section-index">07 / LIDHJE</p>
+          <h2 class="portal-title">Lidhje të <span class="portal-accent">rekomanduara</span></h2>
+          <p class="portal-sub">Muzikë, sport, programe, udhëtime, banka, universitete dhe faqe të dobishme – të zgjedhura me kujdes.</p>
+        </header>
+        <div id="links-grid" class="links-grid"></div>
+      </div>
+    </section>
+
+    <!-- 08 · Mediat Shqiptare -->
+    <section id="mediat" class="portal-section portal-section--alt">
+      <div class="portal-inner">
+        <header class="portal-head">
+          <p class="section-index">08 / MEDIAT</p>
+          <h2 class="portal-title">Mediat <span class="portal-accent">Shqiptare</span></h2>
+          <p class="portal-sub">Gazetat, portalet, televizionet dhe radiot kryesore shqiptare – të gjitha në një vend.</p>
+        </header>
+        <ul class="media-grid" id="media-grid">
+          <li><a href="https://www.telegrafi.com/" target="_blank" rel="noopener noreferrer">Telegrafi</a></li>
+          <li><a href="https://gazetaexpress.com/" target="_blank" rel="noopener noreferrer">Gazeta Express</a></li>
+          <li><a href="https://kosovapress.com" target="_blank" rel="noopener noreferrer">KosovaPress</a></li>
+          <li><a href="https://kallxo.com/" target="_blank" rel="noopener noreferrer">Kallxo.com</a></li>
+          <li><a href="https://www.koha.net/" target="_blank" rel="noopener noreferrer">Koha</a></li>
+          <li><a href="https://reporteri.net/" target="_blank" rel="noopener noreferrer">Reporteri</a></li>
+          <li><a href="https://ekonomiaonline.com" target="_blank" rel="noopener noreferrer">Ekonomia Online</a></li>
+          <li><a href="https://sinjali.com/" target="_blank" rel="noopener noreferrer">Gazeta Sinjali</a></li>
+          <li><a href="https://indeksonline.net" target="_blank" rel="noopener noreferrer">IndeksOnline</a></li>
+          <li><a href="https://nacionale.com/" target="_blank" rel="noopener noreferrer">Nacionale</a></li>
+          <li><a href="https://insajderi.org/" target="_blank" rel="noopener noreferrer">Insajderi</a></li>
+          <li><a href="https://www.dukagjini.com/" target="_blank" rel="noopener noreferrer">Dukagjini</a></li>
+          <li><a href="https://www.evropaelire.org/" target="_blank" rel="noopener noreferrer">Radio Evropa e Lirë</a></li>
+          <li><a href="https://www.dw.com/sq/fokus/s-10250" target="_blank" rel="noopener noreferrer">DW</a></li>
+          <li><a href="https://www.rtklive.com/sq/index.php" target="_blank" rel="noopener noreferrer">RTK</a></li>
+          <li><a href="https://rtv21.tv" target="_blank" rel="noopener noreferrer">RTV 21</a></li>
+          <li><a href="https://teve1.info/" target="_blank" rel="noopener noreferrer">Tëvë1</a></li>
+          <li><a href="https://atvlive.tv/lajme/" target="_blank" rel="noopener noreferrer">ATV</a></li>
+          <li><a href="https://klankosova.tv" target="_blank" rel="noopener noreferrer">Klan Kosova</a></li>
+          <li><a href="https://kosovanews.net/" target="_blank" rel="noopener noreferrer">Kosova News</a></li>
+          <li><a href="https://frontonline.net/" target="_blank" rel="noopener noreferrer">Front Online</a></li>
+          <li><a href="https://gazeta10.com/rubrika/lajme/" target="_blank" rel="noopener noreferrer">Gazeta 10</a></li>
+          <li><a href="https://www.gazetablic.com/" target="_blank" rel="noopener noreferrer">Gazeta Blic</a></li>
+          <li><a href="https://www.epokaere.com/" target="_blank" rel="noopener noreferrer">Epoka e re</a></li>
+          <li><a href="https://www.albinfo.ch/" target="_blank" rel="noopener noreferrer">Albinfo.ch</a></li>
+          <li><a href="https://alsat.mk" target="_blank" rel="noopener noreferrer">Alsat-M</a></li>
+          <li><a href="https://www.tv21.tv" target="_blank" rel="noopener noreferrer">TV21 Maqedoni</a></li>
+          <li><a href="http://www.tvkoha.tv/" target="_blank" rel="noopener noreferrer">TV Koha</a></li>
+          <li><a href="https://lajmpress.org" target="_blank" rel="noopener noreferrer">LajmPress</a></li>
+          <li><a href="https://ina-online.net" target="_blank" rel="noopener noreferrer">INA</a></li>
+          <li><a href="https://shenja.tv" target="_blank" rel="noopener noreferrer">TV Shenja</a></li>
+          <li><a href="https://lajmi.net" target="_blank" rel="noopener noreferrer">Lajmi.net</a></li>
+          <li><a href="https://shqip.com" target="_blank" rel="noopener noreferrer">Shqip.com</a></li>
+          <li><a href="http://www.botapress.info/" target="_blank" rel="noopener noreferrer">BotaPress</a></li>
+          <li><a href="https://www.kosova-sot.info" target="_blank" rel="noopener noreferrer">Kosova Sot</a></li>
+          <li><a href="https://zeri.info" target="_blank" rel="noopener noreferrer">Zëri</a></li>
+          <li><a href="https://balkanweb.com" target="_blank" rel="noopener noreferrer">BalkanWeb</a></li>
+          <li><a href="https://top-channel.tv" target="_blank" rel="noopener noreferrer">Top Channel</a></li>
+          <li><a href="https://www.tvklan.al" target="_blank" rel="noopener noreferrer">TV Klan</a></li>
+          <li><a href="https://www.vizionplus.tv/" target="_blank" rel="noopener noreferrer">Vizion Plus</a></li>
+          <li><a href="https://www.oranews.tv" target="_blank" rel="noopener noreferrer">Ora News</a></li>
+          <li><a href="https://abcnews.al" target="_blank" rel="noopener noreferrer">ABC News</a></li>
+          <li><a href="https://shqiptarja.com" target="_blank" rel="noopener noreferrer">Shqiptarja</a></li>
+          <li><a href="https://www.gazeta-shqip.com" target="_blank" rel="noopener noreferrer">Gazeta Shqip</a></li>
+          <li><a href="https://shekulli.com.al" target="_blank" rel="noopener noreferrer">Shekulli</a></li>
+          <li><a href="http://www.panorama.com.al" target="_blank" rel="noopener noreferrer">Panorama</a></li>
+          <li><a href="http://www.gsh.al/" target="_blank" rel="noopener noreferrer">Gazeta Shqipëtare</a></li>
+          <li><a href="https://noa.al/" target="_blank" rel="noopener noreferrer">NOA</a></li>
+          <li><a href="https://a2news.com/" target="_blank" rel="noopener noreferrer">A2 CNN</a></li>
+          <li><a href="https://scantv.al/" target="_blank" rel="noopener noreferrer">Scan TV</a></li>
+          <li><a href="https://www.cna.al/" target="_blank" rel="noopener noreferrer">CNA</a></li>
+          <li><a href="https://ata.gov.al" target="_blank" rel="noopener noreferrer">ATSH</a></li>
+          <li><a href="https://rtsh.al/" target="_blank" rel="noopener noreferrer">RTSH</a></li>
+          <li><a href="https://euronews.al/" target="_blank" rel="noopener noreferrer">Euronews Albania</a></li>
+          <li><a href="https://www.reporter.al/" target="_blank" rel="noopener noreferrer">Reporter.al</a></li>
+          <li><a href="https://www.syri.net/" target="_blank" rel="noopener noreferrer">Syri</a></li>
+          <li><a href="https://www.lapsi.al/" target="_blank" rel="noopener noreferrer">Lapsi.al</a></li>
+          <li><a href="https://kohajone.com" target="_blank" rel="noopener noreferrer">Koha Jone</a></li>
+          <li><a href="https://www.gazetatema.net" target="_blank" rel="noopener noreferrer">Gazeta Tema</a></li>
+          <li><a href="http://telegraf.al/" target="_blank" rel="noopener noreferrer">Gazeta Telegraf</a></li>
+          <li><a href="https://www.kosovarja-ks.com" target="_blank" rel="noopener noreferrer">Kosovarja</a></li>
+          <li><a href="https://privebruto.com/" target="_blank" rel="noopener noreferrer">Prive</a></li>
+          <li><a href="https://www.anabelmagazine.com/" target="_blank" rel="noopener noreferrer">Anabel</a></li>
+          <li><a href="https://www.revistawho.com" target="_blank" rel="noopener noreferrer">Revista Who</a></li>
+          <li><a href="https://monitor.al" target="_blank" rel="noopener noreferrer">Revista Monitor</a></li>
+          <li><a href="https://albeu.com" target="_blank" rel="noopener noreferrer">Albeu</a></li>
+          <li><a href="https://topsporti.com" target="_blank" rel="noopener noreferrer">Top Sporti</a></li>
+          <li><a href="https://telesport.al" target="_blank" rel="noopener noreferrer">Tele Sport</a></li>
+          <li><a href="http://www.pcworld.al/" target="_blank" rel="noopener noreferrer">PCWorld Albanian</a></li>
+          <li><a href="https://prishtinainsight.com/" target="_blank" rel="noopener noreferrer">Prishtina Insight (EN)</a></li>
+          <li class="media-extra" hidden><a href="https://www.kosovalive.org/" target="_blank" rel="noopener noreferrer">Kosova Live 360</a></li>
+          <li class="media-extra" hidden><a href="https://www.radiokosovaelire.com/" target="_blank" rel="noopener noreferrer">Kosova e Lirë</a></li>
+          <li class="media-extra" hidden><a href="https://gazetamapo.al" target="_blank" rel="noopener noreferrer">Mapo Online</a></li>
+          <li class="media-extra" hidden><a href="https://www.standard.al" target="_blank" rel="noopener noreferrer">Gazeta Standard</a></li>
+          <li class="media-extra" hidden><a href="http://nacionalalbania.al/" target="_blank" rel="noopener noreferrer">Nacional Albania</a></li>
+          <li class="media-extra" hidden><a href="https://www.sot.com.al/" target="_blank" rel="noopener noreferrer">Gazeta Sot</a></li>
+        </ul>
+        <div class="media-more-wrap">
+          <button type="button" id="media-more" class="outline-btn" aria-expanded="false" aria-controls="media-grid">më shumë <span aria-hidden="true">＋</span></button>
+          <span class="media-count" id="media-count"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (Silvester-Design) -->
+  <footer class="site-footer">
+    <div class="portal-inner">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Partnerët</h4>
+          <ul>
+            <li><a href="https://www.evropaelire.org/" target="_blank" rel="noopener">Radio Evropa e Lirë</a></li>
+            <li><a href="https://www.kallxo.com/" target="_blank" rel="noopener">Kallxo</a></li>
+            <li><a href="https://www.albinfo.ch/" target="_blank" rel="noopener">Albinfo.ch</a></li>
+            <li><a href="https://www.gazetaexpress.com/" target="_blank" rel="noopener">Gazeta Express</a></li>
+            <li><a href="https://www.dw.com/sq/fokus/s-10250" target="_blank" rel="noopener">Deutsche Welle</a></li>
+            <li><a href="https://www.telegrafi.com/" target="_blank" rel="noopener">Telegrafi</a></li>
+            <li><a href="https://www.kosovarja-ks.com/" target="_blank" rel="noopener">Kosovarja</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Rubrikat</h4>
+          <ul>
+            <li><a href="#lajme">Lajme</a></li>
+            <li><a href="#rubrikat">Rubrikat e lajmeve</a></li>
+            <li><a href="#radio">Radio Live</a></li>
+            <li><a href="#tv">TV Shqip Live</a></li>
+            <li><a href="#moti">Moti</a></li>
+            <li><a href="#mediat">Mediat Shqiptare</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-about">
+          <span class="brand brand--footer">
+            <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="sw-grad-f" x1="8" y1="6" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+                  <stop offset="0" stop-color="#7dd3fc"/><stop offset=".55" stop-color="#67e8f9"/><stop offset="1" stop-color="#a78bfa"/>
+                </linearGradient>
+                <radialGradient id="sw-bg-f" cx=".28" cy=".18" r="1">
+                  <stop offset="0" stop-color="#172235"/><stop offset="1" stop-color="#080b11"/>
+                </radialGradient>
+              </defs>
+              <rect x="2" y="2" width="60" height="60" rx="18" fill="url(#sw-bg-f)" stroke="url(#sw-grad-f)" stroke-opacity=".55" stroke-width="2"/>
+              <path d="M32 32c0-4 3.2-7.2 7.2-7.2 5.6 0 10.2 4.6 10.2 10.2 0 7.2-5.9 13-13 13-9 0-16.3-7.3-16.3-16.3C20.1 22 28.3 13.5 38.7 13.5" fill="none" stroke="url(#sw-grad-f)" stroke-width="4.4" stroke-linecap="round"/>
+              <circle cx="38.7" cy="13.5" r="4" fill="#67e8f9"/>
+            </svg>
+            <span class="brand-word">
+              <span class="brand-name"><b>Spiro</b><em>web</em></span>
+              <small>Fillo këtu.</small>
+            </span>
+          </span>
+          <p>Spiroweb: portali shqiptar për informacion dhe argëtim – lajme, radio live, TV shqip, moti dhe mediat shqiptare në një vend.</p>
+          <p class="footer-note">Version pa reklama dhe pa gjurmues. Të gjitha lajmet, emrat dhe markat i përkasin burimeve të tyre.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Të shpejta</h4>
+          <ul>
+            <li><a href="#vegla">Fjalori &amp; Lojra</a></li>
+            <li><a href="#lidhje">Lidhje të rekomanduara</a></li>
+            <li><a href="#radio">Dëgjo Radio Live</a></li>
+            <li><a href="#lajme">Lajmet e fundit</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> Spiroweb</p>
+        <p>Fillo këtu. · Pa reklama · Pa gjurmues</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mini-Radio-Player -->
+  <div id="mini-player" class="mini-player" hidden>
+    <div class="mini-info">
+      <span class="mini-eq" aria-hidden="true"><i></i><i></i><i></i></span>
+      <div>
+        <strong id="mini-name">—</strong>
+        <span id="mini-status">Duke u luajtur</span>
+      </div>
+    </div>
+    <div class="mini-actions">
+      <button type="button" id="mini-toggle" class="mini-btn" aria-label="Luaj ose pauzë">
+        <svg id="mini-icon-play" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 21 12 7 20 7 4"/></svg>
+        <svg id="mini-icon-pause" class="is-hidden" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>
+      </button>
+      <button type="button" id="mini-close" class="mini-btn ghost" aria-label="Mbyll lojtarin">×</button>
+    </div>
+  </div>
+
+  <script src="data/site-data.js"></script>
+  <script src="data/links.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
