@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.pyc
+data/news-cache.json
+data/news-cache.json.lock
+data/news-cache.json.tmp
