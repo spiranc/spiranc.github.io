@@ -20,6 +20,7 @@ import sys
 import time
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
@@ -39,11 +40,27 @@ CTX.check_hostname = False
 CTX.verify_mode = ssl.CERT_NONE
 
 
+def _ascii_url(url):
+    """Kodiert Nicht-ASCII-Zeichen in URLs (z. B. 'ë' bei DW-Artikeln) percent-kodiert."""
+    parts = urllib.parse.urlsplit(url)
+    netloc = parts.netloc
+    try:
+        netloc.encode("ascii")
+    except UnicodeEncodeError:
+        userinfo, _, hostport = netloc.rpartition("@")
+        host, colon, port = hostport.partition(":")
+        host = host.encode("idna").decode("ascii")
+        netloc = (userinfo + "@" if userinfo else "") + host + (colon + port if colon else "")
+    path = urllib.parse.quote(parts.path, safe="/%:@!$&'()*+,;=-._~")
+    query = urllib.parse.quote(parts.query, safe="=&%/:?@!$'()*+,;[]-._~")
+    return urllib.parse.urlunsplit((parts.scheme, netloc, path, query, parts.fragment))
+
+
 def fetch(url, timeout=25, retries=2):
     last = None
     for attempt in range(retries + 1):
         try:
-            req = urllib.request.Request(url, headers={
+            req = urllib.request.Request(_ascii_url(url), headers={
                 "User-Agent": UA,
                 "Accept": "*/*",
                 "Accept-Language": "sq,en;q=0.8",
@@ -60,9 +77,9 @@ def fetch_text(url, **kw):
     return fetch(url, **kw).decode("utf-8", "ignore")
 
 
-def save_binary(url, dest, max_bytes=None):
+def save_binary(url, dest, max_bytes=None, timeout=25, retries=2):
     try:
-        data = fetch(url, timeout=25)
+        data = fetch(url, timeout=timeout, retries=retries)
     except Exception as e:  # noqa: BLE001
         print(f"   ! {url} -> {type(e).__name__}: {str(e)[:70]}")
         return False
@@ -210,6 +227,41 @@ def parse_feed_items(text, limit=None):
     return out
 
 
+def _og_image(html_text, base_url):
+    """Liest das Vorschaubild (og:image / twitter:image) aus einer Artikel-Seite."""
+    if not html_text:
+        return ""
+    patterns = (
+        r'<meta[^>]+(?:property|name)=["\'](?:og:image(?::secure_url)?|twitter:image(?::src)?)["\'][^>]+content=["\']([^"\']+)["\']',
+        r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\'](?:og:image(?::secure_url)?|twitter:image(?::src)?)["\']',
+        r'<link[^>]+rel=["\']image_src["\'][^>]+href=["\']([^"\']+)["\']',
+    )
+    for pattern in patterns:
+        m = re.search(pattern, html_text, re.I)
+        if not m:
+            continue
+        url = html_lib.unescape(m.group(1)).strip()
+        if url.startswith("//"):
+            url = "https:" + url
+        elif url.startswith("/"):
+            url = urllib.parse.urljoin(base_url, url)
+        if url.startswith("http"):
+            return url
+    return ""
+
+
+def _fetch_og_image(item):
+    if item.get("image"):
+        return
+    try:
+        html_text = fetch(item["link"], timeout=20, retries=1).decode("utf-8", "ignore")
+    except Exception:  # noqa: BLE001
+        return
+    img = _og_image(html_text, item["link"])
+    if img:
+        item["image"] = img
+
+
 def _save_news_image(url):
     if not url or not url.startswith("http"):
         return ""
@@ -220,7 +272,7 @@ def _save_news_image(url):
     name = "rss_" + hashlib.sha1(url.encode("utf-8")).hexdigest()[:14] + ext
     dest = os.path.join(ROOT, "images", "news", name)
     if not os.path.exists(dest):
-        save_binary(url, dest, 900_000)
+        save_binary(url, dest, 2_500_000, timeout=20, retries=1)
     return f"images/news/{name}" if os.path.exists(dest) else ""
 
 
@@ -274,10 +326,19 @@ def build_news():
                 break
     selected.sort(key=lambda x: x["dt"], reverse=True)
 
-    items = []
-    for it in selected:
+    # Feeds ohne Bildangabe: Vorschaubild (og:image) von der Artikel-Seite holen
+    missing = [it for it in selected if not it.get("image")]
+    if missing:
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            list(pool.map(_fetch_og_image, missing))
+        # Zweite Runde, einzeln: manche Seiten blocken parallele Anfragen
+        for it in [x for x in selected if not x.get("image")]:
+            _fetch_og_image(it)
+            time.sleep(0.4)
+
+    def build_item(it):
         dt_local = it["dt"].astimezone(LOCAL_TZ)
-        items.append({
+        return {
             "title": it["title"],
             "description": it["description"],
             "articleURI": it["link"],
@@ -288,7 +349,10 @@ def build_news():
             "image": _save_news_image(it["image"]),
             "webURI": "",
             "videoURI": "",
-        })
+        }
+
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        items = list(pool.map(build_item, selected))
     timestamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     print(f"   {len(items)} Meldungen, {sum(1 for i in items if i['image'])} Bilder")
     if items:
