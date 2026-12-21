@@ -1,0 +1,7 @@
+# Leitet die vom Frontend bevorzugte JSON-Adresse auf das PHP-Skript um,
+# damit auf Apache-Shared-Hosting kein 404 entsteht. Ohne mod_rewrite
+# greift automatisch der Fallback im JavaScript auf api/news.php.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^news\.json$ news.php [L,QSA]
+</IfModule>
