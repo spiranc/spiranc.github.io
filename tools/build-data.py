@@ -10,6 +10,8 @@ OG-Bild) wird NICHT von der Quelle geladen, sondern liegt in images/.
 
 Aufruf:  python3 tools/build-data.py
 """
+import hashlib
+import html as html_lib
 import json
 import os
 import re
@@ -18,7 +20,14 @@ import sys
 import time
 import urllib.parse
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+
+try:
+    from zoneinfo import ZoneInfo
+    LOCAL_TZ = ZoneInfo("Europe/Belgrade")
+except Exception:  # noqa: BLE001
+    LOCAL_TZ = timezone(timedelta(hours=1))
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://www.shkabaj.net"
@@ -70,10 +79,8 @@ def clean(s):
         return ""
     s = re.sub(r"<!\[CDATA\[|\]\]>", "", s)
     s = re.sub(r"<[^>]+>", "", s)
-    s = (s.replace("&amp;", "&").replace("&quot;", '"').replace("&#039;", "'")
-          .replace("&#39;", "'").replace("&lt;", "<").replace("&gt;", ">")
-          .replace("&nbsp;", " ").replace("&euml;", "ë").replace("&Euml;", "Ë")
-          .replace("&ccedil;", "ç").replace("&Ccedil;", "Ç"))
+    s = html_lib.unescape(s)
+    s = (s.replace("\xa0", " ").replace("&nbsp;", " "))
     return re.sub(r"\s+", " ", s).strip()
 
 
@@ -83,56 +90,232 @@ def xml_field(block, tag):
 
 
 # --------------------------------------------------------------------------
-# 1. Top-News (shkabaj.xml)
+# 1. Top-News (aktuellste Meldungen direkt aus den RSS-Feeds)
 # --------------------------------------------------------------------------
+FEED_CACHE = {}
+SOURCE_LOGOS = {
+    "Telegrafi": "images/sources/telegrafi.png",
+    "Ekonomia Online": "images/sources/eo.png",
+    "Kallxo": "images/sources/kallxo.png",
+    "Kallxo.com": "images/sources/kallxo.png",
+    "KosovaPress": "images/sources/kp.png",
+    "Evropa e Lirë": "images/sources/rel.png",
+    "Radio Evropa e Lirë": "images/sources/rel.png",
+}
+
+
+def feed_text(url):
+    if url in FEED_CACHE:
+        return FEED_CACHE[url]
+    try:
+        text = fetch_text(url, timeout=15, retries=1)
+    except Exception as e:  # noqa: BLE001
+        print(f"   ! Feed nicht erreichbar: {url.split('/')[2]} ({type(e).__name__})")
+        text = None
+    FEED_CACHE[url] = text
+    return text
+
+
+def _parse_date(block):
+    for tag in ("pubDate", "published", "updated", "dc:date"):
+        m = re.search(rf"<{tag}[^>]*>(.*?)</{tag}>", block, re.S | re.I)
+        if not m:
+            continue
+        raw = re.sub(r"<!\[CDATA\[|\]\]>", "", m.group(1)).strip()
+        try:
+            dt = parsedate_to_datetime(raw)
+        except Exception:  # noqa: BLE001
+            try:
+                dt = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+            except Exception:  # noqa: BLE001
+                continue
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.astimezone(timezone.utc)
+    return None
+
+
+def _first_image(block):
+    m = re.search(r"<enclosure\b[^>]*\burl=\"([^\"]+)\"", block, re.I)
+    if m and (re.search(r'type="image/', block, re.I) or not re.search(r"<enclosure\b[^>]*type=", block, re.I)):
+        return html_lib.unescape(m.group(1))
+    m = re.search(r"<media:content\b[^>]*\burl=\"([^\"]+)\"", block, re.I)
+    if m:
+        tag = re.search(r"<media:content\b[^>]*>", block, re.I)
+        if not tag or not re.search(r'medium="(?!image)', tag.group(0), re.I):
+            return html_lib.unescape(m.group(1))
+    m = re.search(r"<media:thumbnail\b[^>]*\burl=\"([^\"]+)\"", block, re.I)
+    if m:
+        return html_lib.unescape(m.group(1))
+    for tag in ("description", "summary", "content:encoded", "content"):
+        m = re.search(rf"<{tag}[^>]*>([\s\S]*?)</{tag}>", block, re.I)
+        if m:
+            img = re.search(r"<img[^>]*\bsrc=[\"']([^\"']+)[\"']", m.group(1), re.I)
+            if img:
+                return html_lib.unescape(img.group(1))
+    return ""
+
+
+def _short_description(block, limit=230):
+    for tag in ("description", "summary", "content:encoded", "content"):
+        m = re.search(rf"<{tag}[^>]*>([\s\S]*?)</{tag}>", block, re.I)
+        if not m:
+            continue
+        text = clean(m.group(1))
+        if text:
+            if len(text) > limit:
+                text = text[:limit].rsplit(" ", 1)[0].rstrip(" ,.;:") + "…"
+            return text
+    return ""
+
+
+def parse_feed_items(text, limit=None):
+    """Parst RSS-<item> bzw. Atom-<entry> inkl. Datum, Bild und Beschreibung."""
+    out = []
+    blocks = re.findall(r"<item\b[^>]*>([\s\S]*?)</item>", text, re.I)
+    if blocks:
+        for b in blocks:
+            title = clean(xml_field(b, "title"))
+            link = xml_field(b, "link")
+            if not link:
+                m = re.search(r'<link[^>]*href="([^"]+)"', b)
+                link = html_lib.unescape(m.group(1)) if m else ""
+            if not title or not link:
+                continue
+            out.append({
+                "title": title,
+                "link": link,
+                "dt": _parse_date(b),
+                "description": _short_description(b),
+                "image": _first_image(b),
+            })
+            if limit and len(out) >= limit:
+                break
+    else:
+        for b in re.findall(r"<entry\b[^>]*>([\s\S]*?)</entry>", text, re.I):
+            title = clean(xml_field(b, "title"))
+            m = re.search(r'<link[^>]*rel="alternate"[^>]*href="([^"]+)"', b) or re.search(r'<link[^>]*href="([^"]+)"', b)
+            link = html_lib.unescape(m.group(1)) if m else ""
+            if not title or not link:
+                continue
+            out.append({
+                "title": title,
+                "link": link,
+                "dt": _parse_date(b),
+                "description": _short_description(b),
+                "image": _first_image(b),
+            })
+            if limit and len(out) >= limit:
+                break
+    return out
+
+
+def _save_news_image(url):
+    if not url or not url.startswith("http"):
+        return ""
+    parsed = urllib.parse.urlparse(url)
+    ext = os.path.splitext(parsed.path)[1].lower()
+    if ext not in (".jpg", ".jpeg", ".png", ".webp", ".gif"):
+        ext = ".jpg"
+    name = "rss_" + hashlib.sha1(url.encode("utf-8")).hexdigest()[:14] + ext
+    dest = os.path.join(ROOT, "images", "news", name)
+    if not os.path.exists(dest):
+        save_binary(url, dest, 900_000)
+    return f"images/news/{name}" if os.path.exists(dest) else ""
+
+
 def build_news():
     print("• Top-News …")
-    xml = fetch_text(f"{BASE}/news/updates/shkabaj.xml")
-    timestamp = xml_field(xml, "newsTimestamp")
-    blocks = re.findall(r"<news\b[^>]*>(.*?)</news>", xml, re.S)
-    items = []
-    downloaded_src = set()
-    for b in blocks:
-        title = xml_field(b, "title")
-        if not title:
+    general = {"kosove", "shqiperi", "maqedoni", "diaspore"}
+    pool = []
+    for cid, _cname, feeds in FEEDS:
+        if cid not in general:
             continue
-        img_name = xml_field(b, "imageURI")
-        src_logo = xml_field(b, "sourceImageURI")
-        t = xml_field(b, "timeUpdated")
-        pretty_time = ""
-        if re.fullmatch(r"\d{8}", t):
-            # MMDDHHMM  ->  DD.MM. · HH:MM
-            pretty_time = f"{t[2:4]}.{t[0:2]}. · {t[4:6]}:{t[6:8]}"
-        item = {
-            "title": title,
-            "description": xml_field(b, "description"),
-            "articleURI": xml_field(b, "articleURI") or xml_field(b, "internalStoryURI"),
-            "sourceName": xml_field(b, "sourceName"),
-            "imageCredit": xml_field(b, "imageCredit"),
-            "time": pretty_time,
-            "image": "",
-            "sourceLogo": "",
-            "webURI": xml_field(b, "webURI"),
-            "videoURI": xml_field(b, "videoURI"),
-        }
-        if img_name and "/" not in img_name and ".." not in img_name:
-            dest = os.path.join(ROOT, "images", "news", img_name)
-            if not os.path.exists(dest):
-                save_binary(f"{BASE}/news/updates/{urllib.parse.quote(img_name)}", dest, 900_000)
-            if os.path.exists(dest):
-                item["image"] = f"images/news/{img_name}"
-        if src_logo:
-            base_name = os.path.basename(src_logo.split("?")[0])
-            if base_name and base_name not in downloaded_src:
-                downloaded_src.add(base_name)
-                dest = os.path.join(ROOT, "images", "sources", base_name)
-                save_binary(BASE + src_logo if src_logo.startswith("/") else src_logo, dest, 400_000)
-            dest = os.path.join(ROOT, "images", "sources", base_name)
-            if os.path.exists(dest):
-                item["sourceLogo"] = f"images/sources/{base_name}"
-        items.append(item)
+        for name, site, url in feeds:
+            text = feed_text(url)
+            if not text:
+                continue
+            for it in parse_feed_items(text):
+                if not it["dt"]:
+                    continue
+                it = dict(it)
+                it["sourceName"] = name
+                it["site"] = site
+                pool.append(it)
+
+    pool.sort(key=lambda x: x["dt"], reverse=True)
+    selected = []
+    seen_titles = set()
+    seen_links = set()
+    per_source = {}
+
+    promo_re = re.compile(r"\b(AEG|Globe|kupon|zbritje|ofert[ëe]|kursimet|zbuloni botën)\b", re.I)
+
+    def take(item, cap=None):
+        key = re.sub(r"[^a-z0-9]+", "", item["title"].lower())[:70]
+        if not key or key in seen_titles or item["link"] in seen_links:
+            return False
+        if promo_re.search(item["title"]):
+            return False
+        if cap is not None and per_source.get(item["sourceName"], 0) >= cap:
+            return False
+        seen_titles.add(key)
+        seen_links.add(item["link"])
+        per_source[item["sourceName"]] = per_source.get(item["sourceName"], 0) + 1
+        selected.append(item)
+        return True
+
+    for it in pool:
+        if take(it, cap=3) and len(selected) >= 18:
+            break
+    if len(selected) < 18:
+        for it in pool:
+            if take(it) and len(selected) >= 18:
+                break
+    selected.sort(key=lambda x: x["dt"], reverse=True)
+
+    items = []
+    for it in selected:
+        dt_local = it["dt"].astimezone(LOCAL_TZ)
+        items.append({
+            "title": it["title"],
+            "description": it["description"],
+            "articleURI": it["link"],
+            "sourceName": it["sourceName"],
+            "sourceLogo": SOURCE_LOGOS.get(it["sourceName"], ""),
+            "imageCredit": "",
+            "time": dt_local.strftime("%d.%m. · %H:%M"),
+            "image": _save_news_image(it["image"]),
+            "webURI": "",
+            "videoURI": "",
+        })
+    timestamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     print(f"   {len(items)} Meldungen, {sum(1 for i in items if i['image'])} Bilder")
-    return {"timestamp": timestamp, "items": items}
+    if items:
+        print(f"   neueste: {items[0]['time']} · {items[0]['sourceName']} · {items[0]['title'][:60]}")
+    return {
+        "timestamp": timestamp,
+        "updatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "items": items,
+    }
+
+
+def prune_news_images(news):
+    """Entfernt nicht mehr verwendete, automatisch geladene RSS-Bilder."""
+    keep = {os.path.basename(it.get("image", "")) for it in news.get("items", []) if it.get("image")}
+    folder = os.path.join(ROOT, "images", "news")
+    if not os.path.isdir(folder):
+        return
+    removed = 0
+    for name in os.listdir(folder):
+        if name.startswith("rss_") and name not in keep:
+            try:
+                os.remove(os.path.join(folder, name))
+                removed += 1
+            except OSError:
+                pass
+    if removed:
+        print(f"   {removed} alte RSS-Bilder entfernt")
 
 
 # --------------------------------------------------------------------------
@@ -205,6 +388,23 @@ def build_tv():
             if os.path.exists(dest):
                 local_img = f"images/tv/{base_name}"
         out.append({"name": name, "city": city, "href": href, "site": site, "logo": local_img})
+
+    # Slow TV (GjirafaVideo) – Online-Kanal ohne klassischen TV-Listen-Eintrag
+    if not any(c["name"].strip().lower() in ("slow tv", "slowtv") for c in out):
+        slow_logo = ""
+        slow_dest = os.path.join(ROOT, "images", "tv", "slow-tv.png")
+        if not os.path.exists(slow_dest):
+            save_binary("https://g0eylj1rzj.gjirafa.net/storage/images/channel/desktop/slow-tv.jpg", slow_dest, 300_000)
+        if os.path.exists(slow_dest):
+            slow_logo = "images/tv/slow-tv.png"
+        out.append({
+            "name": "Slow TV",
+            "city": "Online · GjirafaVideo",
+            "href": "https://video.gjirafa.com/slow-tv",
+            "site": "https://video.gjirafa.com/slow-tv",
+            "logo": slow_logo,
+        })
+
     print(f"   {len(out)} Sender")
     return out
 
@@ -251,31 +451,7 @@ FEEDS = [
 
 
 def parse_rss(text, limit=6):
-    items = []
-    # RSS <item>
-    blocks = re.findall(r"<item\b[^>]*>([\s\S]*?)</item>", text, re.I)
-    if blocks:
-        for b in blocks[:limit * 2]:
-            title = clean(xml_field(b, "title"))
-            link = clean(xml_field(b, "link"))
-            if not link:
-                m = re.search(r'<link[^>]*href="([^"]+)"', b)
-                link = m.group(1) if m else ""
-            if title and link:
-                items.append({"title": title, "link": link})
-            if len(items) >= limit:
-                break
-    else:
-        # Atom <entry>
-        for b in re.findall(r"<entry\b[^>]*>([\s\S]*?)</entry>", text, re.I):
-            title = clean(xml_field(b, "title"))
-            m = re.search(r'<link[^>]*rel="alternate"[^>]*href="([^"]+)"', b) or re.search(r'<link[^>]*href="([^"]+)"', b)
-            link = m.group(1) if m else ""
-            if title and link:
-                items.append({"title": title, "link": link})
-            if len(items) >= limit:
-                break
-    return items
+    return [{"title": it["title"], "link": it["link"]} for it in parse_feed_items(text, limit)]
 
 
 def build_feeds():
@@ -284,12 +460,8 @@ def build_feeds():
     for cid, cname, feeds in FEEDS:
         fout = []
         for name, site, url in feeds:
-            try:
-                text = fetch_text(url, timeout=15, retries=1)
-                items = parse_rss(text, 6)
-            except Exception as e:  # noqa: BLE001
-                print(f"   ! {name}: {type(e).__name__} {str(e)[:60]}")
-                items = []
+            text = feed_text(url)
+            items = parse_rss(text, 6) if text else []
             print(f"   {cname} / {name}: {len(items)}")
             if items:
                 fout.append({"name": name, "site": site, "items": items})
@@ -339,6 +511,7 @@ def build_weather():
 def main():
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
     news = build_news()
+    prune_news_images(news)
     radios = build_radios()
     tv = build_tv()
     feeds = build_feeds()
@@ -356,7 +529,11 @@ def main():
           "window.SPIROWEB_DATA = " + json.dumps(payload, ensure_ascii=False, indent=1) + ";\n")
     with open(os.path.join(ROOT, "data", "site-data.js"), "w", encoding="utf-8") as fh:
         fh.write(js)
-    print("Fertig -> data/site-data.js")
+    # Statisches Live-JSON für GitHub Pages & Co. (dort läuft kein PHP/Python-Server)
+    with open(os.path.join(ROOT, "data", "news.json"), "w", encoding="utf-8") as fh:
+        json.dump(news, fh, ensure_ascii=False, indent=1)
+        fh.write("\n")
+    print("Fertig -> data/site-data.js, data/news.json")
 
 
 if __name__ == "__main__":
