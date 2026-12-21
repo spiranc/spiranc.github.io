@@ -334,6 +334,67 @@
   }
 
   /* ------------------------------------------------------------------------
+     01b · Live-Aktualisierung der Nachrichten (über tools/serve.py)
+     ------------------------------------------------------------------------ */
+  function initLiveNews() {
+    if (!/^https?:$/.test(window.location.protocol)) return;
+
+    var INTERVAL_MS = 3 * 60 * 1000;
+    var inFlight = false;
+    var lastFetch = 0;
+    var lastSignature = '';
+    var news = DATA.news || {};
+    lastSignature = (news.timestamp || '') + '|' + (news.items || []).map(function (item) {
+      return item.articleURI || item.title;
+    }).join('|');
+
+    function fetchJson(url) {
+      return fetch(url, { cache: 'no-store' }).then(function (response) {
+        if (!response.ok) throw new Error('HTTP ' + response.status);
+        return response.json();
+      });
+    }
+
+    function applyPayload(payload) {
+      lastFetch = Date.now();
+      if (!payload || !Array.isArray(payload.items) || !payload.items.length) return;
+      var signature = (payload.timestamp || '') + '|' + payload.items.map(function (item) {
+        return item.articleURI || item.title;
+      }).join('|');
+      if (signature === lastSignature) return;
+      lastSignature = signature;
+      DATA.news = payload;
+      renderNews();
+    }
+
+    /* GitHub Pages ist rein statisch: Dort aktualisiert ein GitHub-Action-Job
+       data/news.json; auf PHP-Hosting übernimmt api/news.php, lokal serve.py. */
+    var isGithubPages = /\.github\.io$/i.test(window.location.hostname);
+    var sources = isGithubPages
+      ? ['data/news.json', 'api/news.json', 'api/news.php']
+      : ['api/news.json', 'api/news.php', 'data/news.json'];
+
+    function refresh() {
+      if (inFlight) return;
+      inFlight = true;
+      var index = 0;
+      function tryNext() {
+        if (index >= sources.length) return Promise.reject(new Error('no live source'));
+        return fetchJson(sources[index++]).then(applyPayload).catch(tryNext);
+      }
+      tryNext()
+        .catch(function () { /* rein statisches Hosting oder file://: Snapshot bleibt aktiv */ })
+        .then(function () { inFlight = false; });
+    }
+
+    refresh();
+    window.setInterval(refresh, INTERVAL_MS);
+    document.addEventListener('visibilitychange', function () {
+      if (!document.hidden && Date.now() - lastFetch >= INTERVAL_MS) refresh();
+    });
+  }
+
+  /* ------------------------------------------------------------------------
      02 · Rubrikat (Tabs mit gebackten RSS-Schlagzeilen)
      ------------------------------------------------------------------------ */
   function initCategoryTabs() {
@@ -1638,6 +1699,7 @@
     initScrollSpy();
     renderHeroCounts();
     renderNews();
+    initLiveNews();
     initCategoryTabs();
     initRadio();
     initTv();
