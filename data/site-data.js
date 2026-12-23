@@ -1,10 +1,22 @@
 /* Automatisch erzeugt von tools/build-data.py – nicht manuell bearbeiten */
 window.SPIROWEB_DATA = {
- "generatedAt": "2026-12-23 16:21 UTC",
+ "generatedAt": "2026-12-23 16:41 UTC",
  "news": {
-  "timestamp": "2026-12-23 16:20 UTC",
-  "updatedAt": "2026-12-23T16:20:48+00:00",
+  "timestamp": "2026-12-23 16:41 UTC",
+  "updatedAt": "2026-12-23T16:41:22+00:00",
   "items": [
+   {
+    "title": "Dr. Herbert Winter nderohet me Medaljen Presidenciale “Shën Tereza”",
+    "description": "Ish-presidenti i Federatës së Komuniteteve Hebraike të Zvicrës vlerësohet për kontributin humanitar ndaj refugjatëve të Kosovës gjatë luftës dhe angazhimin e tij ndër vite për shqiptarët The post Dr. Herbert Winter nderohet me…",
+    "articleURI": "https://www.albinfo.ch/dr-herbert-winter-nderohet-me-medaljen-presidenciale-shen-tereza/",
+    "sourceName": "Albinfo",
+    "sourceLogo": "",
+    "imageCredit": "",
+    "time": "23.12. · 17:35",
+    "image": "images/news/rss_4e327d3fb02a2b.jpg",
+    "webURI": "",
+    "videoURI": ""
+   },
    {
     "title": "“U kujdes që të hiqej çdo fond i parashikuar për Bashkinë”/ Bardhi akuzon Ballën për bllokimin e Kavajës: Qytetarët s’mund të mbahen peng i interesave politike!",
     "description": "Kryetari i Grupit Parlamentar të Partisë Demokratike, Gazment Bardhi, ka reaguar lidhur me situatën e krijuar në Bashkinë e Kavajës, duke akuzuar Taulant Ballën për bllokimin prej dy muajsh të qytetit për interesa politike. Në…",
@@ -14,6 +26,30 @@ window.SPIROWEB_DATA = {
     "imageCredit": "",
     "time": "23.12. · 17:16",
     "image": "images/news/rss_badf4db994aff9.jpg",
+    "webURI": "",
+    "videoURI": ""
+   },
+   {
+    "title": "“Ata që dalin në shesh duan të ndalin kohën europiane”, Rama: Nëse jemi pjesë e BE, 70 për qind e fondeve shkojnë për komunitetet",
+    "description": "Kryeministri Edi Rama, gjatë takimit me strukturat në Gjirokastër, ka theksuar rëndësinë e përafrimit të standardeve shqiptare me ato të BE, duke u ndalur veçanërisht te siguria ushqimore dhe mbrojtja e prodhuesve nga falsifikimi…",
+    "articleURI": "https://abcnews.al/ata-qe-dalin-ne-shesh-duan-te-ndalin-kohen-europiane-rama-nese-jemi-pjese-e-be-70-per-qind-e-fondeve-shkojne-per-komunitetet/",
+    "sourceName": "ABC News",
+    "sourceLogo": "",
+    "imageCredit": "",
+    "time": "23.12. · 17:13",
+    "image": "images/news/rss_1705d2ad769cc5.jpeg",
+    "webURI": "",
+    "videoURI": ""
+   },
+   {
+    "title": "Kritikat ndaj Haxhiut për drejtimin e Kuvendit: Ndërhyrjet në debat dhe kufizimi i replikave ngrenë pikëpyetje për paanshmërinë",
+    "description": "Më 16 dhjetor, teksa në Kuvendin e Kosovës debatohej për krizën energjetike, Instituti Demokratik i Kosovës (KDI) kritikoi kryetaren Albulena Haxhiu dhe nënkryetarin Ardian Gola për kufizimin e së drejtës së deputetëve për…",
+    "articleURI": "https://telegrafi.com/kritikat-ndaj-haxhiut-per-drejtimin-e-kuvendit-nderhyrjet-ne-debat-dhe-kufizimi-i-replikave-ngrene-pikepyetje-per-paanshmerine/",
+    "sourceName": "Telegrafi",
+    "sourceLogo": "images/sources/telegrafi.png",
+    "imageCredit": "",
+    "time": "23.12. · 17:11",
+    "image": "images/news/rss_a3109d3ad1555c.webp",
     "webURI": "",
     "videoURI": ""
    },
@@ -66,6 +102,18 @@ window.SPIROWEB_DATA = {
     "videoURI": ""
    },
    {
+    "title": "“Qeverisë nuk i bën dot gjë guri dhe zjarri i…”, Rama: Dhuna goditi turizmin, 300 milionë euro humbje!",
+    "description": "Kryeministri Edi Rama, gjatë takimit me strukturat në Gjirokastër tha se protestat e dhunshme kanë sjellë pasoja të rënda për ekonominë dhe sektorin e turizmit, duke pretenduar se 70% e rezervimeve të fundit janë anuluar, me një…",
+    "articleURI": "https://abcnews.al/qeverise-nuk-i-ben-dot-gje-guri-dhe-zjarri-i-rama-dhuna-goditi-turizmin-300-milione-euro-humbje/",
+    "sourceName": "ABC News",
+    "sourceLogo": "",
+    "imageCredit": "",
+    "time": "23.12. · 16:56",
+    "image": "images/news/rss_7c8445e7fbba45.jpg",
+    "webURI": "",
+    "videoURI": ""
+   },
+   {
     "title": "Prokuroria cakton masën e paraburgimit për prokurorin Faton Azizi, dyshohet për ryshfet dhe ndikim të paligjshëm",
     "description": "Një gjykatës në procedurë paraprake në Gjykatën Themelore Penale në Shkup, duke vepruar sipas propozimit të Prokurorisë Publike për Ndjekjen e Krimit të Organizuar, i caktoi masën e paraburgimit prej 30 ditësh Prokurorit Publik…",
     "articleURI": "https://telegrafi.com/prokuroria-cakton-masen-e-paraburgimit-per-prokurorin-faton-azizi-dyshohet-per-ryshfet-dhe-ndikim-te-paligjshem/",
@@ -90,7 +138,7 @@ window.SPIROWEB_DATA = {
     "videoURI": ""
    },
    {
-    "title": "“Mbështetje ndaj zonave minoritare”, Rama: Kemi detyrimin, por edhe qeveria greke, garantim deri në fund i të drejtave të pronësisë",
+    "title": "“Progres në marrëdhëniet me Greqinë”, Rama: Minoritarët të shfrytëzojnë pronat dhe turizmin në vendlindje",
     "description": "Kryeministri Edi Rama, në takimin me strukturat në Gjirokastë, tha se qeveria do të vijojë mbështetjen për Dropullin dhe të gjitha zonat e minoritetit grek, duke theksuar se asnjë përpjekje për përmirësimin e kushteve të jetesës…",
     "articleURI": "https://abcnews.al/vijojme-mbeshtetjen-ndaj-zonave-minoritare-rama-nuk-do-te-rreshtim-derisa-cdo-qytetar-te-marri-pronen-qe-i-takon/",
     "sourceName": "ABC News",
@@ -110,18 +158,6 @@ window.SPIROWEB_DATA = {
     "imageCredit": "",
     "time": "23.12. · 16:32",
     "image": "images/news/rss_be8dd6d149ebe4.webp",
-    "webURI": "",
-    "videoURI": ""
-   },
-   {
-    "title": "Stojkoski pas tragjedisë në Gjorçe Petrov: Nuk mund ta lë shkollën pa udhëheqësi, ka hetime nga disa institucione",
-    "description": "Në seancën e jashtëzakonshme të Këshillit të Komunës Gjorçe Petrov sot po diskutohet rasti i vdekjes së një fëmije 12-vjeçar nga Hromi, i cili i mori jetën vetes.Kryetari i Gjorçe Petrovit, Aleksandar Stojkoski, para gazetarëve…",
-    "articleURI": "https://telegrafi.com/stojkoski-pas-tragjedise-ne-gjorce-petrov-nuk-mund-ta-le-shkollen-pa-udheheqesi-ka-hetime-nga-disa-institucione/",
-    "sourceName": "Telegrafi",
-    "sourceLogo": "images/sources/telegrafi.png",
-    "imageCredit": "",
-    "time": "23.12. · 16:31",
-    "image": "images/news/rss_9ac0ab1420b5d3.png",
     "webURI": "",
     "videoURI": ""
    },
@@ -150,18 +186,6 @@ window.SPIROWEB_DATA = {
     "videoURI": ""
    },
    {
-    "title": "“Gjirokastra, turizëm me cilësi”, Rama: Në Dropull, për herë të parë vijnë turistë nga vendet nordike",
-    "description": "Kryeministri Edi Rama vlerësoi Kronos Village në Dropull, duke e cilësuar një destinacion turistik me standarde europiane, që ka tërhequr prenotime nga Shqipëria, Greqia dhe vendet nordike. Gjatë takimit me socialistët në…",
-    "articleURI": "https://abcnews.al/gjirokastra-turizem-me-cilesi-rama-ne-dropull-per-here-te-pare-vijne-turiste-nga-vendet-nordike/",
-    "sourceName": "ABC News",
-    "sourceLogo": "",
-    "imageCredit": "",
-    "time": "23.12. · 16:24",
-    "image": "images/news/rss_4817f8a204f42c.jpg",
-    "webURI": "",
-    "videoURI": ""
-   },
-   {
     "title": "Kritikat për njëanshmëri e ndërhyrje gjatë udhëheqjes së seancave, Haxhiu: Rregullorja vlen njësoj për secilin deputet",
     "description": "Më 16 dhjetor, teksa në Kuvendin e Kosovës debatohej për krizën energjetike, Instituti Demokratik i Kosovës (KDI) kritikoi kryetaren Albulena Haxhiu dhe nënkryetarin Ardian Gola për kufizimin e së drejtës së deputetëve për…",
     "articleURI": "https://ekonomiaonline.com/kritikat-per-njeanshmeri-e-nderhyrje-gjate-udheheqjes-se-seancave-haxhiu-rregullorja-vlen-njesoj-per-secilin-deputet/",
@@ -186,18 +210,6 @@ window.SPIROWEB_DATA = {
     "videoURI": ""
    },
    {
-    "title": "Nufi takon Komandantin e Forcës së Sigurisë së Kosovës: Thellohet bashkëpunimi Shqipëri-Kosovë në fushën e mbrojtjes",
-    "description": "Ministri i Mbrojtjes i Republikës së Shqipërisë, z. Ermal Nufi priti në një takim Gjeneral Lejtënant Enver Cikaqin, Komandantin e Forcës së Sigurisë së Kosovës (FSK), të cilit i përcolli fillimisht urimet më të mira për detyrën e…",
-    "articleURI": "https://abcnews.al/nufi-takon-komandantin-e-forces-se-sigurise-se-kosoves-thellohet-bashkepunimi-shqiperi-kosove-ne-fushen-e-mbrojtjes/",
-    "sourceName": "ABC News",
-    "sourceLogo": "",
-    "imageCredit": "",
-    "time": "23.12. · 16:19",
-    "image": "images/news/rss_83e9dd79b06119.jpeg",
-    "webURI": "",
-    "videoURI": ""
-   },
-   {
     "title": "Kanalizimi i bllokuar i disa fshatrave po ndot Lumin Nerodime në Ferizaj",
     "description": "Është bllokuar rrjeti i kanalizimit të fshatrave jugperëndimore të Ferizajt dhe ujërat e zeza kanë shpërthyer afër lokacionit të njohur si “Ura e Islamit”, duke u derdhur në rrjedhën e Lumit Neredime. Kanalizimi ishte bllokuar…",
     "articleURI": "https://kallxo.com/lajm/kanalizimi-i-bllokuar-i-disa-fshatrave-po-ndot-lumin-nerodime-ne-ferizaj/",
@@ -206,18 +218,6 @@ window.SPIROWEB_DATA = {
     "imageCredit": "",
     "time": "23.12. · 16:12",
     "image": "images/news/rss_e8a10edbe16df9.jpg",
-    "webURI": "",
-    "videoURI": ""
-   },
-   {
-    "title": "Paraburgim për prokurorin Azizi, dyshohet se kërkoi 30 mijë euro ryshfet",
-    "description": "Gjykatësi i procedurës paraprake në Gjykatën Themelore Penale në Shkup, duke vepruar sipas propozimit të Prokurorisë Themelore Publike për Ndjekjen e Krimit të Organizuar dhe Korrupsionit, i ka caktuar 30 ditë paraburgim…",
-    "articleURI": "https://tv21.tv/prokuroria-kerkon-paraburgim-per-prokurorin-azizi-dyshohet-se-kerkoi-30-mije-euro-ryshfet/",
-    "sourceName": "TV 21",
-    "sourceLogo": "",
-    "imageCredit": "",
-    "time": "23.12. · 16:00",
-    "image": "images/news/rss_3d3831bfe58ea5.jpg",
     "webURI": "",
     "videoURI": ""
    }
@@ -243,7 +243,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_zeriilire.png",
    "stream": "https://a11.asurahosting.com:7920/",
    "type": "Shoutcast",
-   "listenings": 25306,
+   "listenings": 25307,
    "weight": 79
   },
   {
@@ -254,7 +254,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiodecani.png",
    "stream": "https://mars.streamerr.co:8052/",
    "type": "Shoutcast",
-   "listenings": 199278,
+   "listenings": 199279,
    "weight": 80
   },
   {
@@ -265,7 +265,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_grabea_new.png",
    "stream": "https://or.mysonicserver.com:8054/",
    "type": "Shoutcast",
-   "listenings": 69239,
+   "listenings": 69241,
    "weight": 95
   },
   {
@@ -276,7 +276,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiorainca.png",
    "stream": "https://radiocast.ch:8000/",
    "type": "Shoutcast",
-   "listenings": 76492,
+   "listenings": 76495,
    "weight": 97
   },
   {
@@ -364,7 +364,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_albradioch.png",
    "stream": "https://ec6.yesstreaming.net:1610/stream",
    "type": "Icecast",
-   "listenings": 23954,
+   "listenings": 23955,
    "weight": 187
   },
   {
@@ -452,7 +452,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_glamcafe.png",
    "stream": "https://stream.glamradio.fm:8443/glamcoffee",
    "type": "Icecast",
-   "listenings": 19352,
+   "listenings": 19353,
    "weight": 310
   },
   {
@@ -628,7 +628,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiocapital.png",
    "stream": "http://cfm.albaservers.com:8010/",
    "type": "Shoutcast",
-   "listenings": 217250,
+   "listenings": 217251,
    "weight": 540
   },
   {
@@ -771,7 +771,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_alporadio941.png",
    "stream": "https://cp1.sednastream.com/proxy/alporadio/stream",
    "type": "Shoutcast",
-   "listenings": 59195,
+   "listenings": 59196,
    "weight": 670
   },
   {
@@ -848,7 +848,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_urbanfm.png",
    "stream": "https://a4.asurahosting.com:7050/radio.mp3",
    "type": "Icecast",
-   "listenings": 39307,
+   "listenings": 39308,
    "weight": 775
   },
   {
@@ -859,7 +859,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radio1.png",
    "stream": "https://ec6.yesstreaming.net:3430/stream",
    "type": "Icecast",
-   "listenings": 288627,
+   "listenings": 288630,
    "weight": 780
   },
   {
@@ -903,7 +903,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radioviciana.png",
    "stream": "http://radioviciana.org:8000/",
    "type": "Shoutcast",
-   "listenings": 446371,
+   "listenings": 446372,
    "weight": 830
   },
   {
@@ -925,7 +925,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiotradita.png",
    "stream": "https://onlineradio.cfd/listen/radiotradita/",
    "type": "Shoutcast",
-   "listenings": 64249,
+   "listenings": 64250,
    "weight": 856
   },
   {
@@ -1068,7 +1068,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_glamradio.png",
    "stream": "https://stream.glamradio.fm:8443/glamradio",
    "type": "Icecast",
-   "listenings": 153314,
+   "listenings": 153316,
    "weight": 1000
   }
  ],
@@ -1112,6 +1112,10 @@ window.SPIROWEB_DATA = {
      "site": "https://www.telegrafi.com/",
      "items": [
       {
+       "title": "Kritikat ndaj Haxhiut për drejtimin e Kuvendit: Ndërhyrjet në debat dhe kufizimi i replikave ngrenë pikëpyetje për paanshmërinë",
+       "link": "https://telegrafi.com/kritikat-ndaj-haxhiut-per-drejtimin-e-kuvendit-nderhyrjet-ne-debat-dhe-kufizimi-i-replikave-ngrene-pikepyetje-per-paanshmerine/"
+      },
+      {
        "title": "Rama paralajmëron hudhje të mbeturinave para Qeverisë, në rast të mbylljes së sërishme të deponive",
        "link": "https://telegrafi.com/rama-paralajmeron-hudhje-te-mbeturinave-para-qeverise-ne-rast-te-mbylljes-se-serishme-te-deponive/"
       },
@@ -1130,10 +1134,6 @@ window.SPIROWEB_DATA = {
       {
        "title": "Rriten ankesat e qytetarëve në Avokatin e Popullit, Qelaj evidenton problemet institucionale",
        "link": "https://telegrafi.com/rriten-ankesat-e-qytetareve-ne-avokatin-e-popullit-qelaj-evidenton-problemet-institucionale/"
-      },
-      {
-       "title": "Komisioni Hetimor Parlamentar përsërit ftesën për prokurorët që të dëshmojnë për rastin e Arlinda Zekajt",
-       "link": "https://telegrafi.com/komisioni-hetimor-parlamentar-perserit-ftesen-per-prokuroret-qe-te-deshmojne-per-rastin-e-arlinda-zekajt/"
       }
      ]
     },
@@ -1268,7 +1268,15 @@ window.SPIROWEB_DATA = {
      "site": "http://abcnews.al/",
      "items": [
       {
-       "title": "“Mbështetje ndaj zonave minoritare”, Rama: Kemi detyrimin, por edhe qeveria greke, garantim deri në fund i të drejtave të pronësisë",
+       "title": "“Ata që dalin në shesh duan të ndalin kohën europiane”, Rama: Nëse jemi pjesë e BE, 70 për qind e fondeve shkojnë për komunitetet",
+       "link": "https://abcnews.al/ata-qe-dalin-ne-shesh-duan-te-ndalin-kohen-europiane-rama-nese-jemi-pjese-e-be-70-per-qind-e-fondeve-shkojne-per-komunitetet/"
+      },
+      {
+       "title": "“Qeverisë nuk i bën dot gjë guri dhe zjarri i…”, Rama: Dhuna goditi turizmin, 300 milionë euro humbje!",
+       "link": "https://abcnews.al/qeverise-nuk-i-ben-dot-gje-guri-dhe-zjarri-i-rama-dhuna-goditi-turizmin-300-milione-euro-humbje/"
+      },
+      {
+       "title": "“Progres në marrëdhëniet me Greqinë”, Rama: Minoritarët të shfrytëzojnë pronat dhe turizmin në vendlindje",
        "link": "https://abcnews.al/vijojme-mbeshtetjen-ndaj-zonave-minoritare-rama-nuk-do-te-rreshtim-derisa-cdo-qytetar-te-marri-pronen-qe-i-takon/"
       },
       {
@@ -1282,14 +1290,6 @@ window.SPIROWEB_DATA = {
       {
        "title": "Dosja 5D/ GJKKO jep vendimin për 7 të pandehurit, ja sa vite burg u dënuan",
        "link": "https://abcnews.al/dosja-5d-gjkko-jep-vendimin-per-7-te-pandehurit-ja-sa-vite-burg-u-denuan/"
-      },
-      {
-       "title": "Qeveria, bonus nga 10-40 mijë lekë për disa kategori/ Rama tregon shifrat: Më e mira është përpara",
-       "link": "https://abcnews.al/qeveria-bonus-nga-10-40-mije-leke-per-disa-kategori-rama-tregon-shifrat-me-e-mira-eshte-perpara/"
-      },
-      {
-       "title": "Brukseli: Rusia sërish luftë pas Ukrainës. Moska, strategji destabilizuese me ekstremistë dhe luftë hibride",
-       "link": "https://abcnews.al/brukseli-rusia-serish-lufte-pas-ukraines-moska-strategji-destabilizuese-me-ekstremiste-dhe-lufte-hibride/"
       }
      ]
     }
@@ -1370,6 +1370,10 @@ window.SPIROWEB_DATA = {
      "site": "https://www.albinfo.ch/",
      "items": [
       {
+       "title": "Dr. Herbert Winter nderohet me Medaljen Presidenciale “Shën Tereza”",
+       "link": "https://www.albinfo.ch/dr-herbert-winter-nderohet-me-medaljen-presidenciale-shen-tereza/"
+      },
+      {
        "title": "Numri i ri i revistës albinfo.ch vjen me Personalitetet e Vitit 2026",
        "link": "https://www.albinfo.ch/numri-i-ri-i-revistes-albinfo-ch-vjen-me-personalitetet-e-vitit-2026/"
       },
@@ -1388,10 +1392,6 @@ window.SPIROWEB_DATA = {
       {
        "title": "Kolonat vazhdojnë në kufirin Kroaci–Serbi, fluks i madh automjetesh në Bajakovë",
        "link": "https://www.albinfo.ch/kolonat-vazhdojne-ne-kufirin-kroaci-serbi-fluks-i-madh-automjetesh-ne-bajakove/"
-      },
-      {
-       "title": "Kosova me seli të përhershme diplomatike në Kanada, Ambasada vendoset në Otavë",
-       "link": "https://www.albinfo.ch/kosova-me-seli-te-perhershme-diplomatike-ne-kanada-ambasada-vendoset-ne-otave/"
       }
      ]
     },
@@ -1625,11 +1625,11 @@ window.SPIROWEB_DATA = {
  "weather": {
   "42.6629,21.1655": {
    "current": {
-    "time": "2026-12-23T17:15",
+    "time": "2026-12-23T17:30",
     "interval": 900,
-    "temperature_2m": 6.9,
-    "relative_humidity_2m": 81,
-    "apparent_temperature": 4.1,
+    "temperature_2m": 6.8,
+    "relative_humidity_2m": 82,
+    "apparent_temperature": 4.0,
     "is_day": 0,
     "weather_code": 3,
     "wind_speed_10m": 9.2
@@ -1664,24 +1664,24 @@ window.SPIROWEB_DATA = {
      0.7
     ],
     "precipitation_probability_max": [
-     55,
-     63,
-     35,
-     6,
+     58,
+     65,
+     40,
+     8,
      2
     ]
    }
   },
   "42.2139,20.7397": {
    "current": {
-    "time": "2026-12-23T17:15",
+    "time": "2026-12-23T17:30",
     "interval": 900,
-    "temperature_2m": 7.8,
-    "relative_humidity_2m": 80,
-    "apparent_temperature": 6.4,
+    "temperature_2m": 7.6,
+    "relative_humidity_2m": 81,
+    "apparent_temperature": 6.1,
     "is_day": 0,
     "weather_code": 3,
-    "wind_speed_10m": 0.7
+    "wind_speed_10m": 1.1
    },
    "daily": {
     "time": [
@@ -1723,11 +1723,11 @@ window.SPIROWEB_DATA = {
   },
   "42.6593,20.2887": {
    "current": {
-    "time": "2026-12-23T17:15",
+    "time": "2026-12-23T17:30",
     "interval": 900,
-    "temperature_2m": 7.0,
+    "temperature_2m": 6.8,
     "relative_humidity_2m": 79,
-    "apparent_temperature": 4.8,
+    "apparent_temperature": 4.6,
     "is_day": 0,
     "weather_code": 3,
     "wind_speed_10m": 4.7
@@ -1762,24 +1762,24 @@ window.SPIROWEB_DATA = {
      1.1
     ],
     "precipitation_probability_max": [
-     23,
-     8,
-     23,
-     3,
-     0
+     50,
+     35,
+     45,
+     21,
+     3
     ]
    }
   },
   "42.3803,20.4308": {
    "current": {
-    "time": "2026-12-23T17:15",
+    "time": "2026-12-23T17:30",
     "interval": 900,
-    "temperature_2m": 8.0,
+    "temperature_2m": 7.9,
     "relative_humidity_2m": 82,
     "apparent_temperature": 6.5,
     "is_day": 0,
     "weather_code": 3,
-    "wind_speed_10m": 2.2
+    "wind_speed_10m": 1.4
    },
    "daily": {
     "time": [
@@ -1821,14 +1821,14 @@ window.SPIROWEB_DATA = {
   },
   "42.8914,20.866": {
    "current": {
-    "time": "2026-12-23T17:15",
+    "time": "2026-12-23T17:30",
     "interval": 900,
-    "temperature_2m": 6.3,
-    "relative_humidity_2m": 85,
-    "apparent_temperature": 4.2,
+    "temperature_2m": 6.0,
+    "relative_humidity_2m": 87,
+    "apparent_temperature": 4.0,
     "is_day": 0,
     "weather_code": 3,
-    "wind_speed_10m": 4.5
+    "wind_speed_10m": 4.2
    },
    "daily": {
     "time": [
@@ -1870,14 +1870,14 @@ window.SPIROWEB_DATA = {
   },
   "42.3702,21.1553": {
    "current": {
-    "time": "2026-12-23T17:15",
+    "time": "2026-12-23T17:30",
     "interval": 900,
-    "temperature_2m": 6.1,
+    "temperature_2m": 6.0,
     "relative_humidity_2m": 92,
     "apparent_temperature": 4.0,
     "is_day": 0,
     "weather_code": 3,
-    "wind_speed_10m": 5.5
+    "wind_speed_10m": 5.1
    },
    "daily": {
     "time": [
@@ -1919,14 +1919,14 @@ window.SPIROWEB_DATA = {
   },
   "42.4635,21.4694": {
    "current": {
-    "time": "2026-12-23T17:15",
+    "time": "2026-12-23T17:30",
     "interval": 900,
-    "temperature_2m": 7.6,
-    "relative_humidity_2m": 88,
-    "apparent_temperature": 6.1,
+    "temperature_2m": 7.3,
+    "relative_humidity_2m": 90,
+    "apparent_temperature": 5.8,
     "is_day": 0,
     "weather_code": 3,
-    "wind_speed_10m": 2.9
+    "wind_speed_10m": 3.1
    },
    "daily": {
     "time": [
@@ -1968,14 +1968,14 @@ window.SPIROWEB_DATA = {
   },
   "41.3275,19.8187": {
    "current": {
-    "time": "2026-12-23T17:15",
+    "time": "2026-12-23T17:30",
     "interval": 900,
-    "temperature_2m": 11.2,
-    "relative_humidity_2m": 81,
-    "apparent_temperature": 10.2,
+    "temperature_2m": 10.8,
+    "relative_humidity_2m": 84,
+    "apparent_temperature": 9.8,
     "is_day": 0,
     "weather_code": 3,
-    "wind_speed_10m": 4.1
+    "wind_speed_10m": 4.3
    },
    "daily": {
     "time": [
@@ -2017,14 +2017,14 @@ window.SPIROWEB_DATA = {
   },
   "41.3246,19.4565": {
    "current": {
-    "time": "2026-12-23T17:15",
+    "time": "2026-12-23T17:30",
     "interval": 900,
-    "temperature_2m": 12.2,
-    "relative_humidity_2m": 81,
-    "apparent_temperature": 11.6,
+    "temperature_2m": 12.0,
+    "relative_humidity_2m": 82,
+    "apparent_temperature": 11.4,
     "is_day": 0,
     "weather_code": 3,
-    "wind_speed_10m": 2.5
+    "wind_speed_10m": 2.4
    },
    "daily": {
     "time": [
@@ -2066,11 +2066,11 @@ window.SPIROWEB_DATA = {
   },
   "40.4667,19.4897": {
    "current": {
-    "time": "2026-12-23T17:15",
+    "time": "2026-12-23T17:30",
     "interval": 900,
-    "temperature_2m": 11.3,
+    "temperature_2m": 11.2,
     "relative_humidity_2m": 84,
-    "apparent_temperature": 10.3,
+    "apparent_temperature": 10.2,
     "is_day": 0,
     "weather_code": 61,
     "wind_speed_10m": 4.2
@@ -2115,14 +2115,14 @@ window.SPIROWEB_DATA = {
   },
   "42.0683,19.5126": {
    "current": {
-    "time": "2026-12-23T17:15",
+    "time": "2026-12-23T17:30",
     "interval": 900,
-    "temperature_2m": 9.7,
+    "temperature_2m": 9.4,
     "relative_humidity_2m": 81,
-    "apparent_temperature": 8.2,
+    "apparent_temperature": 7.9,
     "is_day": 0,
     "weather_code": 3,
-    "wind_speed_10m": 3.7
+    "wind_speed_10m": 3.6
    },
    "daily": {
     "time": [
@@ -2164,14 +2164,14 @@ window.SPIROWEB_DATA = {
   },
   "41.1125,20.0822": {
    "current": {
-    "time": "2026-12-23T17:15",
+    "time": "2026-12-23T17:30",
     "interval": 900,
-    "temperature_2m": 11.6,
-    "relative_humidity_2m": 84,
-    "apparent_temperature": 11.1,
+    "temperature_2m": 11.5,
+    "relative_humidity_2m": 83,
+    "apparent_temperature": 10.7,
     "is_day": 0,
     "weather_code": 61,
-    "wind_speed_10m": 1.9
+    "wind_speed_10m": 2.6
    },
    "daily": {
     "time": [
@@ -2213,14 +2213,14 @@ window.SPIROWEB_DATA = {
   },
   "40.6186,20.7808": {
    "current": {
-    "time": "2026-12-23T17:15",
+    "time": "2026-12-23T17:30",
     "interval": 900,
-    "temperature_2m": 5.3,
-    "relative_humidity_2m": 86,
-    "apparent_temperature": 3.1,
+    "temperature_2m": 5.2,
+    "relative_humidity_2m": 87,
+    "apparent_temperature": 3.0,
     "is_day": 0,
     "weather_code": 3,
-    "wind_speed_10m": 4.6
+    "wind_speed_10m": 4.2
    },
    "daily": {
     "time": [
@@ -2262,14 +2262,14 @@ window.SPIROWEB_DATA = {
   },
   "41.9981,21.4254": {
    "current": {
-    "time": "2026-12-23T17:15",
+    "time": "2026-12-23T17:30",
     "interval": 900,
-    "temperature_2m": 8.9,
-    "relative_humidity_2m": 89,
-    "apparent_temperature": 7.8,
+    "temperature_2m": 8.6,
+    "relative_humidity_2m": 90,
+    "apparent_temperature": 7.4,
     "is_day": 0,
     "weather_code": 3,
-    "wind_speed_10m": 2.6
+    "wind_speed_10m": 2.9
    },
    "daily": {
     "time": [
@@ -2311,14 +2311,14 @@ window.SPIROWEB_DATA = {
   },
   "41.9987,20.9714": {
    "current": {
-    "time": "2026-12-23T17:15",
+    "time": "2026-12-23T17:30",
     "interval": 900,
-    "temperature_2m": 7.7,
-    "relative_humidity_2m": 87,
-    "apparent_temperature": 6.3,
+    "temperature_2m": 7.4,
+    "relative_humidity_2m": 88,
+    "apparent_temperature": 6.0,
     "is_day": 0,
     "weather_code": 3,
-    "wind_speed_10m": 2.9
+    "wind_speed_10m": 2.4
    },
    "daily": {
     "time": [
@@ -2350,24 +2350,24 @@ window.SPIROWEB_DATA = {
      -1.1
     ],
     "precipitation_probability_max": [
+     65,
      63,
-     68,
-     56,
-     46,
+     74,
+     50,
      0
     ]
    }
   },
   "41.7961,20.9082": {
    "current": {
-    "time": "2026-12-23T17:15",
+    "time": "2026-12-23T17:30",
     "interval": 900,
-    "temperature_2m": 7.3,
+    "temperature_2m": 7.1,
     "relative_humidity_2m": 90,
-    "apparent_temperature": 5.8,
+    "apparent_temperature": 5.6,
     "is_day": 0,
     "weather_code": 61,
-    "wind_speed_10m": 3.2
+    "wind_speed_10m": 3.4
    },
    "daily": {
     "time": [
@@ -2409,11 +2409,11 @@ window.SPIROWEB_DATA = {
   },
   "41.5244,20.5242": {
    "current": {
-    "time": "2026-12-23T17:15",
+    "time": "2026-12-23T17:30",
     "interval": 900,
-    "temperature_2m": 8.6,
-    "relative_humidity_2m": 71,
-    "apparent_temperature": 6.8,
+    "temperature_2m": 8.5,
+    "relative_humidity_2m": 72,
+    "apparent_temperature": 6.7,
     "is_day": 0,
     "weather_code": 61,
     "wind_speed_10m": 1.9
@@ -2448,24 +2448,24 @@ window.SPIROWEB_DATA = {
      0.2
     ],
     "precipitation_probability_max": [
-     40,
+     60,
+     5,
      3,
-     3,
-     0,
+     1,
      0
     ]
    }
   },
   "41.1778,20.6783": {
    "current": {
-    "time": "2026-12-23T17:15",
+    "time": "2026-12-23T17:30",
     "interval": 900,
-    "temperature_2m": 8.4,
-    "relative_humidity_2m": 77,
-    "apparent_temperature": 6.1,
+    "temperature_2m": 8.2,
+    "relative_humidity_2m": 78,
+    "apparent_temperature": 5.9,
     "is_day": 0,
     "weather_code": 61,
-    "wind_speed_10m": 6.8
+    "wind_speed_10m": 6.9
    },
    "daily": {
     "time": [
@@ -2507,11 +2507,11 @@ window.SPIROWEB_DATA = {
   },
   "41.0297,21.3292": {
    "current": {
-    "time": "2026-12-23T17:15",
+    "time": "2026-12-23T17:30",
     "interval": 900,
     "temperature_2m": 6.4,
-    "relative_humidity_2m": 84,
-    "apparent_temperature": 4.3,
+    "relative_humidity_2m": 83,
+    "apparent_temperature": 4.2,
     "is_day": 0,
     "weather_code": 61,
     "wind_speed_10m": 4.7
