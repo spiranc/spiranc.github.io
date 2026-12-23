@@ -9,7 +9,6 @@
 
   var DATA = window.SPIROWEB_DATA || {};
   var LINKS = window.SPIROWEB_LINKS || [];
-  var GAMES = window.SPIROWEB_GAMES || {};
 
   /** Aktuelle Seiten-URL ohne Sprungmarke (für Teilen-Links). */
   function pageUrl() {
@@ -213,13 +212,11 @@
   }
 
   /* ------------------------------------------------------------------------
-     Hilfsdaten: TV-/Radio-Zähler im Hero
+     Hilfsdaten: Radio-Zähler im Hero
      ------------------------------------------------------------------------ */
   function renderHeroCounts() {
     var radios = (DATA.radios || []).length;
-    var tv = (DATA.tv || []).length;
     $all('[data-radio-count]').forEach(function (node) { node.textContent = String(radios); });
-    $all('[data-tv-count]').forEach(function (node) { node.textContent = String(tv); });
   }
 
   /* ------------------------------------------------------------------------
@@ -925,30 +922,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     04 · TV Shqip Live (Karten mit Link zur offiziellen Live-Seite)
-     ------------------------------------------------------------------------ */
-  function initTv() {
-    var grid = document.getElementById('tv-grid');
-    var channels = DATA.tv || [];
-    if (!grid || !channels.length) return;
-    grid.innerHTML = channels.map(function (ch) {
-      var href = normalizeSite(ch.href) || normalizeSite(ch.site);
-      if (!href) return '';
-      var letter = String(ch.name || '?').trim().charAt(0).toUpperCase();
-      var logo = ch.logo
-        ? '<img src="' + esc(ch.logo) + '" alt="' + esc(ch.name) + '" loading="lazy" decoding="async" />'
-        : '<span aria-hidden="true">' + esc(letter) + '</span>';
-      return '<a class="tv-card"' + linkAttrs(href) + '>' +
-        '<span class="tv-logo">' + logo + '</span>' +
-        '<h3 class="tv-name">' + esc(ch.name) + '</h3>' +
-        (ch.city ? '<p class="tv-city">' + esc(ch.city) + '</p>' : '') +
-        '<span class="tv-cta">Shiko live <span aria-hidden="true">↗</span></span>' +
-      '</a>';
-    }).join('');
-  }
-
-  /* ------------------------------------------------------------------------
-     05 · Moti (live über Open-Meteo, kein API-Key nötig)
+     04 · Moti (live über Open-Meteo, kein API-Key nötig)
      ------------------------------------------------------------------------ */
   var WEATHER_CITIES = [
     {
@@ -1190,64 +1164,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     06 · Fjalori (Google Translate) & Lojra
-     ------------------------------------------------------------------------ */
-  function initTranslator() {
-    var form = document.getElementById('fjalori-form');
-    if (!form) return;
-    var text = document.getElementById('text');
-    var lang1 = document.getElementById('lang1');
-    var lang2 = document.getElementById('lang2');
-    var submit = document.getElementById('submit');
-    if (!text || !lang1 || !lang2 || !submit) return;
-
-    function sync() {
-      submit.disabled = !text.value.trim();
-    }
-    function translate() {
-      var value = text.value.trim();
-      if (!value) return;
-      var from = lang1.value || 'auto';
-      var to = lang2.value || 'sq';
-      var url = 'https://translate.google.com/?sl=' + encodeURIComponent(from) +
-        '&tl=' + encodeURIComponent(to) +
-        '&text=' + encodeURIComponent(value) + '&op=translate';
-      window.open(url, '_blank', 'noopener,noreferrer');
-    }
-    text.addEventListener('input', sync);
-    text.addEventListener('keydown', function (event) {
-      if ((event.metaKey || event.ctrlKey) && event.key === 'Enter') {
-        event.preventDefault();
-        translate();
-      }
-    });
-    form.addEventListener('submit', function (event) {
-      event.preventDefault();
-      translate();
-    });
-    sync();
-  }
-
-  function renderGames() {
-    var grid = document.getElementById('games-grid');
-    if (!grid) return;
-    var labels = { logic: 'Lojra logjike', action: 'Lojra aksioni', sport: 'Lojra sporti' };
-    var html = Object.keys(GAMES).map(function (key) {
-      var links = GAMES[key] || [];
-      return '<div class="game-group">' +
-        '<h4 class="game-group-title">' + esc(labels[key] || key) + '</h4>' +
-        '<div class="game-links">' + links.map(function (pair) {
-          var url = normalizeSite(pair[1]);
-          if (!url) return '';
-          return '<a class="game-link"' + linkAttrs(url) + '>' + esc(pair[0]) + ' <span aria-hidden="true">↗</span></a>';
-        }).join('') + '</div>' +
-      '</div>';
-    }).join('');
-    grid.innerHTML = html || '<p class="feed-empty">Nuk ka lojra për momentin.</p>';
-  }
-
-  /* ------------------------------------------------------------------------
-     07 · Lidhje të rekomanduara
+     05 · Lidhje të rekomanduara
      ------------------------------------------------------------------------ */
   function linkIcon(name) {
     var open = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">';
@@ -1291,7 +1208,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     08 · Mediat Shqiptare („më shumë“ / „më pak“)
+     06 · Mediat Shqiptare („më shumë“ / „më pak“)
      ------------------------------------------------------------------------ */
   function initMedia() {
     var btn = document.getElementById('media-more');
@@ -1702,10 +1619,7 @@
     initLiveNews();
     initCategoryTabs();
     initRadio();
-    initTv();
     initWeather();
-    initTranslator();
-    renderGames();
     renderLinks();
     initMedia();
   });

@@ -454,33 +454,12 @@ a.panel-footer { text-decoration: none; display: flex; align-items: center; just
 .mini-btn.ghost:hover { color: var(--s-text); border-color: var(--s-line-strong); }
 
 /* --------------------------------------------------------------------------
-   04 · TV Live
-   -------------------------------------------------------------------------- */
-.tv-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(196px, 1fr)); gap: .9rem; }
-.tv-card {
-  display: flex; flex-direction: column; gap: .75rem; padding: .9rem; text-align: center;
-  border: 1px solid var(--s-line); border-radius: 12px; text-decoration: none;
-  background: linear-gradient(145deg, hsla(0, 0%, 100%, .045), hsla(0, 0%, 100%, .015));
-  transition: transform .2s ease, border-color .2s ease, background .2s ease;
-}
-.tv-card:hover { transform: translateY(-3px); border-color: var(--s-line-cyan); background: linear-gradient(145deg, hsla(0, 0%, 100%, .07), hsla(0, 0%, 100%, .02)); }
-.tv-logo {
-  display: grid; place-items: center; height: 96px; padding: .7rem; border-radius: 10px;
-  background: #f3f6fb;
-}
-.tv-logo img { max-height: 62px; max-width: 82%; width: auto; object-fit: contain; display: block; }
-.tv-logo span { font-family: Fraunces, serif; font-style: italic; font-size: 1.4rem; color: #0b1220; }
-.tv-name { margin: 0; font-size: .95rem; font-weight: 700; letter-spacing: -.01em; color: var(--s-text); }
-.tv-city { margin: -.45rem 0 0; font-size: .7rem; color: var(--s-faint); }
-.tv-cta { display: inline-flex; align-items: center; justify-content: center; gap: .4rem; margin-top: auto; padding-top: .35rem; color: var(--s-cyan); font-size: .64rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
-
-/* --------------------------------------------------------------------------
-   05 · Moti
+   04 · Moti
    -------------------------------------------------------------------------- */
 .weather-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .8rem; margin-bottom: 1.2rem; }
 .pill-tabs { display: flex; flex-wrap: wrap; gap: .45rem; }
 .select-wrap { display: inline-flex; align-items: center; gap: .55rem; color: var(--s-faint); font-size: .64rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; }
-.select-wrap select, .trans-grid select {
+.select-wrap select {
   padding: .55rem .8rem; border: 1px solid var(--s-line); border-radius: 8px;
   background: #0b1018; color: var(--s-text); font-size: .8rem; letter-spacing: 0; text-transform: none;
 }
@@ -518,43 +497,7 @@ a.panel-footer { text-decoration: none; display: flex; align-items: center; just
 .weather-error a { color: var(--s-cyan); }
 
 /* --------------------------------------------------------------------------
-   06 · Fjalori & Lojra
-   -------------------------------------------------------------------------- */
-.tools-layout { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 1.1rem; align-items: start; }
-.tool-card { display: flex; flex-direction: column; gap: .7rem; padding: clamp(1.1rem, 2.2vw, 1.6rem); }
-.tool-desc { margin: 0 0 .2rem; color: var(--s-muted); font-size: .82rem; line-height: 1.55; }
-.trans-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; }
-.trans-grid label { display: flex; flex-direction: column; gap: .35rem; color: var(--s-faint); font-size: .6rem; font-weight: 600; letter-spacing: .15em; text-transform: uppercase; }
-.trans-grid select { width: 100%; }
-#text {
-  width: 100%; padding: .75rem .85rem; border: 1px solid var(--s-line); border-radius: 9px;
-  background: rgba(6, 9, 15, .7); color: var(--s-text); font-size: .86rem; line-height: 1.5; resize: vertical; min-height: 110px;
-}
-#text::placeholder { color: var(--s-faint); }
-#text:focus { outline: none; border-color: var(--s-cyan); box-shadow: 0 0 0 3px rgba(125, 211, 252, .12); }
-.solid-btn {
-  display: inline-flex; align-items: center; justify-content: center; gap: .6rem; align-self: flex-start;
-  padding: .82rem 1.4rem; border: 0; border-radius: 8px; cursor: pointer;
-  background: linear-gradient(110deg, var(--s-cyan), var(--s-cyan-strong)); color: #06111a;
-  font-size: .72rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
-  box-shadow: 0 12px 34px rgba(56, 189, 248, .22); transition: transform .16s ease, filter .16s ease;
-}
-.solid-btn:hover:not(:disabled) { transform: translateY(-2px); filter: brightness(1.06); }
-.solid-btn:disabled { opacity: .4; cursor: not-allowed; box-shadow: none; }
-.tool-hint { margin: 0; color: var(--s-faint); font-size: .64rem; letter-spacing: .05em; }
-.games-grid { display: flex; flex-direction: column; gap: 1rem; margin-top: .2rem; }
-.game-group-title { margin: 0 0 .5rem; color: var(--s-violet); font-size: .62rem; font-weight: 700; letter-spacing: .17em; text-transform: uppercase; }
-.game-links { display: flex; flex-wrap: wrap; gap: .4rem; }
-.game-link {
-  display: inline-flex; align-items: center; gap: .35rem; padding: .42rem .65rem;
-  border: 1px solid var(--s-line); border-radius: 7px; background: rgba(255, 255, 255, .025);
-  color: rgba(244, 247, 251, .82); font-size: .72rem; text-decoration: none;
-  transition: color .16s ease, border-color .16s ease, background .16s ease;
-}
-.game-link:hover { color: var(--s-cyan); border-color: var(--s-line-cyan); background: rgba(125, 211, 252, .07); }
-
-/* --------------------------------------------------------------------------
-   07 · Lidhje të rekomanduara
+   05 · Lidhje të rekomanduara
    -------------------------------------------------------------------------- */
 .links-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: .9rem; align-items: start; }
 .link-group {
@@ -586,7 +529,7 @@ a.panel-footer { text-decoration: none; display: flex; align-items: center; just
 .link-group-list li.is-internal a::before { content: "↗"; }
 
 /* --------------------------------------------------------------------------
-   08 · Mediat Shqiptare
+   06 · Mediat Shqiptare
    -------------------------------------------------------------------------- */
 .media-grid {
   list-style: none; margin: 0; padding: 0;
@@ -676,7 +619,6 @@ a.panel-footer { text-decoration: none; display: flex; align-items: center; just
   .news-more { grid-template-columns: 1fr; }
   .radio-layout { grid-template-columns: 1fr; }
   .radio-player { position: static; }
-  .tools-layout { grid-template-columns: 1fr; }
   .forecast-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .45rem; }
 }
 
@@ -693,10 +635,6 @@ a.panel-footer { text-decoration: none; display: flex; align-items: center; just
   .news-grid { grid-template-columns: 1fr; }
   .radio-list { grid-template-columns: 1fr; max-height: 460px; }
   .radio-search { max-width: none; flex-basis: 100%; }
-  .tv-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
-  .tv-card { padding: .7rem; }
-  .tv-logo { height: 78px; }
-  .tv-logo img { max-height: 46px; }
   .media-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .25rem .7rem; }
   .media-grid a { font-size: .76rem; }
   .forecast-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -705,12 +643,10 @@ a.panel-footer { text-decoration: none; display: flex; align-items: center; just
   .news-row-source { display: none; }
   .link-group-list { grid-template-columns: 1fr; }
   .footer-grid { grid-template-columns: 1fr; gap: 1.6rem; }
-  .trans-grid { grid-template-columns: 1fr; }
   .mini-player { right: .75rem; left: .75rem; bottom: .75rem; width: auto; }
 }
 
 @media (max-width: 420px) {
-  .tv-grid { grid-template-columns: 1fr 1fr; }
   .forecast-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
@@ -738,10 +674,6 @@ a.panel-footer { text-decoration: none; display: flex; align-items: center; just
 body.has-mini-player .site-footer { padding-bottom: 6rem; }
 .mini-player.is-error { border-color: rgba(252, 165, 165, .45); }
 .mini-player.is-error #mini-status { color: var(--s-danger); }
-
-.tv-logo { overflow: hidden; }
-.tv-logo img { transition: transform .3s ease; }
-.tv-card:hover .tv-logo img { transform: scale(1.04); }
 
 .forecast-name i { font-style: normal; color: var(--s-faint); letter-spacing: .04em; font-weight: 600; margin-left: .15rem; }
 .forecast-rain { line-height: 1.3; }
