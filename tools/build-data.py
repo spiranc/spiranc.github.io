@@ -3,7 +3,7 @@
 Spiroweb – Snapshot-Builder
 ---------------------------
 Holt die öffentlichen Portal-Inhalte der Datenquelle (Nachrichten-XML, Radio-API,
-TV-Liste, RSS-Feeds, Wetter-Fallback) und legt
+RSS-Feeds, Wetter-Fallback) und legt
 sie als statische Datendateien + Bilder im Projekt ab. So läuft die Seite komplett
 ohne Werbung, ohne Tracker und ohne Server. Das eigene Branding (Logo, Icons,
 OG-Bild) wird NICHT von der Quelle geladen, sondern liegt in images/.
@@ -426,55 +426,7 @@ def build_radios():
 
 
 # --------------------------------------------------------------------------
-# 3. TV-Sender
-# --------------------------------------------------------------------------
-def build_tv():
-    print("• TV-Sender …")
-    page = fetch_text(f"{BASE}/tv.html")
-    out = []
-    seen = set()
-    for m in re.finditer(r'<li class="col-md-3 isotope-item[^"]*">([\s\S]*?)</li>', page):
-        b = m.group(1)
-        href = (re.search(r'<a href="([^"]+)"', b) or [None, ""])[1]
-        img = (re.search(r'<img[^>]*src="([^"]+)"', b) or [None, ""])[1]
-        name = clean((re.search(r"<b>([\s\S]*?)</b>", b) or [None, ""])[1])
-        city = clean((re.search(r"</b><br>\s*([^<]+)<br>", b) or [None, ""])[1])
-        site = (re.search(r'<a href="([^"]+)">www\.', b) or [None, ""])[1]
-        if not name or name in seen:
-            continue
-        seen.add(name)
-        local_img = ""
-        if img:
-            base_name = os.path.basename(img)
-            dest = os.path.join(ROOT, "images", "tv", base_name)
-            if not os.path.exists(dest):
-                save_binary(f"{BASE}/{img}", dest, 500_000)
-            if os.path.exists(dest):
-                local_img = f"images/tv/{base_name}"
-        out.append({"name": name, "city": city, "href": href, "site": site, "logo": local_img})
-
-    # Slow TV (GjirafaVideo) – Online-Kanal ohne klassischen TV-Listen-Eintrag
-    if not any(c["name"].strip().lower() in ("slow tv", "slowtv") for c in out):
-        slow_logo = ""
-        slow_dest = os.path.join(ROOT, "images", "tv", "slow-tv.png")
-        if not os.path.exists(slow_dest):
-            save_binary("https://g0eylj1rzj.gjirafa.net/storage/images/channel/desktop/slow-tv.jpg", slow_dest, 300_000)
-        if os.path.exists(slow_dest):
-            slow_logo = "images/tv/slow-tv.png"
-        out.append({
-            "name": "Slow TV",
-            "city": "Online · GjirafaVideo",
-            "href": "https://video.gjirafa.com/slow-tv",
-            "site": "https://video.gjirafa.com/slow-tv",
-            "logo": slow_logo,
-        })
-
-    print(f"   {len(out)} Sender")
-    return out
-
-
-# --------------------------------------------------------------------------
-# 4. RSS-Feeds der Rubriken "Lajmet e fundit"
+# 3. RSS-Feeds der Rubriken "Lajmet e fundit"
 # --------------------------------------------------------------------------
 FEEDS = [
     ("kosove", "Kosovë", [
@@ -534,7 +486,7 @@ def build_feeds():
 
 
 # --------------------------------------------------------------------------
-# 5b. Wetter-Snapshot (Fallback, falls Open-Meteo offline/nicht erreichbar ist)
+# 4b. Wetter-Snapshot (Fallback, falls Open-Meteo offline/nicht erreichbar ist)
 # --------------------------------------------------------------------------
 WEATHER_PLACES = [
     ("Kosovë", [("Prishtinë", 42.6629, 21.1655), ("Prizren", 42.2139, 20.7397),
@@ -577,7 +529,6 @@ def main():
     news = build_news()
     prune_news_images(news)
     radios = build_radios()
-    tv = build_tv()
     feeds = build_feeds()
     weather = build_weather()
 
@@ -585,7 +536,6 @@ def main():
         "generatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
         "news": news,
         "radios": radios,
-        "tv": tv,
         "categories": feeds,
         "weather": weather,
     }
