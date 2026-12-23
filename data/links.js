@@ -1,4 +1,4 @@
-/* Lidhje të rekomanduara & Lojra – të zgjedhura për Spiroweb */
+/* Lidhje të rekomanduara – të zgjedhura për Spiroweb */
 window.SPIROWEB_LINKS = [
   {
     icon: "music",
@@ -191,39 +191,3 @@ window.SPIROWEB_LINKS = [
     ]
   }
 ];
-
-window.SPIROWEB_GAMES = {
-  logic: [
-    ["Shah", "https://www.playok.com/sq/shah/"],
-    ["Dogërgjik", "https://www.playok.com/sq/dogergjik/"],
-    ["Loja e ketit", "https://www.playok.com/sq/ludo/"],
-    ["Zhol", "https://www.playok.com/sq/zhol/"],
-    ["Reversi", "https://www.playok.com/sq/reversi/"],
-    ["Tabel Kuadrate", "https://www.playok.com/sq/tabelkuadrate/"],
-    ["Domino", "https://www.playok.com/sq/domino/"]
-  ],
-  action: [
-    ["Super Mario", "http://www.scumlabs.com/arcade/super-mario-flash/"],
-    ["Pac Man", "http://www.flashpacman.info/pacman-neave-classic.php"],
-    ["Super Kid", "http://www.freearcade.com/Superkid.jav/Superkid.html"],
-    ["Nobby Nuss", "http://ww5.freearcade.com/Nobby.jav/Nobby.html"],
-    ["Counter Strike", "http://www.arcadestreet.com/counter-strike-lite.htm"],
-    ["Flash Strike", "http://www.arcadestreet.com/flash-strike.htm"],
-    ["Web War", "http://www.thepcmanwebsite.com/media/web_war/web_war.shtml"],
-    ["Gjuetar", "http://ww9.freearcade.com/Hunt.jav/Hunt.html"]
-  ],
-  sport: [
-    ["Ping Pong", "http://www.miniclip.com/games/table-tennis/en/"],
-    ["Air Hockey", "http://www.candystand.com/play/air-hockey-extreme"],
-    ["Basketball", "http://www.shockwave.com/gamelanding/basketball.jsp"],
-    ["Street Ball", "http://www.shockwave.com/contentPlay/shockwave.jsp?id=streetballshowdown"],
-    ["Bowling", "http://www.y8.com/games/disco_bowling"],
-    ["Tenis", "http://www.candystand.com/play/match-point-tennis"],
-    ["Futboll", "http://www.shockwave.com/gamelanding/shockwave_soccer.jsp"],
-    ["Hockey", "http://www.candystand.com/play/slapshot-shootout"],
-    ["3D Rally Racing", "http://www.arcadestreet.com/3d-rally-racing.htm"],
-    ["Burning Rubber", "http://www.shockwave.com/gamelanding/burninrubber.jsp"],
-    ["Redline Rumble", "http://www.shockwave.com/gamelanding/redline_rumble.jsp"],
-    ["Auto Shkolla", "http://www.arcadestreet.com/driver-s-ed.htm"]
-  ]
-};
