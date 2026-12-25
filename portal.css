@@ -688,3 +688,100 @@ body.has-mini-player .site-footer { padding-bottom: 6rem; }
 @media (max-width: 700px) {
   .radio-layout { gap: .8rem; }
 }
+
+/* --------------------------------------------------------------------------
+   04 · Webcam Live
+   -------------------------------------------------------------------------- */
+.webcam-layout { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(320px, .85fr); gap: 1.2rem; align-items: start; }
+.webcam-browser { padding: 1.1rem; min-width: 0; }
+.webcam-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem; margin-bottom: .9rem; }
+.webcam-filters { display: flex; flex-wrap: wrap; gap: .35rem; }
+.webcam-filter {
+  padding: .4rem .66rem; border: 1px solid transparent; border-radius: 7px;
+  background: transparent; color: var(--s-muted); cursor: pointer;
+  font-size: .66rem; font-weight: 600; letter-spacing: .05em;
+  transition: color .16s ease, background .16s ease, border-color .16s ease;
+}
+.webcam-filter:hover { color: var(--s-text); background: rgba(255, 255, 255, .04); }
+.webcam-filter.is-active { color: var(--s-cyan); border-color: var(--s-line-cyan); background: rgba(125, 211, 252, .09); }
+.webcam-search { flex: 1 1 160px; max-width: 220px; }
+
+.webcam-grid {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .45rem;
+  max-height: 640px; overflow-y: auto; padding-right: .3rem;
+  scrollbar-width: thin; scrollbar-color: rgba(125, 211, 252, .35) transparent;
+}
+.webcam-grid::-webkit-scrollbar { width: 8px; }
+.webcam-grid::-webkit-scrollbar-thumb { background: rgba(125, 211, 252, .28); border-radius: 999px; }
+.webcam-item {
+  display: flex; align-items: center; gap: .65rem; width: 100%; padding: .55rem .6rem;
+  border: 1px solid transparent; border-radius: 10px; background: rgba(255, 255, 255, .018);
+  color: var(--s-text); text-align: left; cursor: pointer;
+  transition: background .16s ease, border-color .16s ease;
+}
+.webcam-item:hover { background: rgba(125, 211, 252, .06); border-color: rgba(125, 211, 252, .14); }
+.webcam-item.is-active { border-color: var(--s-line-cyan); background: rgba(125, 211, 252, .1); }
+.webcam-thumb {
+  display: grid; place-items: center; width: 42px; height: 42px; flex-shrink: 0;
+  border-radius: 9px; border: 1px solid rgba(125, 211, 252, .2); color: var(--s-cyan);
+  background: radial-gradient(circle at 30% 25%, rgba(125, 211, 252, .18), rgba(167, 139, 250, .09) 60%, transparent), rgba(7, 11, 18, .8);
+}
+.webcam-thumb svg { width: 20px; height: 20px; }
+.webcam-item-info { display: flex; flex-direction: column; gap: .16rem; min-width: 0; flex: 1; }
+.webcam-item-name { color: var(--s-text); font-size: .78rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.webcam-item-meta { color: var(--s-faint); font-size: .62rem; letter-spacing: .03em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.webcam-item.is-active .webcam-item-name { color: var(--s-cyan); }
+
+.webcam-player { position: sticky; top: 104px; display: flex; flex-direction: column; gap: 1rem; min-width: 0; }
+.webcam-stage {
+  position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden;
+  border-radius: 10px; border: 1px solid var(--s-line-cyan);
+  background: radial-gradient(ellipse at 50% 35%, rgba(125, 211, 252, .08), transparent 60%), #05070c;
+}
+.webcam-stage video { width: 100%; height: 100%; display: block; background: #000; object-fit: cover; cursor: pointer; }
+.webcam-placeholder {
+  position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .65rem;
+  padding: 1rem; text-align: center; color: var(--s-muted); font-size: .76rem; line-height: 1.45;
+  background: radial-gradient(ellipse at 50% 30%, rgba(125, 211, 252, .07), transparent 62%), rgba(5, 8, 13, .86);
+}
+.webcam-placeholder svg { color: var(--s-cyan); opacity: .8; }
+.webcam-live-badge {
+  position: absolute; top: .7rem; left: .7rem; display: inline-flex; align-items: center; gap: .35rem;
+  padding: .22rem .5rem; border-radius: 5px; background: rgba(5, 9, 15, .78); border: 1px solid rgba(125, 211, 252, .28);
+  color: var(--s-cyan-strong); font-size: .56rem; font-weight: 700; letter-spacing: .16em;
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+}
+.webcam-live-badge b { width: 6px; height: 6px; border-radius: 50%; background: #67e8f9; box-shadow: 0 0 10px #67e8f9; animation: webcam-pulse 1.6s ease-in-out infinite; }
+@keyframes webcam-pulse { 50% { opacity: .35; } }
+
+.webcam-head { display: flex; align-items: flex-start; justify-content: space-between; gap: .8rem; }
+.webcam-controls { gap: .75rem; }
+.webcam-controls .play-btn { width: 50px; height: 50px; }
+.webcam-controls .volume-wrap { gap: .5rem; }
+#webcam-volume { flex: 1; min-width: 0; accent-color: var(--s-cyan); cursor: pointer; }
+#webcam-volume:disabled, .webcam-controls button:disabled { opacity: .4; cursor: not-allowed; }
+.webcam-player:fullscreen {
+  position: static; width: 100vw; height: 100vh; max-width: none; padding: 1rem; border: 0; border-radius: 0;
+  background: #05070c; overflow: hidden; justify-content: center;
+}
+.webcam-player:fullscreen .webcam-stage { flex: 1 1 auto; min-height: 0; aspect-ratio: auto; }
+.webcam-player:fullscreen .webcam-stage video { object-fit: contain; }
+
+.webcam-grid .feed-empty { grid-column: 1 / -1; }
+
+@media (max-width: 1100px) {
+  .webcam-layout { grid-template-columns: minmax(0, 1.05fr) minmax(300px, .95fr); }
+}
+@media (max-width: 900px) {
+  .webcam-layout { grid-template-columns: 1fr; }
+  .webcam-player { position: static; }
+  .webcam-grid { max-height: 430px; }
+}
+@media (max-width: 700px) {
+  .webcam-grid { grid-template-columns: 1fr; max-height: 360px; }
+  .webcam-search { max-width: none; flex-basis: 100%; }
+  .webcam-controls .play-btn { width: 46px; height: 46px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .webcam-live-badge b { animation: none; }
+}

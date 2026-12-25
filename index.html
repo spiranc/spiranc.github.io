@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Spiroweb – Fillo Këtu | Lajme, Radio, Moti, Mediat Shqiptare</title>
-  <meta name="description" content="Spiroweb – portali shqiptar për informacion dhe argëtim: lajme të fundit, radio live, moti, lidhje të dobishme dhe mediat shqiptare. Pa reklama." />
-  <meta name="keywords" content="Spiroweb, lajme shqip, radio shqip, moti në Kosovë, moti në Shqipëri, mediat shqiptare, Kosova, Shqipëria, Maqedonia" />
+  <title>Spiroweb – Fillo Këtu | Lajme, Radio, Webcam, Moti, Mediat Shqiptare</title>
+  <meta name="description" content="Spiroweb – portali shqiptar për informacion dhe argëtim: lajme të fundit, radio live, webcam live, moti, lidhje të dobishme dhe mediat shqiptare. Pa reklama." />
+  <meta name="keywords" content="Spiroweb, lajme shqip, radio shqip, webcam Kosovë, kamera live, moti në Kosovë, moti në Shqipëri, mediat shqiptare, Kosova, Shqipëria, Maqedonia" />
   <meta property="og:title" content="Spiroweb – Fillo Këtu" />
-  <meta property="og:description" content="Lajme, radio live, moti dhe mediat shqiptare – të gjitha në një vend, pa reklama." />
+  <meta property="og:description" content="Lajme, radio live, webcam live, moti dhe mediat shqiptare – të gjitha në një vend, pa reklama." />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="images/spiroweb-og.png" />
   <meta property="og:site_name" content="Spiroweb" />
@@ -59,6 +59,7 @@
       <nav class="nav-main" aria-label="Navigimi kryesor">
         <a href="#lajme" class="nav-link">Lajme</a>
         <a href="#rubrikat" class="nav-link">Rubrikat</a>
+        <a href="#webcam" class="nav-link">Webcam</a>
         <a href="#moti" class="nav-link">Moti</a>
         <a href="#mediat" class="nav-link">Mediat</a>
         <a href="#lidhje" class="nav-link">Lidhje</a>
@@ -75,6 +76,7 @@
       <a href="#lajme" class="nav-mobile">Lajme</a>
       <a href="#rubrikat" class="nav-mobile">Rubrikat</a>
       <a href="#radio" class="nav-mobile">Radio Live</a>
+      <a href="#webcam" class="nav-mobile">Webcam Live</a>
       <a href="#moti" class="nav-mobile">Moti</a>
       <a href="#lidhje" class="nav-mobile">Lidhje të rekomanduara</a>
       <a href="#mediat" class="nav-mobile">Mediat Shqiptare</a>
@@ -118,7 +120,7 @@
             <a href="#lajme" class="hero-cta">Lajmet e fundit <span aria-hidden="true">↗</span></a>
             <a href="#radio" class="hero-cta ghost">Dëgjo Radio <span aria-hidden="true">▶</span></a>
           </div>
-          <div class="hero-footnote"><span>01</span> LAJME <i></i> RADIO <i></i> MOTI <i></i> MEDIAT</div>
+          <div class="hero-footnote"><span>01</span> LAJME <i></i> RADIO <i></i> WEBCAM <i></i> MOTI <i></i> MEDIAT</div>
         </div>
 
         <aside class="studio-panel" aria-label="Spiroweb Live përmbledhje">
@@ -130,6 +132,7 @@
           <div class="panel-services">
             <div><span>01</span><b>Lajme</b><i>Në kohë reale</i></div>
             <div><span>02</span><b>Radio Live</b><i><span data-radio-count>77</span> stacione</i></div>
+            <div><span>03</span><b>Webcam Live</b><i><span data-webcam-count>24</span> kamera</i></div>
           </div>
           <a href="#lajme" class="panel-footer"><span>FILLO KËTU</span><span class="panel-arrow">↗</span></a>
         </aside>
@@ -248,11 +251,74 @@
       </div>
     </section>
 
-    <!-- 04 · Moti -->
+    <!-- 04 · Webcam Live -->
+    <section id="webcam" class="portal-section portal-section--alt">
+      <div class="portal-inner">
+        <header class="portal-head">
+          <p class="section-index">04 / WEBCAM LIVE</p>
+          <h2 class="portal-title">Kamerat <span class="portal-accent">Live</span></h2>
+          <p class="portal-sub">Pamje live nga kamerat publike në Kosovë. Zgjidh një kamerë dhe shiko transmetimin direkt në faqe – pa TV dhe pa reklama.</p>
+        </header>
+
+        <div class="webcam-layout">
+          <div class="panel-card webcam-browser">
+            <div class="webcam-toolbar">
+              <div id="webcam-filters" class="webcam-filters" role="group" aria-label="Filtro kamerat sipas rajonit"></div>
+              <label class="radio-search webcam-search">
+                <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <input type="search" id="webcam-search" placeholder="Kërko kamerat…" autocomplete="off" aria-label="Kërko kamerat" />
+              </label>
+            </div>
+            <div id="webcam-grid" class="webcam-grid" role="group" aria-label="Lista e kamerave"></div>
+            <p class="data-note" id="webcam-count"></p>
+          </div>
+
+          <aside class="panel-card webcam-player" id="webcam-player" aria-label="Webcam lojtari">
+            <div class="webcam-stage" id="webcam-stage">
+              <video id="webcam-video" playsinline preload="metadata"></video>
+              <div class="webcam-placeholder" id="webcam-placeholder">
+                <svg xmlns="http://www.w3.org/2000/svg" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 8-6 4 6 4V8Z"/><rect width="14" height="12" x="2" y="6" rx="2"/></svg>
+                <span id="webcam-placeholder-text">Zgjidh një kamerë për të nisur pamjen live</span>
+              </div>
+              <span class="webcam-live-badge" id="webcam-live-badge" hidden><b></b> LIVE</span>
+            </div>
+
+            <div class="webcam-head">
+              <div class="radio-meta">
+                <p class="radio-eyebrow">WEBCAM LIVE</p>
+                <h3 id="webcam-name">Zgjidh një kamerë</h3>
+                <p class="radio-loc" id="webcam-location">Kamera publike në Kosovë</p>
+              </div>
+            </div>
+
+            <div class="radio-controls webcam-controls">
+              <button type="button" id="webcam-toggle" class="play-btn" aria-label="Luaj kamerën" disabled>
+                <svg id="webcam-icon-play" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 21 12 7 20 7 4"/></svg>
+                <svg id="webcam-icon-pause" class="is-hidden" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>
+              </button>
+              <div class="volume-wrap">
+                <button type="button" id="webcam-mute" class="icon-btn" aria-label="Fik volum-in" title="Volumi" disabled>
+                  <svg id="webcam-icon-vol-on" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                  <svg id="webcam-icon-vol-off" class="is-hidden" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="22" y1="9" x2="16" y2="15"/><line x1="16" y1="9" x2="22" y2="15"/></svg>
+                </button>
+                <input type="range" id="webcam-volume" min="0" max="100" value="70" aria-label="Volumi" disabled />
+              </div>
+              <button type="button" id="webcam-fullscreen" class="icon-btn" aria-label="Ekran i plotë" title="Ekran i plotë" disabled>
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/></svg>
+              </button>
+            </div>
+
+            <div class="radio-status" id="webcam-status" role="status">Zgjidh një kamerë nga lista për të filluar.</div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 · Moti -->
     <section id="moti" class="portal-section">
       <div class="portal-inner">
         <header class="portal-head">
-          <p class="section-index">04 / MOTI</p>
+          <p class="section-index">05 / MOTI</p>
           <h2 class="portal-title">Moti <span class="portal-accent">sot</span></h2>
           <p class="portal-sub">Parashikimi aktual dhe 5-ditor për qytetet kryesore të Kosovës, Shqipërisë dhe Maqedonisë.</p>
         </header>
@@ -271,11 +337,11 @@
       </div>
     </section>
 
-    <!-- 05 · Lidhje të rekomanduara -->
+    <!-- 06 · Lidhje të rekomanduara -->
     <section id="lidhje" class="portal-section">
       <div class="portal-inner">
         <header class="portal-head">
-          <p class="section-index">05 / LIDHJE</p>
+          <p class="section-index">06 / LIDHJE</p>
           <h2 class="portal-title">Lidhje të <span class="portal-accent">rekomanduara</span></h2>
           <p class="portal-sub">Muzikë, sport, programe, udhëtime, banka, universitete dhe faqe të dobishme – të zgjedhura me kujdes.</p>
         </header>
@@ -283,11 +349,11 @@
       </div>
     </section>
 
-    <!-- 06 · Mediat Shqiptare -->
+    <!-- 07 · Mediat Shqiptare -->
     <section id="mediat" class="portal-section portal-section--alt">
       <div class="portal-inner">
         <header class="portal-head">
-          <p class="section-index">06 / MEDIAT</p>
+          <p class="section-index">07 / MEDIAT</p>
           <h2 class="portal-title">Mediat <span class="portal-accent">Shqiptare</span></h2>
           <p class="portal-sub">Gazetat, portalet, televizionet dhe radiot kryesore shqiptare – të gjitha në një vend.</p>
         </header>
@@ -425,7 +491,7 @@
               <small>Fillo këtu.</small>
             </span>
           </span>
-          <p>Spiroweb: portali shqiptar për informacion dhe argëtim – lajme, radio live, moti dhe mediat shqiptare në një vend.</p>
+          <p>Spiroweb: portali shqiptar për informacion dhe argëtim – lajme, radio live, webcam, moti dhe mediat shqiptare në një vend.</p>
           <p class="footer-note">Version pa reklama dhe pa gjurmues. Të gjitha lajmet, emrat dhe markat i përkasin burimeve të tyre.</p>
         </div>
         <div class="footer-col">
@@ -433,6 +499,7 @@
           <ul>
             <li><a href="#lidhje">Lidhje të rekomanduara</a></li>
             <li><a href="#radio">Dëgjo Radio Live</a></li>
+            <li><a href="#webcam">Shiko Webcam Live</a></li>
             <li><a href="#lajme">Lajmet e fundit</a></li>
           </ul>
         </div>
@@ -464,6 +531,7 @@
 
   <script src="data/site-data.js"></script>
   <script src="data/links.js"></script>
+  <script src="vendor/hls.min.js"></script>
   <script src="script.js"></script>
 </body>
 </html>

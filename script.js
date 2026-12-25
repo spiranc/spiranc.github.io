@@ -216,7 +216,9 @@
      ------------------------------------------------------------------------ */
   function renderHeroCounts() {
     var radios = (DATA.radios || []).length;
+    var cameras = (DATA.cameras || []).length;
     $all('[data-radio-count]').forEach(function (node) { node.textContent = String(radios); });
+    $all('[data-webcam-count]').forEach(function (node) { node.textContent = String(cameras); });
   }
 
   /* ------------------------------------------------------------------------
@@ -922,7 +924,439 @@
   }
 
   /* ------------------------------------------------------------------------
-     04 · Moti (live über Open-Meteo, kein API-Key nötig)
+     04 · Webcam Live (nur Kameras aus al.m3u, HLS über hls.js / Safari nativ)
+     ------------------------------------------------------------------------ */
+  function initWebcam() {
+    var cameras = DATA.cameras || [];
+    var gridEl = document.getElementById('webcam-grid');
+    if (!gridEl) return;
+    var countEl = document.getElementById('webcam-count');
+    var filtersEl = document.getElementById('webcam-filters');
+    var searchEl = document.getElementById('webcam-search');
+    var playerEl = document.getElementById('webcam-player');
+    var video = document.getElementById('webcam-video');
+    var placeholder = document.getElementById('webcam-placeholder');
+    var placeholderText = document.getElementById('webcam-placeholder-text');
+    var liveBadge = document.getElementById('webcam-live-badge');
+    var nameEl = document.getElementById('webcam-name');
+    var locEl = document.getElementById('webcam-location');
+    var toggleBtn = document.getElementById('webcam-toggle');
+    var iconPlay = document.getElementById('webcam-icon-play');
+    var iconPause = document.getElementById('webcam-icon-pause');
+    var muteBtn = document.getElementById('webcam-mute');
+    var iconVolOn = document.getElementById('webcam-icon-vol-on');
+    var iconVolOff = document.getElementById('webcam-icon-vol-off');
+    var volumeEl = document.getElementById('webcam-volume');
+    var fullBtn = document.getElementById('webcam-fullscreen');
+    var statusEl = document.getElementById('webcam-status');
+
+    if (!video || !statusEl) return;
+
+    var CAMERA_ICON = '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 8-6 4 6 4V8Z"/><rect width="14" height="12" x="2" y="6" rx="2"/></svg>';
+
+    function start(cameras) {
+    var region = 'all';
+    var query = '';
+    var active = null;
+    var hls = null;
+    var streamKind = '';
+    var loadToken = 0;
+
+    video.volume = 0.7;
+    video.muted = false;
+
+    function setStatus(text, cls) {
+      statusEl.textContent = text;
+      statusEl.className = 'radio-status' + (cls ? ' ' + cls : '');
+    }
+
+    function showPlaceholder(text) {
+      if (!placeholder) return;
+      placeholder.hidden = false;
+      if (placeholderText) placeholderText.textContent = text;
+      if (liveBadge) liveBadge.hidden = true;
+    }
+
+    function hidePlaceholder() {
+      if (placeholder) placeholder.hidden = true;
+    }
+
+    function destroyStream() {
+      streamKind = '';
+      if (hls) {
+        try { hls.destroy(); } catch (e) { /* ignorieren */ }
+        hls = null;
+      }
+      try { video.pause(); } catch (e) { /* ignorieren */ }
+      video.removeAttribute('src');
+      try { video.load(); } catch (e) { /* ignorieren */ }
+    }
+
+    function syncPlayButton() {
+      if (!toggleBtn) return;
+      var playing = !video.paused && !video.ended;
+      toggleBtn.disabled = !active;
+      if (iconPlay) iconPlay.classList.toggle('is-hidden', playing);
+      if (iconPause) iconPause.classList.toggle('is-hidden', !playing);
+      toggleBtn.setAttribute('aria-label', playing ? 'Pauzë kamera' : 'Luaj kamerën');
+    }
+
+    function syncVolume() {
+      var silent = video.muted || video.volume === 0;
+      if (muteBtn) muteBtn.setAttribute('aria-label', silent ? 'Aktivizo volumin' : 'Fik volum-in');
+      if (iconVolOn) iconVolOn.classList.toggle('is-hidden', silent);
+      if (iconVolOff) iconVolOff.classList.toggle('is-hidden', !silent);
+      if (volumeEl && document.activeElement !== volumeEl) {
+        volumeEl.value = String(Math.round(video.volume * 100));
+      }
+    }
+
+    function updateControlsEnabled() {
+      var has = !!active;
+      if (toggleBtn) toggleBtn.disabled = !has;
+      if (muteBtn) muteBtn.disabled = !has;
+      if (volumeEl) volumeEl.disabled = !has;
+      if (fullBtn) fullBtn.disabled = !has;
+    }
+
+    function playCurrent() {
+      if (!active) return;
+      var promise;
+      try { promise = video.play(); } catch (e) { return; }
+      if (promise && typeof promise.catch === 'function') {
+        promise.catch(function (err) {
+          if (!err || err.name !== 'NotAllowedError') return;
+          /* Autoplay mit Ton blockiert: stumm starten, Nutzer kann Ton einschalten */
+          video.muted = true;
+          syncVolume();
+          var retry = video.play();
+          if (retry && typeof retry.catch === 'function') retry.catch(function () {});
+        });
+      }
+    }
+
+    function failStream(message) {
+      setStatus(message || 'Kamera nuk është e disponueshme tani. Provo një kamerë tjetër.', 'is-error');
+      showPlaceholder('Kamera nuk është e disponueshme tani');
+      syncPlayButton();
+    }
+
+    function placeText(cam) {
+      return [cam.city, cam.region].filter(function (v, i, arr) {
+        return v && arr.indexOf(v) === i;
+      }).join(' · ');
+    }
+
+    function highlightActive() {
+      $all('.webcam-item', gridEl).forEach(function (btn) {
+        var on = !!active && btn.getAttribute('data-id') === String(active.id);
+        btn.classList.toggle('is-active', on);
+        btn.setAttribute('aria-pressed', String(on));
+      });
+    }
+
+    function loadCamera(cam) {
+      var token = ++loadToken;
+      active = cam;
+      highlightActive();
+      if (nameEl) nameEl.textContent = cam.name;
+      if (locEl) locEl.textContent = placeText(cam) || 'Kosovë';
+      hidePlaceholder();
+      if (liveBadge) liveBadge.hidden = true;
+      setStatus('Duke ngarkuar kamerën ' + cam.name + ' …');
+      destroyStream();
+      updateControlsEnabled();
+      syncPlayButton();
+
+      var url = cam.url;
+      var HlsCtor = window.Hls;
+      var canNative = video.canPlayType && video.canPlayType('application/vnd.apple.mpegurl');
+
+      if (HlsCtor && HlsCtor.isSupported()) {
+        streamKind = 'hls';
+        hls = new HlsCtor({
+          enableWorker: true,
+          lowLatencyMode: false,
+          backBufferLength: 30,
+          maxBufferLength: 12,
+          manifestLoadingTimeOut: 12000,
+          manifestLoadingMaxRetry: 1,
+          manifestLoadingRetryDelay: 500,
+          levelLoadingMaxRetry: 1,
+          fragLoadingMaxRetry: 1
+        });
+        hls.on(HlsCtor.Events.MANIFEST_PARSED, function () {
+          if (token !== loadToken) return;
+          setStatus('Kamera u ngarkua · ' + cam.name);
+          playCurrent();
+        });
+        hls.on(HlsCtor.Events.ERROR, function (event, data) {
+          if (token !== loadToken) return;
+          if (data && data.fatal) {
+            failStream();
+            destroyStream();
+          }
+        });
+        hls.loadSource(url);
+        hls.attachMedia(video);
+      } else if (canNative) {
+        streamKind = 'native';
+        video.src = url;
+        try { video.load(); } catch (e) { /* ignorieren */ }
+        playCurrent();
+      } else {
+        setStatus('Shfletuesi nuk e mbështet transmetimin HLS.', 'is-error');
+        showPlaceholder('Ky shfletues nuk mbështet pamjen live HLS');
+      }
+    }
+
+    /* Video-Ereignisse */
+    video.addEventListener('playing', function () {
+      if (!active || !streamKind) return;
+      hidePlaceholder();
+      if (liveBadge) liveBadge.hidden = false;
+      setStatus('Po luan live · ' + active.name, 'is-live');
+      syncPlayButton();
+    });
+    video.addEventListener('pause', function () {
+      if (active && streamKind && !video.ended && !video.error) {
+        setStatus('Pauzë · ' + active.name);
+      }
+      if (liveBadge) liveBadge.hidden = true;
+      syncPlayButton();
+    });
+    video.addEventListener('waiting', function () {
+      if (active && streamKind) setStatus('Duke u ngarkuar …');
+    });
+    video.addEventListener('error', function () {
+      if (!active || streamKind !== 'native') return;
+      failStream();
+    });
+    video.addEventListener('volumechange', syncVolume);
+    video.addEventListener('click', function () {
+      if (!active) return;
+      if (video.paused) playCurrent(); else video.pause();
+    });
+
+    if (toggleBtn) toggleBtn.addEventListener('click', function () {
+      if (!active) return;
+      if (video.paused) playCurrent(); else video.pause();
+    });
+    if (muteBtn) muteBtn.addEventListener('click', function () {
+      if (!active) return;
+      video.muted = !video.muted;
+      if (!video.muted && video.volume === 0) video.volume = 0.7;
+      syncVolume();
+    });
+    if (volumeEl) volumeEl.addEventListener('input', function () {
+      if (!active) return;
+      var val = Number(volumeEl.value) / 100;
+      video.volume = isFinite(val) ? Math.max(0, Math.min(1, val)) : 0.7;
+      if (video.volume > 0) video.muted = false;
+      syncVolume();
+    });
+    if (fullBtn) fullBtn.addEventListener('click', function () {
+      if (!active) return;
+      if (document.fullscreenElement) {
+        if (document.exitFullscreen) document.exitFullscreen();
+        return;
+      }
+      if (playerEl && playerEl.requestFullscreen) {
+        playerEl.requestFullscreen().catch(function () {});
+      } else if (video.webkitEnterFullscreen) {
+        video.webkitEnterFullscreen();
+      } else if (video.requestFullscreen) {
+        video.requestFullscreen();
+      }
+    });
+    document.addEventListener('fullscreenchange', function () {
+      if (fullBtn) fullBtn.setAttribute('aria-label', document.fullscreenElement ? 'Dil nga ekrani i plotë' : 'Ekran i plotë');
+    });
+
+    /* Liste, Filter und Suche */
+    function filteredCameras() {
+      var q = normText(query).trim();
+      return cameras.filter(function (cam) {
+        if (region !== 'all' && cam.region !== region) return false;
+        if (!q) return true;
+        return normText(cam.name).indexOf(q) !== -1 ||
+          normText(cam.city).indexOf(q) !== -1 ||
+          normText(cam.region).indexOf(q) !== -1;
+      });
+    }
+
+    function renderFilters() {
+      if (!filtersEl) return;
+      var regions = [];
+      cameras.forEach(function (cam) {
+        if (cam.region && regions.indexOf(cam.region) === -1) regions.push(cam.region);
+      });
+      var html = '<button type="button" class="webcam-filter' + (region === 'all' ? ' is-active' : '') + '" data-region="all" aria-pressed="' + (region === 'all') + '">Të gjitha</button>';
+      html += regions.map(function (r) {
+        return '<button type="button" class="webcam-filter' + (region === r ? ' is-active' : '') + '" data-region="' + esc(r) + '" aria-pressed="' + (region === r) + '">' + esc(r) + '</button>';
+      }).join('');
+      filtersEl.innerHTML = html;
+    }
+
+    function renderGrid() {
+      var list = filteredCameras();
+      gridEl.innerHTML = list.map(function (cam) {
+        var on = !!active && active.id === cam.id;
+        return '<button type="button" class="webcam-item' + (on ? ' is-active' : '') + '" data-id="' + esc(cam.id) + '" ' +
+          'aria-pressed="' + (on ? 'true' : 'false') + '" title="' + esc(cam.name) + '">' +
+          '<span class="webcam-thumb">' + CAMERA_ICON + '</span>' +
+          '<span class="webcam-item-info">' +
+            '<span class="webcam-item-name">' + esc(cam.name) + '</span>' +
+            '<span class="webcam-item-meta">' + esc(placeText(cam) || 'Kosovë') + '</span>' +
+          '</span>' +
+        '</button>';
+      }).join('');
+      if (!list.length) {
+        gridEl.innerHTML = '<p class="feed-empty">Asnjë kamerë nuk përputhet me kërkimin. Provo një term tjetër.</p>';
+      }
+      if (countEl) {
+        var q = query.trim();
+        if (q) {
+          countEl.textContent = cameras.length + ' kamera publike · ' + list.length + (list.length === 1 ? ' rezultat për “' : ' rezultate për “') + q + '”';
+        } else if (region !== 'all') {
+          countEl.textContent = cameras.length + ' kamera publike · rajoni: ' + region + ' (' + list.length + ')';
+        } else {
+          countEl.textContent = cameras.length + ' kamera publike në Kosovë · pa TV, pa reklama';
+        }
+      }
+    }
+
+    gridEl.addEventListener('click', function (event) {
+      var btn = event.target.closest('.webcam-item');
+      if (!btn) return;
+      var cam = null;
+      cameras.forEach(function (c) { if (String(c.id) === btn.getAttribute('data-id')) cam = c; });
+      if (cam) loadCamera(cam);
+    });
+
+    if (filtersEl) {
+      filtersEl.addEventListener('click', function (event) {
+        var btn = event.target.closest('.webcam-filter');
+        if (!btn) return;
+        region = btn.getAttribute('data-region') || 'all';
+        renderFilters();
+        renderGrid();
+        gridEl.scrollTop = 0;
+      });
+    }
+
+    if (searchEl) {
+      searchEl.addEventListener('input', function () {
+        query = searchEl.value || '';
+        renderGrid();
+        gridEl.scrollTop = 0;
+      });
+    }
+
+    syncVolume();
+    updateControlsEnabled();
+    renderFilters();
+    renderGrid();
+    syncPlayButton();
+    showPlaceholder('Zgjidh një kamerë për të nisur pamjen live');
+    }
+
+    if (cameras.length) {
+      start(cameras);
+      return;
+    }
+
+    /* Fallback: Kameraliste direkt aus al.m3u lesen (nur Abschnitt „Cameras“) */
+    gridEl.innerHTML = '<p class="loading-line">Duke ngarkuar kamerat…</p>';
+    if (countEl) countEl.textContent = 'Duke ngarkuar kamerat…';
+    fetch('al.m3u', { cache: 'no-store' })
+      .then(function (response) {
+        if (!response.ok) throw new Error('HTTP ' + response.status);
+        return response.text();
+      })
+      .then(function (text) {
+        var list = parseCamerasM3u(text);
+        if (!list.length) throw new Error('empty');
+        start(list);
+      })
+      .catch(function () {
+        gridEl.innerHTML = '<p class="loading-line">Lista e kamerave nuk mund të ngarkohet për momentin.</p>';
+        if (countEl) countEl.textContent = '0 kamera';
+      });
+  }
+
+  /* Nur der Cameras-Abschnitt aus al.m3u (wie in tools/build-data.py) */
+  function parseCamerasM3u(text) {
+    var src = String(text || '');
+    var marker = src.search(/^\s*#?\s*Cameras\s*$/im);
+    if (marker !== -1) src = src.slice(marker);
+    src = src.replace(/^(\s*)EXTINF:/gm, '$1#EXTINF:');
+    var lines = src.split(/\r?\n/).map(function (line) { return line.trim(); });
+    var fixes = {
+      'Station i Autobusave': 'Stacioni i Autobusave',
+      'Rethi i Çagllavices': 'Rrethi i Çagllavicës',
+      'Rethi i Arabeve': 'Rrethi i Arabeve',
+      'Magjistralja Vushtrri-Mitrovicë': 'Magjistralja Vushtrri–Mitrovicë',
+      'Magjistralja Vushtrri-Mitrovice': 'Magjistralja Vushtrri–Mitrovicë',
+      'Fushë Kosov': 'Fushë Kosovë',
+      'Rr.Tirana, Prizren': 'Rr. Tirana, Prizren'
+    };
+    var rules = [
+      [['autobusave', 'tokbashqe', 'ulpian', 'bregu i diellit', 'bill clinton', 'pejton', 'veternik', 'arabeve'], 'Prishtinë', 'Prishtinë'],
+      [['çagllavic', 'cagllavic'], 'Çagllavicë', 'Prishtinë'],
+      [['fushë kosov', 'fushe kosov'], 'Fushë Kosovë', 'Prishtinë'],
+      [['batllav'], 'Batllavë', 'Prishtinë'],
+      [['gjakov'], 'Gjakovë', 'Gjakovë'],
+      [['vushtrri', 'mitrovic'], 'Vushtrri–Mitrovicë', 'Mitrovicë'],
+      [['brezovic'], 'Brezovicë', 'Prizren'],
+      [['vërmic', 'vermic'], 'Vërmicë', 'Prizren'],
+      [['prizren', 'tirana', 'wesley clark'], 'Prizren', 'Prizren'],
+      [['ferizaj'], 'Ferizaj', 'Ferizaj'],
+      [['gjilan'], 'Gjilan', 'Gjilan']
+    ];
+    var out = [];
+    var seen = {};
+    function addEntry(raw, url) {
+      if (!raw || !/^https?:\/\//i.test(url)) return;
+      var name = fixes[raw] || raw;
+      var low = name.toLowerCase();
+      var city = 'Kosovë';
+      var region = 'Kosovë';
+      for (var k = 0; k < rules.length; k++) {
+        var keys = rules[k][0];
+        var hit = false;
+        for (var n = 0; n < keys.length; n++) {
+          if (low.indexOf(keys[n]) !== -1) { hit = true; break; }
+        }
+        if (hit) {
+          city = rules[k][1];
+          region = rules[k][2];
+          break;
+        }
+      }
+      var m = url.match(/\/([^/]+)\/index\.m3u8/);
+      var id = m ? m[1] : 'cam-' + (out.length + 1);
+      if (seen[id]) return;
+      seen[id] = true;
+      out.push({ id: id, name: name, city: city, region: region, url: url });
+    }
+    for (var i = 0; i < lines.length; i++) {
+      var line = lines[i];
+      if (line.indexOf('#EXTINF') !== 0) continue;
+      var comma = line.indexOf(',');
+      var raw = comma !== -1 ? line.slice(comma + 1).replace(/\s+/g, ' ').trim() : '';
+      for (var j = i + 1; j < lines.length; j++) {
+        var next = lines[j];
+        if (!next || next.charAt(0) === '#') continue;
+        addEntry(raw, next);
+        break;
+      }
+    }
+    return out;
+  }
+
+  /* ------------------------------------------------------------------------
+     05 · Moti (live über Open-Meteo, kein API-Key nötig)
      ------------------------------------------------------------------------ */
   var WEATHER_CITIES = [
     {
@@ -1619,6 +2053,7 @@
     initLiveNews();
     initCategoryTabs();
     initRadio();
+    initWebcam();
     initWeather();
     renderLinks();
     initMedia();
