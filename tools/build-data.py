@@ -385,6 +385,22 @@ def prune_news_images(news):
 # --------------------------------------------------------------------------
 # 2. Radio-API
 # --------------------------------------------------------------------------
+# Zusätzliche, manuell gepflegte Sender (unabhängig von der Radio-API).
+EXTRA_RADIOS = [
+    {
+        "id": 9001,
+        "name": "Radio Zemra",
+        "url": "https://radio.zemra.org/",
+        "location": "Ueb Radio",
+        "logo": "images/radio/radiozemra.svg",
+        "stream": "https://radiozemra.shqipet.ch/listen/radiozemra/radio.mp3",
+        "type": "Icecast",
+        "listenings": 0,
+        "weight": 1001,
+    },
+]
+
+
 def build_radios():
     print("• Radio-Liste …")
     data = json.loads(fetch_text(f"{BASE}/radio/api/get_radios.php"))
@@ -421,8 +437,134 @@ def build_radios():
             "listenings": int(r.get("Listenings") or 0),
             "weight": int(r.get("PositionWeight") or 0),
         })
-    print(f"   {len(radios)} Sender")
+    existing = {r["name"].casefold() for r in radios}
+    added = 0
+    for extra in EXTRA_RADIOS:
+        if extra["name"].casefold() in existing:
+            continue
+        radios.append(dict(extra))
+        existing.add(extra["name"].casefold())
+        added += 1
+    print(f"   {len(radios)} Sender ({added} manuell ergänzt)")
     return radios
+
+
+# --------------------------------------------------------------------------
+# 2b. Webcams (nur der Cameras-Abschnitt aus al.m3u – keine TV-Kanäle)
+# --------------------------------------------------------------------------
+CAMERAS_URL = "https://spiranc.github.io/al.m3u"
+CAMERAS_FALLBACK = [
+    ("Station i Autobusave", "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/266-akn-5qn-yn0/index.m3u8"),
+    ("Tokbashqe, Prishtinë", "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/klg-iqz-39a-4dd/index.m3u8"),
+    ("Ulpianë, Prishtinë", "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/mc7-cgv-ra3-a61/index.m3u8"),
+    ("Bregu i Diellit 1", "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/jrl-15u-0vp-6r8/index.m3u8"),
+    ("Bill Clinton, Prishtinë", "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/gc7-uqp-83k-jfm/index.m3u8"),
+    ("Pejton", "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/dsh-ipv-i07-bhk/index.m3u8"),
+    ("Pejton 2", "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/8r3-vis-lpe-q6i/index.m3u8"),
+    ("Veternik", "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/b67-snx-umr-u3e/index.m3u8"),
+    ("Veternik 2", "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/fow-fmi-937-dfk/index.m3u8"),
+    ("Rethi i Çagllavices", "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/0lw-i4w-afw-9pp/index.m3u8"),
+    ("Rethi i Arabeve", "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/6e1-odv-tb6-izw/index.m3u8"),
+    ("Qendra e Gjakovës", "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/txu-9qc-kab-9fm/index.m3u8"),
+    ("Magjistralja Vushtrri-Mitrovicë", "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/zc6-dfj-mel-af4/index.m3u8"),
+    ("Brezovicë", "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/2ou-jkw-pro-np1/index.m3u8"),
+    ("Brezovica 2", "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/4ts-tn1-9do-044/index.m3u8"),
+    ("Fushë Kosov", "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/5zv-jaz-xqj-y20/index.m3u8"),
+    ("Qendra e Prizrenit", "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/ot9-y9c-qoh-yoi/index.m3u8"),
+    ("Rr.Tirana, Prizren", "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/2js-h9r-l1y-rwo/index.m3u8"),
+    ("Ortakoll: Wesley Clark, Prizren", "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/yfv-44d-9m7-6sy/index.m3u8"),
+    ("Qendra  Ferizaj", "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/6g8-4xi-1f0-x1h/index.m3u8"),
+    ("Ferizaj", "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/0a9-nwg-woa-8xy/index.m3u8"),
+    ("Gjilan", "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/zrt-0fr-wyv-9o0/index.m3u8"),
+    ("Vërmicë", "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/l1z-w6n-4r1-i4i/index.m3u8"),
+    ("Batllavë", "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/csp-55q-v2g-cls/index.m3u8"),
+]
+
+CAMERA_NAME_FIXES = {
+    "Station i Autobusave": "Stacioni i Autobusave",
+    "Rethi i Çagllavices": "Rrethi i Çagllavicës",
+    "Rethi i Arabeve": "Rrethi i Arabeve",
+    "Magjistralja Vushtrri-Mitrovicë": "Magjistralja Vushtrri–Mitrovicë",
+    "Magjistralja Vushtrri-Mitrovice": "Magjistralja Vushtrri–Mitrovicë",
+    "Fushë Kosov": "Fushë Kosovë",
+    "Rr.Tirana, Prizren": "Rr. Tirana, Prizren",
+}
+
+CAMERA_CITY_RULES = [
+    (("autobusave", "tokbashqe", "ulpian", "bregu i diellit", "bill clinton",
+      "pejton", "veternik", "arabeve"), "Prishtinë", "Prishtinë"),
+    (("çagllavic", "cagllavic"), "Çagllavicë", "Prishtinë"),
+    (("fushë kosov", "fushe kosov"), "Fushë Kosovë", "Prishtinë"),
+    (("batllav",), "Batllavë", "Prishtinë"),
+    (("gjakov",), "Gjakovë", "Gjakovë"),
+    (("vushtrri", "mitrovic"), "Vushtrri–Mitrovicë", "Mitrovicë"),
+    (("brezovic",), "Brezovicë", "Prizren"),
+    (("vërmic", "vermic"), "Vërmicë", "Prizren"),
+    (("prizren", "tirana", "wesley clark"), "Prizren", "Prizren"),
+    (("ferizaj",), "Ferizaj", "Ferizaj"),
+    (("gjilan",), "Gjilan", "Gjilan"),
+]
+
+
+def parse_camera_entries(text):
+    """Liest nur den Abschnitt „Cameras“ aus al.m3u (keine TV-Einträge)."""
+    marker = re.search(r"(?im)^\s*#?\s*Cameras\s*$", text)
+    if marker:
+        text = text[marker.end():]
+    # Im M3U fehlt bei einem Eintrag das führende '#'
+    text = re.sub(r"(?im)^(\s*)EXTINF:", r"\1#EXTINF:", text)
+    lines = [ln.strip() for ln in text.splitlines()]
+    entries = []
+    for i, line in enumerate(lines):
+        if not line.startswith("#EXTINF"):
+            continue
+        name = line.split(",", 1)[1].strip() if "," in line else ""
+        url = ""
+        for j in range(i + 1, len(lines)):
+            nxt = lines[j]
+            if not nxt or nxt.startswith("#"):
+                continue
+            url = nxt
+            break
+        if name and re.match(r"https?://", url):
+            entries.append((name, url))
+    return entries
+
+
+def _camera_meta(raw_name):
+    name = re.sub(r"\s+", " ", raw_name).strip().strip(",").strip()
+    name = CAMERA_NAME_FIXES.get(name, name)
+    low = name.lower()
+    city, region = "Kosovë", "Kosovë"
+    for keys, c, r in CAMERA_CITY_RULES:
+        if any(k in low for k in keys):
+            city, region = c, r
+            break
+    return name, city, region
+
+
+def build_cameras():
+    print("• Webcams (al.m3u) …")
+    text = ""
+    try:
+        text = fetch_text(CAMERAS_URL, timeout=15, retries=1)
+    except Exception as e:  # noqa: BLE001
+        print(f"   ! al.m3u nicht erreichbar ({type(e).__name__}), nutze eingebaute Liste")
+    entries = parse_camera_entries(text) if text else []
+    if not entries:
+        entries = list(CAMERAS_FALLBACK)
+    cameras = []
+    seen = set()
+    for raw_name, url in entries:
+        name, city, region = _camera_meta(raw_name)
+        m = re.search(r"/([^/]+)/index\.m3u8", url)
+        cid = m.group(1) if m else "cam-%d" % (len(cameras) + 1)
+        if cid in seen:
+            continue
+        seen.add(cid)
+        cameras.append({"id": cid, "name": name, "city": city, "region": region, "url": url})
+    print(f"   {len(cameras)} kamera publike (vetëm Webcam, pa TV)")
+    return cameras
 
 
 # --------------------------------------------------------------------------
@@ -529,6 +671,7 @@ def main():
     news = build_news()
     prune_news_images(news)
     radios = build_radios()
+    cameras = build_cameras()
     feeds = build_feeds()
     weather = build_weather()
 
@@ -536,6 +679,7 @@ def main():
         "generatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
         "news": news,
         "radios": radios,
+        "cameras": cameras,
         "categories": feeds,
         "weather": weather,
     }
