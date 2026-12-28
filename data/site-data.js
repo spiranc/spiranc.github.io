@@ -1,9 +1,9 @@
 /* Automatisch erzeugt von tools/build-data.py – nicht manuell bearbeiten */
 window.SPIROWEB_DATA = {
- "generatedAt": "2026-12-27 23:07 UTC",
+ "generatedAt": "2026-12-28 02:51 UTC",
  "news": {
-  "timestamp": "2026-12-27 23:07 UTC",
-  "updatedAt": "2026-12-27T23:07:25+00:00",
+  "timestamp": "2026-12-28 02:50 UTC",
+  "updatedAt": "2026-12-28T02:50:54+00:00",
   "items": [
    {
     "title": "Presidenti i ri i Serbisë: Isha në front gjatë luftës në Kosovë dhe bombardimeve të NATO-s",
@@ -14,6 +14,30 @@ window.SPIROWEB_DATA = {
     "imageCredit": "",
     "time": "27.12. · 23:44",
     "image": "images/news/rss_255a0548f1ab70.png",
+    "webURI": "",
+    "videoURI": ""
+   },
+   {
+    "title": "I rrejshëm alarmi për bombë në Spitalin e Tetovës",
+    "description": "Alarmi për bombë në Spitalin e Tetovës ka rezultuar i rrejshëm. Kërcënimi ishte bërë përmes një emaili të dërguar në adresë të policisë, e cila kishte reaguar menjëherë duke dalë në terren për të verifikuar rastin. SPB Tetovë për…",
+    "articleURI": "https://tv21.tv/i-rrejshem-alarmi-per-bombe-ne-spitalin-e-tetoves/",
+    "sourceName": "TV 21",
+    "sourceLogo": "",
+    "imageCredit": "",
+    "time": "27.12. · 23:25",
+    "image": "images/news/rss_4a85a70a1551fe.png",
+    "webURI": "",
+    "videoURI": ""
+   },
+   {
+    "title": "Alarm për bo’mbë në Spitalin e Tetovës, policia në vendin e ngjarjes",
+    "description": "Një alarm për vendosjen e një bombe në Spitalin e Tetovës ka shqetësuar sot institucionin shëndetësor. Sipas informacioneve, në adresë të policisë ka mbërritur një email me kërcënim për bombë, pas së cilës autoritetet kanë…",
+    "articleURI": "https://tv21.tv/alarm-per-bombe-ne-spitalin-e-tetoves-policia-ne-vendin-e-ngjarjes/",
+    "sourceName": "TV 21",
+    "sourceLogo": "",
+    "imageCredit": "",
+    "time": "27.12. · 23:23",
+    "image": "images/news/rss_252f0bcd139385.png",
     "webURI": "",
     "videoURI": ""
    },
@@ -50,18 +74,6 @@ window.SPIROWEB_DATA = {
     "imageCredit": "",
     "time": "27.12. · 22:38",
     "image": "images/news/rss_eb777535cc7942.jpg",
-    "webURI": "",
-    "videoURI": ""
-   },
-   {
-    "title": "Aksident në Fier, makina përplas 14-vjeçarin me monopatinë, i mituri përfundon në spital",
-    "description": "Një 14-vjeçar ka mbetur i plagosur si pasojë e një aksidenti rrugor në lagjen “Konferenca e Pezës” në Fier. I mituri po udhëtonte me monopatinë kur…",
-    "articleURI": "https://www.vizionplus.tv/aksident-ne-fier-makina-perplas-14-vjecarin-me-monopatine-i-mituri-perfundon-ne-spital/",
-    "sourceName": "Vizion Plus",
-    "sourceLogo": "",
-    "imageCredit": "",
-    "time": "27.12. · 22:06",
-    "image": "images/news/rss_b47ec5fec8face.webp",
     "webURI": "",
     "videoURI": ""
    },
@@ -208,18 +220,6 @@ window.SPIROWEB_DATA = {
     "image": "images/news/rss_736ff9a029042e.jpeg",
     "webURI": "",
     "videoURI": ""
-   },
-   {
-    "title": "LSDM akuzon Mickoskin për premtime të pambajtura! Kryeministri fajëson qeverisjen e kaluar për rritjen e faturave",
-    "description": "Partia opozitare LSDM-ja kundërshton shtrenjtimin e energjisë elektrike nga 1 janari, duke akuzuar Qeverinë dhe kryeministrin Hristijan Mickoski se nuk i kanë mbajtur premtimet për uljen e çmimit të rrymës. Sipas partisë, tarifat…",
-    "articleURI": "https://tv21.tv/lsdm-akuzon-mickoskin-per-premtime-te-pambajtura-kryeministri-fajeson-qeverisjen-e-kaluar-per-rritjen-e-faturave/",
-    "sourceName": "TV 21",
-    "sourceLogo": "",
-    "imageCredit": "",
-    "time": "27.12. · 19:21",
-    "image": "images/news/rss_0d74a4a852f533.png",
-    "webURI": "",
-    "videoURI": ""
    }
   ]
  },
@@ -254,7 +254,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiodecani.png",
    "stream": "https://mars.streamerr.co:8052/",
    "type": "Shoutcast",
-   "listenings": 199371,
+   "listenings": 199372,
    "weight": 80
   },
   {
@@ -265,7 +265,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_grabea_new.png",
    "stream": "https://or.mysonicserver.com:8054/",
    "type": "Shoutcast",
-   "listenings": 69320,
+   "listenings": 69321,
    "weight": 95
   },
   {
@@ -276,7 +276,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiorainca.png",
    "stream": "https://radiocast.ch:8000/",
    "type": "Shoutcast",
-   "listenings": 76549,
+   "listenings": 76552,
    "weight": 97
   },
   {
@@ -298,7 +298,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radioilirida.png",
    "stream": "http://eu1.reliastream.com:8015/",
    "type": "Shoutcast",
-   "listenings": 102882,
+   "listenings": 102883,
    "weight": 130
   },
   {
@@ -309,7 +309,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiolyra.png",
    "stream": "https://live.radiostreaming.al:9986/",
    "type": "Shoutcast",
-   "listenings": 374521,
+   "listenings": 374526,
    "weight": 150
   },
   {
@@ -331,7 +331,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radioliria.png",
    "stream": "https://live.radiostreaming.al/9998/stream",
    "type": "Shoutcast",
-   "listenings": 131991,
+   "listenings": 131994,
    "weight": 170
   },
   {
@@ -353,7 +353,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_albradioch.png",
    "stream": "https://ec6.yesstreaming.net:2180/stream",
    "type": "Icecast",
-   "listenings": 47080,
+   "listenings": 47083,
    "weight": 185
   },
   {
@@ -408,7 +408,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_daors.png",
    "stream": "https://a8.asurahosting.com:8570/radio.mp3",
    "type": "Icecast",
-   "listenings": 67,
+   "listenings": 68,
    "weight": 277
   },
   {
@@ -529,7 +529,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiopendimi.png",
    "stream": "http://rtvpendimi.com:8000/",
    "type": "Shoutcast",
-   "listenings": 271079,
+   "listenings": 271080,
    "weight": 370
   },
   {
@@ -661,7 +661,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_gegfmHD.png",
    "stream": "https://carina.streamerr.co:8252/stream",
    "type": "Icecast",
-   "listenings": 8630,
+   "listenings": 8631,
    "weight": 573
   },
   {
@@ -672,7 +672,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiofontana.png",
    "stream": "https://live.radiostreaming.al:8010/",
    "type": "Shoutcast",
-   "listenings": 856986,
+   "listenings": 856987,
    "weight": 575
   },
   {
@@ -727,7 +727,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiolushnja.png",
    "stream": "https://stream.radiolushnja.al/listen/radio_lushnja/radio.mp3",
    "type": "MP3",
-   "listenings": 98684,
+   "listenings": 98685,
    "weight": 610
   },
   {
@@ -782,7 +782,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radioemigranti.png",
    "stream": "http://www.radioemigranti.com:8000/radioauto48",
    "type": "Icecast",
-   "listenings": 202338,
+   "listenings": 202339,
    "weight": 690
   },
   {
@@ -826,7 +826,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiollapi.png",
    "stream": "https://radio.1dhe1.com:8555/",
    "type": "Shoutcast",
-   "listenings": 289707,
+   "listenings": 289708,
    "weight": 770
   },
   {
@@ -892,7 +892,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiokosovaelire.png",
    "stream": "https://stream.radiokosovaelire.com/radio",
    "type": "Icecast",
-   "listenings": 593995,
+   "listenings": 594000,
    "weight": 820
   },
   {
@@ -903,7 +903,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radioviciana.png",
    "stream": "http://radioviciana.org:8000/",
    "type": "Shoutcast",
-   "listenings": 446454,
+   "listenings": 446455,
    "weight": 830
   },
   {
@@ -914,7 +914,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiotiranafemije.png",
    "stream": "http://79.106.48.2:8000/radiotiranafemije",
    "type": "Icecast",
-   "listenings": 14641,
+   "listenings": 14642,
    "weight": 855
   },
   {
@@ -925,7 +925,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiotradita.png",
    "stream": "https://onlineradio.cfd/listen/radiotradita/",
    "type": "Shoutcast",
-   "listenings": 64420,
+   "listenings": 64421,
    "weight": 856
   },
   {
@@ -936,7 +936,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiovixianafolklor.png",
    "stream": "http://radioviciana.org:8020/",
    "type": "Shoutcast",
-   "listenings": 365204,
+   "listenings": 365209,
    "weight": 870
   },
   {
@@ -947,7 +947,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_albafolk.png",
    "stream": "https://server.radioalba.eu:8443/folk",
    "type": "Icecast",
-   "listenings": 153611,
+   "listenings": 153613,
    "weight": 875
   },
   {
@@ -980,7 +980,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radioshqipfm.png",
    "stream": "https://cp1.sednastream.com/proxy/radioshqip?mp=/stream/",
    "type": "Shoutcast",
-   "listenings": 249456,
+   "listenings": 249459,
    "weight": 920
   },
   {
@@ -1002,7 +1002,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_rtkradiokosova1.png",
    "stream": "http://82.114.72.2:8088/",
    "type": "Shoutcast",
-   "listenings": 849661,
+   "listenings": 849664,
    "weight": 950
   },
   {
@@ -1013,7 +1013,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_topalbaniaradionew.png",
    "stream": "https://live.top-media.al/tar",
    "type": "Icecast",
-   "listenings": 266187,
+   "listenings": 266188,
    "weight": 955
   },
   {
@@ -1024,7 +1024,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_clubfmradio.png",
    "stream": "https://cp1.sednastream.com/proxy/clubfm?mp=/stream/",
    "type": "Shoutcast",
-   "listenings": 216130,
+   "listenings": 216131,
    "weight": 960
   },
   {
@@ -1035,7 +1035,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_dukagjiniradio.png",
    "stream": "https://s2.voscast.com:8825/radiodukagjini",
    "type": "Icecast",
-   "listenings": 2324714,
+   "listenings": 2324722,
    "weight": 970
   },
   {
@@ -1046,7 +1046,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_aradio.png",
    "stream": "https://radio.itprishtina.com/aradio",
    "type": "Icecast",
-   "listenings": 137864,
+   "listenings": 137866,
    "weight": 980
   },
   {
@@ -1057,7 +1057,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiomergimi2023.png",
    "stream": "https://radio.radiomergimi.com/8114/;",
    "type": "Shoutcast",
-   "listenings": 3140069,
+   "listenings": 3140086,
    "weight": 990
   },
   {
@@ -1068,7 +1068,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_glamradio.png",
    "stream": "https://stream.glamradio.fm:8443/glamradio",
    "type": "Icecast",
-   "listenings": 153528,
+   "listenings": 153530,
    "weight": 1000
   },
   {
@@ -1385,36 +1385,6 @@ window.SPIROWEB_DATA = {
      ]
     },
     {
-     "name": "Vizion Plus",
-     "site": "https://www.vizionplus.tv/",
-     "items": [
-      {
-       "title": "Aksident në Fier, makina përplas 14-vjeçarin me monopatinë, i mituri përfundon në spital",
-       "link": "https://www.vizionplus.tv/aksident-ne-fier-makina-perplas-14-vjecarin-me-monopatine-i-mituri-perfundon-ne-spital/"
-      },
-      {
-       "title": "E diela pas Krishtlindjes, mesazhi i Kryepiskopit Joan: Dashuria dhe falja mbi gjithçka",
-       "link": "https://www.vizionplus.tv/e-diela-pas-krishtlindjes-mesazhi-i-kryepiskopit-joan-dashuria-dhe-falja-mbi-gjithcka/"
-      },
-      {
-       "title": "Kontrolle në të gjitha akset e Lezhës, Policia Rrugore ndëshkon 699 shoferë brenda një jave",
-       "link": "https://www.vizionplus.tv/kontrolle-ne-te-gjitha-akset-e-lezhes-policia-rrugore-ndeshkon-699-shofere-brenda-nje-jave/"
-      },
-      {
-       "title": "Festat kthejnë emigrantët, fluks i lartë hyrjesh në Kapshticë prej 5 ditësh, rritet qarkullimi edhe në Qafë Thanë",
-       "link": "https://www.vizionplus.tv/festat-kthejne-emigrantet-fluks-i-larte-hyrjesh-ne-kapshtice-prej-5-ditesh-rritet-qarkullimi-edhe-ne-qafe-thane/"
-      },
-      {
-       "title": "Detaje nga goditja e grupit kriminal, i arrestuari në Durrës djali i efektivit të policisë, roli që ai kishte (EMRI)",
-       "link": "https://www.vizionplus.tv/detaje-nga-goditja-e-grupit-kriminal-i-arrestuari-ne-durres-djali-i-efektivit-te-policise-roli-qe-ai-kishte-emri/"
-      },
-      {
-       "title": "Ndahen çmimet e letërsisë 2026, Flutura Açka shpallet autorja më e mirë e vitit",
-       "link": "https://www.vizionplus.tv/ndahen-cmimet-e-letersise-2026-flutura-acka-shpallet-autorja-me-e-mire-e-vitit/"
-      }
-     ]
-    },
-    {
      "name": "ABC News",
      "site": "http://abcnews.al/",
      "items": [
@@ -1485,6 +1455,14 @@ window.SPIROWEB_DATA = {
      "site": "https://tv21.tv/",
      "items": [
       {
+       "title": "I rrejshëm alarmi për bombë në Spitalin e Tetovës",
+       "link": "https://tv21.tv/i-rrejshem-alarmi-per-bombe-ne-spitalin-e-tetoves/"
+      },
+      {
+       "title": "Alarm për bo’mbë në Spitalin e Tetovës, policia në vendin e ngjarjes",
+       "link": "https://tv21.tv/alarm-per-bombe-ne-spitalin-e-tetoves-policia-ne-vendin-e-ngjarjes/"
+      },
+      {
        "title": "LSDM akuzon Mickoskin për premtime të pambajtura! Kryeministri fajëson qeverisjen e kaluar për rritjen e faturave",
        "link": "https://tv21.tv/lsdm-akuzon-mickoskin-per-premtime-te-pambajtura-kryeministri-fajeson-qeverisjen-e-kaluar-per-rritjen-e-faturave/"
       },
@@ -1499,14 +1477,6 @@ window.SPIROWEB_DATA = {
       {
        "title": "Zjarrfikësit e Tetovës: Mungojnë rreth 40 punëtorë, mjetet të vjetruara! Mbi 1.170 intervenime në vitin 2026",
        "link": "https://tv21.tv/zjarrfikesit-e-tetoves-mungojne-rreth-40-punetore-mjetet-te-vjetruara-mbi-1-170-intervenime-ne-vitin-2026/"
-      },
-      {
-       "title": "Një natë me qira 100 euro, nuk paguajnë 40 euro ujë në vit! Mbi 60% e shtëpizave në Kodër të Diellit nuk paguajnë ujin",
-       "link": "https://tv21.tv/nje-nate-me-qira-100-euro-nuk-paguajne-40-euro-uje-ne-vit-mbi-60-e-shtepizave-ne-koder-te-diellit-nuk-paguajne-ujin/"
-      },
-      {
-       "title": "Gastronomisë në Maqedoninë e Veriut i mungojnë 3.000 punëtorë! Bizneset po kërkojnë staf nga Nepali, Bangladeshi dhe Filipinet",
-       "link": "https://tv21.tv/gastronomise-ne-maqedonine-e-veriut-i-mungojne-3-000-punetore-bizneset-po-kerkojne-staf-nga-nepali-bangladeshi-dhe-filipinet/"
       }
      ]
     }
@@ -1776,14 +1746,14 @@ window.SPIROWEB_DATA = {
  "weather": {
   "42.6629,21.1655": {
    "current": {
-    "time": "2026-12-28T00:00",
+    "time": "2026-12-28T03:45",
     "interval": 900,
-    "temperature_2m": 0.1,
-    "relative_humidity_2m": 91,
-    "apparent_temperature": -2.6,
+    "temperature_2m": -0.4,
+    "relative_humidity_2m": 95,
+    "apparent_temperature": -2.7,
     "is_day": 0,
-    "weather_code": 1,
-    "wind_speed_10m": 2.6
+    "weather_code": 2,
+    "wind_speed_10m": 0.4
    },
    "daily": {
     "time": [
@@ -1794,22 +1764,22 @@ window.SPIROWEB_DATA = {
      "2027-01-01"
     ],
     "weather_code": [
-     45,
+     61,
      3,
      1,
      3,
      61
     ],
     "temperature_2m_max": [
-     3.8,
+     4.1,
      7.2,
      7.9,
      10.8,
      11.1
     ],
     "temperature_2m_min": [
-     -1.4,
-     -0.1,
+     -1.0,
+     -0.2,
      -0.6,
      0.1,
      4.2
@@ -1825,13 +1795,13 @@ window.SPIROWEB_DATA = {
   },
   "42.2139,20.7397": {
    "current": {
-    "time": "2026-12-28T00:00",
+    "time": "2026-12-28T03:45",
     "interval": 900,
-    "temperature_2m": 0.1,
-    "relative_humidity_2m": 90,
-    "apparent_temperature": -2.3,
+    "temperature_2m": -0.3,
+    "relative_humidity_2m": 91,
+    "apparent_temperature": -2.7,
     "is_day": 0,
-    "weather_code": 0,
+    "weather_code": 1,
     "wind_speed_10m": 0.7
    },
    "daily": {
@@ -1850,15 +1820,15 @@ window.SPIROWEB_DATA = {
      61
     ],
     "temperature_2m_max": [
-     4.1,
+     4.7,
      8.2,
      9.0,
      12.8,
      15.3
     ],
     "temperature_2m_min": [
-     -1.3,
-     0.2,
+     -1.0,
+     0.3,
      -0.1,
      2.3,
      5.9
@@ -1874,14 +1844,14 @@ window.SPIROWEB_DATA = {
   },
   "42.6593,20.2887": {
    "current": {
-    "time": "2026-12-28T00:00",
+    "time": "2026-12-28T03:45",
     "interval": 900,
-    "temperature_2m": 1.5,
-    "relative_humidity_2m": 70,
-    "apparent_temperature": -1.4,
+    "temperature_2m": 0.3,
+    "relative_humidity_2m": 80,
+    "apparent_temperature": -2.4,
     "is_day": 0,
-    "weather_code": 0,
-    "wind_speed_10m": 2.1
+    "weather_code": 2,
+    "wind_speed_10m": 1.1
    },
    "daily": {
     "time": [
@@ -1899,15 +1869,15 @@ window.SPIROWEB_DATA = {
      80
     ],
     "temperature_2m_max": [
-     2.6,
+     2.9,
      7.1,
      6.2,
      6.4,
      10.3
     ],
     "temperature_2m_min": [
-     -1.7,
-     -0.1,
+     -1.2,
+     -0.2,
      1.7,
      4.2,
      5.6
@@ -1923,14 +1893,14 @@ window.SPIROWEB_DATA = {
   },
   "42.3803,20.4308": {
    "current": {
-    "time": "2026-12-28T00:00",
+    "time": "2026-12-28T03:45",
     "interval": 900,
-    "temperature_2m": -0.5,
-    "relative_humidity_2m": 93,
-    "apparent_temperature": -3.1,
+    "temperature_2m": -0.3,
+    "relative_humidity_2m": 91,
+    "apparent_temperature": -3.0,
     "is_day": 0,
-    "weather_code": 1,
-    "wind_speed_10m": 1.8
+    "weather_code": 2,
+    "wind_speed_10m": 2.2
    },
    "daily": {
     "time": [
@@ -1941,21 +1911,21 @@ window.SPIROWEB_DATA = {
      "2027-01-01"
     ],
     "weather_code": [
-     45,
+     3,
      45,
      45,
      61,
      63
     ],
     "temperature_2m_max": [
-     4.3,
+     4.7,
      7.7,
      8.9,
      12.4,
      14.3
     ],
     "temperature_2m_min": [
-     -1.1,
+     -0.9,
      -0.8,
      -1.9,
      3.2,
@@ -1972,14 +1942,14 @@ window.SPIROWEB_DATA = {
   },
   "42.8914,20.866": {
    "current": {
-    "time": "2026-12-28T00:00",
+    "time": "2026-12-28T03:45",
     "interval": 900,
-    "temperature_2m": -1.2,
-    "relative_humidity_2m": 94,
-    "apparent_temperature": -4.0,
+    "temperature_2m": -0.1,
+    "relative_humidity_2m": 92,
+    "apparent_temperature": -2.8,
     "is_day": 0,
     "weather_code": 2,
-    "wind_speed_10m": 2.6
+    "wind_speed_10m": 2.5
    },
    "daily": {
     "time": [
@@ -1997,14 +1967,14 @@ window.SPIROWEB_DATA = {
      61
     ],
     "temperature_2m_max": [
-     4.1,
+     4.4,
      8.4,
      7.6,
      10.2,
      13.3
     ],
     "temperature_2m_min": [
-     -1.2,
+     -0.7,
      -1.1,
      -1.2,
      1.2,
@@ -2021,14 +1991,14 @@ window.SPIROWEB_DATA = {
   },
   "42.3702,21.1553": {
    "current": {
-    "time": "2026-12-28T00:00",
+    "time": "2026-12-28T03:45",
     "interval": 900,
-    "temperature_2m": 0.0,
-    "relative_humidity_2m": 91,
-    "apparent_temperature": -2.9,
+    "temperature_2m": 0.1,
+    "relative_humidity_2m": 90,
+    "apparent_temperature": -2.8,
     "is_day": 0,
     "weather_code": 3,
-    "wind_speed_10m": 4.1
+    "wind_speed_10m": 4.0
    },
    "daily": {
     "time": [
@@ -2039,22 +2009,22 @@ window.SPIROWEB_DATA = {
      "2027-01-01"
     ],
     "weather_code": [
-     3,
+     61,
      3,
      2,
      3,
      61
     ],
     "temperature_2m_max": [
-     4.3,
+     4.6,
      8.8,
      8.0,
      8.4,
      10.0
     ],
     "temperature_2m_min": [
-     -0.5,
-     0.3,
+     -0.0,
+     0.4,
      -0.2,
      0.9,
      3.5
@@ -2070,14 +2040,14 @@ window.SPIROWEB_DATA = {
   },
   "42.4635,21.4694": {
    "current": {
-    "time": "2026-12-28T00:00",
+    "time": "2026-12-28T03:45",
     "interval": 900,
-    "temperature_2m": -0.9,
-    "relative_humidity_2m": 99,
-    "apparent_temperature": -3.5,
+    "temperature_2m": 0.1,
+    "relative_humidity_2m": 93,
+    "apparent_temperature": -2.7,
     "is_day": 0,
-    "weather_code": 45,
-    "wind_speed_10m": 1.9
+    "weather_code": 3,
+    "wind_speed_10m": 3.6
    },
    "daily": {
     "time": [
@@ -2088,21 +2058,21 @@ window.SPIROWEB_DATA = {
      "2027-01-01"
     ],
     "weather_code": [
-     45,
+     61,
      45,
      45,
      45,
      61
     ],
     "temperature_2m_max": [
-     4.6,
+     5.0,
      9.2,
      8.6,
      9.1,
      11.3
     ],
     "temperature_2m_min": [
-     -0.9,
+     -0.5,
      -0.3,
      -1.5,
      -1.7,
@@ -2119,11 +2089,11 @@ window.SPIROWEB_DATA = {
   },
   "41.3275,19.8187": {
    "current": {
-    "time": "2026-12-28T00:00",
+    "time": "2026-12-28T03:45",
     "interval": 900,
-    "temperature_2m": 3.0,
-    "relative_humidity_2m": 83,
-    "apparent_temperature": 0.1,
+    "temperature_2m": 2.2,
+    "relative_humidity_2m": 87,
+    "apparent_temperature": -0.7,
     "is_day": 0,
     "weather_code": 0,
     "wind_speed_10m": 5.9
@@ -2144,14 +2114,14 @@ window.SPIROWEB_DATA = {
      63
     ],
     "temperature_2m_max": [
-     12.4,
+     12.5,
      12.6,
      15.3,
      15.0,
      13.9
     ],
     "temperature_2m_min": [
-     1.7,
+     1.9,
      1.8,
      2.6,
      4.4,
@@ -2168,14 +2138,14 @@ window.SPIROWEB_DATA = {
   },
   "41.3246,19.4565": {
    "current": {
-    "time": "2026-12-28T00:00",
+    "time": "2026-12-28T03:45",
     "interval": 900,
-    "temperature_2m": 3.4,
-    "relative_humidity_2m": 85,
-    "apparent_temperature": 1.1,
+    "temperature_2m": 2.3,
+    "relative_humidity_2m": 86,
+    "apparent_temperature": -0.2,
     "is_day": 0,
     "weather_code": 0,
-    "wind_speed_10m": 2.7
+    "wind_speed_10m": 2.6
    },
    "daily": {
     "time": [
@@ -2193,18 +2163,18 @@ window.SPIROWEB_DATA = {
      80
     ],
     "temperature_2m_max": [
-     12.8,
+     12.9,
      13.4,
      14.9,
      15.0,
      14.5
     ],
     "temperature_2m_min": [
-     1.7,
+     1.8,
      2.1,
      2.5,
      6.5,
-     12.5
+     12.4
     ],
     "precipitation_probability_max": [
      0,
@@ -2217,14 +2187,14 @@ window.SPIROWEB_DATA = {
   },
   "40.4667,19.4897": {
    "current": {
-    "time": "2026-12-28T00:00",
+    "time": "2026-12-28T03:45",
     "interval": 900,
-    "temperature_2m": 8.0,
-    "relative_humidity_2m": 65,
-    "apparent_temperature": 5.1,
+    "temperature_2m": 7.9,
+    "relative_humidity_2m": 67,
+    "apparent_temperature": 5.0,
     "is_day": 0,
-    "weather_code": 0,
-    "wind_speed_10m": 7.9
+    "weather_code": 1,
+    "wind_speed_10m": 7.5
    },
    "daily": {
     "time": [
@@ -2242,14 +2212,14 @@ window.SPIROWEB_DATA = {
      63
     ],
     "temperature_2m_max": [
-     13.6,
+     13.8,
      14.0,
      16.2,
      16.4,
      17.1
     ],
     "temperature_2m_min": [
-     7.8,
+     7.9,
      8.1,
      9.2,
      9.2,
@@ -2266,13 +2236,13 @@ window.SPIROWEB_DATA = {
   },
   "42.0683,19.5126": {
    "current": {
-    "time": "2026-12-28T00:00",
+    "time": "2026-12-28T03:45",
     "interval": 900,
-    "temperature_2m": 4.0,
-    "relative_humidity_2m": 73,
-    "apparent_temperature": 1.3,
+    "temperature_2m": 3.7,
+    "relative_humidity_2m": 78,
+    "apparent_temperature": 1.1,
     "is_day": 0,
-    "weather_code": 1,
+    "weather_code": 0,
     "wind_speed_10m": 3.3
    },
    "daily": {
@@ -2291,15 +2261,15 @@ window.SPIROWEB_DATA = {
      80
     ],
     "temperature_2m_max": [
-     10.5,
+     10.8,
      12.1,
      13.1,
      13.2,
-     13.2
+     12.9
     ],
     "temperature_2m_min": [
-     2.9,
-     2.4,
+     3.0,
+     2.6,
      3.7,
      5.6,
      10.9
@@ -2315,14 +2285,14 @@ window.SPIROWEB_DATA = {
   },
   "41.1125,20.0822": {
    "current": {
-    "time": "2026-12-28T00:00",
+    "time": "2026-12-28T03:45",
     "interval": 900,
-    "temperature_2m": 5.7,
-    "relative_humidity_2m": 67,
-    "apparent_temperature": 2.7,
+    "temperature_2m": 4.8,
+    "relative_humidity_2m": 70,
+    "apparent_temperature": 1.9,
     "is_day": 0,
     "weather_code": 0,
-    "wind_speed_10m": 5.5
+    "wind_speed_10m": 5.4
    },
    "daily": {
     "time": [
@@ -2340,14 +2310,14 @@ window.SPIROWEB_DATA = {
      63
     ],
     "temperature_2m_max": [
-     12.4,
+     12.5,
      13.9,
      14.6,
      14.5,
      13.5
     ],
     "temperature_2m_min": [
-     3.8,
+     3.9,
      2.4,
      4.3,
      4.1,
@@ -2364,14 +2334,14 @@ window.SPIROWEB_DATA = {
   },
   "40.6186,20.7808": {
    "current": {
-    "time": "2026-12-28T00:00",
+    "time": "2026-12-28T03:45",
     "interval": 900,
-    "temperature_2m": -1.1,
-    "relative_humidity_2m": 94,
-    "apparent_temperature": -3.6,
+    "temperature_2m": -2.0,
+    "relative_humidity_2m": 99,
+    "apparent_temperature": -4.5,
     "is_day": 0,
-    "weather_code": 0,
-    "wind_speed_10m": 1.1
+    "weather_code": 45,
+    "wind_speed_10m": 0.4
    },
    "daily": {
     "time": [
@@ -2389,14 +2359,14 @@ window.SPIROWEB_DATA = {
      61
     ],
     "temperature_2m_max": [
-     6.0,
+     6.3,
      7.5,
      7.6,
      9.4,
      10.0
     ],
     "temperature_2m_min": [
-     -3.1,
+     -2.8,
      -2.2,
      -3.1,
      -0.4,
@@ -2413,14 +2383,14 @@ window.SPIROWEB_DATA = {
   },
   "41.9981,21.4254": {
    "current": {
-    "time": "2026-12-28T00:00",
+    "time": "2026-12-28T03:45",
     "interval": 900,
-    "temperature_2m": 0.2,
-    "relative_humidity_2m": 93,
-    "apparent_temperature": -2.4,
+    "temperature_2m": -0.4,
+    "relative_humidity_2m": 96,
+    "apparent_temperature": -3.0,
     "is_day": 0,
-    "weather_code": 1,
-    "wind_speed_10m": 2.6
+    "weather_code": 45,
+    "wind_speed_10m": 2.2
    },
    "daily": {
     "time": [
@@ -2438,14 +2408,14 @@ window.SPIROWEB_DATA = {
      61
     ],
     "temperature_2m_max": [
-     6.3,
+     6.5,
      10.6,
      7.9,
      7.6,
      9.6
     ],
     "temperature_2m_min": [
-     -1.2,
+     -1.0,
      -0.7,
      1.3,
      0.8,
@@ -2462,14 +2432,14 @@ window.SPIROWEB_DATA = {
   },
   "41.9987,20.9714": {
    "current": {
-    "time": "2026-12-28T00:00",
+    "time": "2026-12-28T03:45",
     "interval": 900,
-    "temperature_2m": -0.9,
-    "relative_humidity_2m": 94,
-    "apparent_temperature": -3.6,
+    "temperature_2m": -1.1,
+    "relative_humidity_2m": 92,
+    "apparent_temperature": -3.8,
     "is_day": 0,
     "weather_code": 0,
-    "wind_speed_10m": 2.9
+    "wind_speed_10m": 2.1
    },
    "daily": {
     "time": [
@@ -2480,22 +2450,22 @@ window.SPIROWEB_DATA = {
      "2027-01-01"
     ],
     "weather_code": [
-     3,
+     45,
      45,
      45,
      3,
      61
     ],
     "temperature_2m_max": [
-     5.1,
+     5.4,
      9.3,
      9.4,
      8.2,
      10.1
     ],
     "temperature_2m_min": [
-     -1.5,
-     -1.2,
+     -1.3,
+     -1.3,
      -1.6,
      -0.5,
      1.3
@@ -2511,14 +2481,14 @@ window.SPIROWEB_DATA = {
   },
   "41.7961,20.9082": {
    "current": {
-    "time": "2026-12-28T00:00",
+    "time": "2026-12-28T03:45",
     "interval": 900,
-    "temperature_2m": -0.8,
-    "relative_humidity_2m": 92,
-    "apparent_temperature": -3.5,
+    "temperature_2m": 1.1,
+    "relative_humidity_2m": 76,
+    "apparent_temperature": -1.5,
     "is_day": 0,
     "weather_code": 0,
-    "wind_speed_10m": 2.3
+    "wind_speed_10m": 0.8
    },
    "daily": {
     "time": [
@@ -2536,14 +2506,14 @@ window.SPIROWEB_DATA = {
      61
     ],
     "temperature_2m_max": [
-     3.9,
+     4.3,
      8.8,
      7.2,
      5.7,
      15.4
     ],
     "temperature_2m_min": [
-     -0.8,
+     -0.5,
      0.0,
      -0.2,
      0.1,
@@ -2560,14 +2530,14 @@ window.SPIROWEB_DATA = {
   },
   "41.5244,20.5242": {
    "current": {
-    "time": "2026-12-28T00:00",
+    "time": "2026-12-28T03:45",
     "interval": 900,
-    "temperature_2m": -0.2,
-    "relative_humidity_2m": 89,
-    "apparent_temperature": -3.1,
+    "temperature_2m": -0.5,
+    "relative_humidity_2m": 88,
+    "apparent_temperature": -3.6,
     "is_day": 0,
     "weather_code": 0,
-    "wind_speed_10m": 4.0
+    "wind_speed_10m": 4.4
    },
    "daily": {
     "time": [
@@ -2585,14 +2555,14 @@ window.SPIROWEB_DATA = {
      63
     ],
     "temperature_2m_max": [
-     5.1,
+     5.4,
      7.4,
      8.5,
      8.9,
      12.3
     ],
     "temperature_2m_min": [
-     -1.2,
+     -0.9,
      -0.4,
      0.2,
      0.7,
@@ -2609,14 +2579,14 @@ window.SPIROWEB_DATA = {
   },
   "41.1778,20.6783": {
    "current": {
-    "time": "2026-12-28T00:00",
+    "time": "2026-12-28T03:45",
     "interval": 900,
-    "temperature_2m": 2.6,
-    "relative_humidity_2m": 81,
-    "apparent_temperature": -0.3,
+    "temperature_2m": 2.5,
+    "relative_humidity_2m": 82,
+    "apparent_temperature": -0.4,
     "is_day": 0,
     "weather_code": 0,
-    "wind_speed_10m": 5.4
+    "wind_speed_10m": 4.6
    },
    "daily": {
     "time": [
@@ -2634,14 +2604,14 @@ window.SPIROWEB_DATA = {
      61
     ],
     "temperature_2m_max": [
-     6.3,
+     6.5,
      8.2,
      7.9,
      8.1,
      12.3
     ],
     "temperature_2m_min": [
-     1.6,
+     2.0,
      2.6,
      1.5,
      1.2,
@@ -2658,14 +2628,14 @@ window.SPIROWEB_DATA = {
   },
   "41.0297,21.3292": {
    "current": {
-    "time": "2026-12-28T00:00",
+    "time": "2026-12-28T03:45",
     "interval": 900,
     "temperature_2m": 0.2,
     "relative_humidity_2m": 86,
-    "apparent_temperature": -2.8,
+    "apparent_temperature": -2.7,
     "is_day": 0,
     "weather_code": 0,
-    "wind_speed_10m": 4.1
+    "wind_speed_10m": 3.5
    },
    "daily": {
     "time": [
@@ -2683,14 +2653,14 @@ window.SPIROWEB_DATA = {
      61
     ],
     "temperature_2m_max": [
-     5.0,
+     5.3,
      7.1,
      7.4,
      8.9,
      10.9
     ],
     "temperature_2m_min": [
-     -0.5,
+     -0.4,
      0.2,
      1.0,
      2.4,
