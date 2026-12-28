@@ -1,223 +1,223 @@
 /* Automatisch erzeugt von tools/build-data.py – nicht manuell bearbeiten */
 window.SPIROWEB_DATA = {
- "generatedAt": "2026-12-28 02:51 UTC",
+ "generatedAt": "2026-12-28 10:41 UTC",
  "news": {
-  "timestamp": "2026-12-28 02:50 UTC",
-  "updatedAt": "2026-12-28T02:50:54+00:00",
+  "timestamp": "2026-12-28 10:40 UTC",
+  "updatedAt": "2026-12-28T10:40:57+00:00",
   "items": [
    {
-    "title": "Presidenti i ri i Serbisë: Isha në front gjatë luftës në Kosovë dhe bombardimeve të NATO-s",
-    "description": "Radomir Saiçiq, presidenti i ri i Serbisë i zgjedhur nga Lista Studentore, ka treguar se ishte mobilizuar gjatë luftës në Kosovë dhe bombardimeve të NATO-s më 1999, duke shërbyer në një batalion për veprime speciale të ushtrisë…",
-    "articleURI": "https://telegrafi.com/presidenti-i-ri-i-serbise-isha-ne-front-gjate-luftes-ne-kosove-dhe-bombardimeve-te-nato-s/",
+    "title": "Mbi 5,700 shërbime për pacientë gjatë vitit 2026 në Klinikën e Alergologjisë dhe Imunologjisë Klinike",
+    "description": "Gjatë vitit 2026, në Klinikën e Alergologjisë dhe Imunologjisë Klinike të Qendrës Klinike Universitare të Kosovës (QKUK) janë evidentuar 418 pacientë dhe janë realizuar 5,301 vizita, gjithsej 5,719 shërbime të ofruara.Sipas një…",
+    "articleURI": "https://telegrafi.com/mbi-5700-sherbime-per-paciente-gjate-vitit-2026-ne-kliniken-e-alergologjise-dhe-imunologjise-klinike/",
     "sourceName": "Telegrafi",
     "sourceLogo": "images/sources/telegrafi.png",
     "imageCredit": "",
-    "time": "27.12. · 23:44",
-    "image": "images/news/rss_255a0548f1ab70.png",
+    "time": "28.12. · 11:30",
+    "image": "images/news/rss_46cc6634d1d1bd.jpg",
     "webURI": "",
     "videoURI": ""
    },
    {
-    "title": "I rrejshëm alarmi për bombë në Spitalin e Tetovës",
-    "description": "Alarmi për bombë në Spitalin e Tetovës ka rezultuar i rrejshëm. Kërcënimi ishte bërë përmes një emaili të dërguar në adresë të policisë, e cila kishte reaguar menjëherë duke dalë në terren për të verifikuar rastin. SPB Tetovë për…",
-    "articleURI": "https://tv21.tv/i-rrejshem-alarmi-per-bombe-ne-spitalin-e-tetoves/",
+    "title": "E rëndë në Greqi! I riu gjendet i masakruar me thikë në dhomën e hotelit, në pranga dy shqiptarë",
+    "description": "Një ngjarje e rëndë është regjistruar në Haidari të Greqisë, ku një i ri është gjetur i plagosur me thikë brenda një dhome hoteli. I plagosuri, me origjinë greke, kishte marrë dëmtime në pjesën e vitheve dhe të shpinës, ndërsa…",
+    "articleURI": "https://www.balkanweb.com/e-rende-ne-greqi-i-riu-gjendet-i-masakruar-me-thike-ne-dhomen-e-hotelit-ne-pranga-dy-shqiptare/",
+    "sourceName": "BalkanWeb",
+    "sourceLogo": "",
+    "imageCredit": "",
+    "time": "28.12. · 11:27",
+    "image": "images/news/rss_f04ccc5c9a8929.jpg",
+    "webURI": "",
+    "videoURI": ""
+   },
+   {
+    "title": "Përplasje në Komisionin për Siguri për mungesën e drejtorit të Policisë në raportim",
+    "description": "Deputetja e Partisë Demokratike të Kosovës (PDK), Ganimete Musliu, dhe deputetja e Lëvizjes Vetëvendosje, Shqipe Mehmeti Selimi, janë përplasur gjatë mbledhjes së Komisionit për Çështje të Sigurisë dhe Mbrojtjes, lidhur me…",
+    "articleURI": "https://ekonomiaonline.com/perplasje-ne-komisionin-per-siguri-per-mungesen-e-drejtorit-te-policise-ne-raportim/",
+    "sourceName": "Ekonomia Online",
+    "sourceLogo": "images/sources/eo.png",
+    "imageCredit": "",
+    "time": "28.12. · 11:24",
+    "image": "images/news/rss_33c941adbc8c03.jpg",
+    "webURI": "",
+    "videoURI": ""
+   },
+   {
+    "title": "Nis mbledhja e Kryesisë së Kuvendit",
+    "description": "Ka nisur mbledhja e Kryesisë së Kuvendit të Kosovës, raporton Ekonomia Online. Ende nuk dihet se cilat çështje do të jenë pjesë e rendit të ditës së kësaj mbledhjeje.",
+    "articleURI": "https://ekonomiaonline.com/nis-mbledhja-e-kryesise-se-kuvendit-6/",
+    "sourceName": "Ekonomia Online",
+    "sourceLogo": "images/sources/eo.png",
+    "imageCredit": "",
+    "time": "28.12. · 11:15",
+    "image": "images/news/rss_2b107925f6d2f6.jpg",
+    "webURI": "",
+    "videoURI": ""
+   },
+   {
+    "title": "VLEN: Në dy vite, trefish më shumë shqiptarë në institucione se BDI-ja në katër vite",
+    "description": "\"Si në projekte, infrastrukturë dhe zhvillim, dallimi i epokës së re që solli VLEN-i shihet qartë edhe në punësim. Dhe këtë nuk e themi ne, e tregojnë shifrat zyrtare\", thonë nga VLEN.Sipas tyre, raporti i Avokatit të Popullit…",
+    "articleURI": "https://telegrafi.com/vlen-ne-dy-vite-trefish-me-shume-shqiptare-ne-institucione-se-bdi-ja-ne-kater-vite/",
+    "sourceName": "Telegrafi",
+    "sourceLogo": "images/sources/telegrafi.png",
+    "imageCredit": "",
+    "time": "28.12. · 11:14",
+    "image": "images/news/rss_02c82ef52d6275.jpg",
+    "webURI": "",
+    "videoURI": ""
+   },
+   {
+    "title": "Komisioni për Çështje të Sigurisë dhe Mbrojtjes miraton raportin me rekomandime për Projektligjin për Agjencinë e Menaxhimit të Emergjencave",
+    "description": "Komisioni për Çështje të Sigurisë dhe Mbrojtjes ka miratuar raportin me rekomandime për Projektligjin për Agjencinë e Menaxhimit të Emergjencave, për lexim të dytë, raporton Ekonomia Online. Kryetari i këtij komisioni, Mefail…",
+    "articleURI": "https://ekonomiaonline.com/komisioni-per-ceshtje-te-sigurise-dhe-mbrojtjes-miraton-raportin-me-rekomandime-per-projektligjin-per-agjencine-e-menaxhimit-te-emergjencave/",
+    "sourceName": "Ekonomia Online",
+    "sourceLogo": "images/sources/eo.png",
+    "imageCredit": "",
+    "time": "28.12. · 11:11",
+    "image": "images/news/rss_e29c06dc7a5849.jpg",
+    "webURI": "",
+    "videoURI": ""
+   },
+   {
+    "title": "Gjendet bombë dore në një park në Shkup!",
+    "description": "Një bombë dore e tipit “M722, me origjinë jugosllave, është gjetur në një park në lagjen Hrom të Shkupit, në afërsi të një ndërtese banimi dhe qendrës tregtare “Planet”. Bomba ishte lënë në një cep të hapësirës së gjelbër në…",
+    "articleURI": "https://tv21.tv/gjendet-bombe-dore-ne-nje-park-ne-shkup/",
     "sourceName": "TV 21",
     "sourceLogo": "",
     "imageCredit": "",
-    "time": "27.12. · 23:25",
-    "image": "images/news/rss_4a85a70a1551fe.png",
+    "time": "28.12. · 11:03",
+    "image": "images/news/rss_6db7b14c7e1f94.jpg",
     "webURI": "",
     "videoURI": ""
    },
    {
-    "title": "Alarm për bo’mbë në Spitalin e Tetovës, policia në vendin e ngjarjes",
-    "description": "Një alarm për vendosjen e një bombe në Spitalin e Tetovës ka shqetësuar sot institucionin shëndetësor. Sipas informacioneve, në adresë të policisë ka mbërritur një email me kërcënim për bombë, pas së cilës autoritetet kanë…",
-    "articleURI": "https://tv21.tv/alarm-per-bombe-ne-spitalin-e-tetoves-policia-ne-vendin-e-ngjarjes/",
+    "title": "Kapet duhan pa dokumentacion, arrestohen dy persona nga rajoni i Shkupit!",
+    "description": "Policia ka konfiskuar 50 kuti me duhan pa dokumentacion në Veles, ndërsa dy persona nga rajoni i Shkupit janë privuar nga liria, përcjell TV21. Sipas njoftimit të MPB-së, ngjarja ka ndodhur më 27 dhjetor, rreth orës 16:00, në…",
+    "articleURI": "https://tv21.tv/kapet-duhan-pa-dokumentacion-arrestohen-dy-persona-nga-rajoni-i-shkupit/",
     "sourceName": "TV 21",
     "sourceLogo": "",
     "imageCredit": "",
-    "time": "27.12. · 23:23",
-    "image": "images/news/rss_252f0bcd139385.png",
+    "time": "28.12. · 10:52",
+    "image": "images/news/rss_0ef8f611a0540c.jpg",
     "webURI": "",
     "videoURI": ""
    },
    {
-    "title": "Platforma 'Dylberizm' shpjegon çfarë parasheh Projektkodi Civil për çiftet e të njëjtës gjini",
-    "description": "Platforma për informimin dhe edukimin mbi çështjet LGBTQ+ ‘Dylberizm’ ka publikuar një sqarim lidhur me Projektkodin Civil të Kosovës pas debatit publik për pretendimet se ky projektkod parasheh legalizimin e martesave mes…",
-    "articleURI": "https://telegrafi.com/platforma-dylberizm-shpjegon-cfare-parasheh-projektkodi-civil-per-ciftet-e-te-njejtes-gjini/",
+    "title": "Trafikonte piktura të vjedhura në Itali, arrestohet 25-vjeçari në Lushnjë, në kërkim bashkëpunëtori 43-vjeçar",
+    "description": "Një rast i trafikimit të veprave të artit dhe kulturës është goditur nga Policia në Lushnjë, në kuadër të kontrolleve për festat e fundvitit. Një 25-vjeçar është arrestuar në flagrancë, pasi u kap duke transportuar tre piktura të…",
+    "articleURI": "https://abcnews.al/trafikonte-piktura-te-vjedhura-ne-itali-arrestohet-25-vjecari-ne-lushnje-ne-kerkim-bashkepunetori-43-vjecar/",
+    "sourceName": "ABC News",
+    "sourceLogo": "",
+    "imageCredit": "",
+    "time": "28.12. · 10:51",
+    "image": "images/news/rss_74f8e4d803d0b6.jpeg",
+    "webURI": "",
+    "videoURI": ""
+   },
+   {
+    "title": "FOTO/ Transportonte 3 piktura të vjedhura në Itali me vlerë 25 mijë euro, arrestohet 25-vjeçari në Lushnjë, në kërkim bashkëpunëtori",
+    "description": "Një 25-vjeçar është arrestuar nga Policia e Lushnjës, pasi u kap duke transportuar tre piktura të vjetra, të dyshuara të vjedhura në Itali dhe të trafikuara drejt Shqipërisë. Veprat e artit kanë një vlerë të përllogaritur prej…",
+    "articleURI": "https://www.balkanweb.com/foto-transportonte-3-piktura-te-vjedhura-ne-itali-me-vlere-25-mije-euro-arrestohet-25-vjecari-ne-lushnje-ne-kerkim-bashkepunetori/",
+    "sourceName": "BalkanWeb",
+    "sourceLogo": "",
+    "imageCredit": "",
+    "time": "28.12. · 10:47",
+    "image": "images/news/rss_ff569bf2fc0990.jpeg",
+    "webURI": "",
+    "videoURI": ""
+   },
+   {
+    "title": "Qytetarët e Maqedonisë së Veriut konsumojnë rreth 6 litra alkool në vit",
+    "description": "Qytetarët e Maqedonisë së Veriut, të moshës 15 vjeç e lart, konsumojnë mesatarisht 6,23 litra alkool të pastër për banor në vit, tregojnë të dhënat e Organizatës Botërore të Shëndetësisë (OBSH). Bëhet fjalë për sasinë e alkoolit…",
+    "articleURI": "https://telegrafi.com/qytetaret-e-maqedonise-se-veriut-konsumojne-rreth-6-litra-alkool-ne-vit/",
     "sourceName": "Telegrafi",
     "sourceLogo": "images/sources/telegrafi.png",
     "imageCredit": "",
-    "time": "27.12. · 23:21",
-    "image": "images/news/rss_45184a7c62dcf1.png",
+    "time": "28.12. · 10:41",
+    "image": "images/news/rss_d7afab4c11bcbb.png",
     "webURI": "",
     "videoURI": ""
    },
    {
-    "title": "Kush është presidenti i ri i Serbisë dhe cili është qëndrimi i tij për Kosovën",
-    "description": "Zgjedhja e Radomir Saiçiqit president i Serbisë shënon një tjetër etapë në tranzicionin politik të Beogradit, pas humbjes së Partisë Progresive Serbe (SNS) në zgjedhjet parlamentare të 25 tetorit dhe përfundimit të udhëheqjes…",
-    "articleURI": "https://telegrafi.com/kush-eshte-presidenti-i-ri-i-serbise-dhe-cili-eshte-qendrimi-i-tij-per-kosoven/",
-    "sourceName": "Telegrafi",
-    "sourceLogo": "images/sources/telegrafi.png",
+    "title": "Vështrim në të ardhmen: Imazhet më mbresëlënëse të teknologjisë më 2026",
+    "description": "Teknologjia përparoi me shpejtësi këtë vit, ndërsa zhvillimet e paralajmëruara prej kohësh në fushën e inteligjencës artificiale (IA), dronëve dhe robotëve nisën të materializohen, e madje me ritëm të shpejtë.",
+    "articleURI": "https://www.evropaelire.org/a/inteligjenca-artificiale-robotet-teknologjia-2026/33912020.html",
+    "sourceName": "Evropa e Lirë",
+    "sourceLogo": "images/sources/rel.png",
     "imageCredit": "",
-    "time": "27.12. · 22:44",
-    "image": "images/news/rss_65cf03b3152842.webp",
+    "time": "28.12. · 10:34",
+    "image": "images/news/rss_2d671b5ca84512.png",
     "webURI": "",
     "videoURI": ""
    },
    {
-    "title": "Radomir Saiçiç fiton ndaj Ivica Daçiçit dhe Bogoljub Kariçit",
-    "description": "Sipas të dhënave paraprake Radomir Saiçiç kryeson në zgjedhjet presidenciale në Serbi. Përballë Saiçiçit ishin Ivica Daçiçi dhe Bogoljub Kariç.",
-    "articleURI": "https://www.dw.com/sq/radomir-saiçiç-fiton-ndaj-ivica-daçiçit-dhe-bogoljub-kariçit/a-80302312?maca=alb-TB_alb_shkabj-5655-xml-mrss",
+    "title": "Arrestohen dy persona, sekuestrohen rreth 2 mijë materiale të ndryshme piroteknike",
+    "description": "Policia e Shkupit ka arrestuar dy persona gjatë aksionit operativ “Piroteknika”, të zhvilluar më 27 dhjetor, me qëllim parandalimin e tregtisë së palejuar të materialeve piroteknike. Sipas njoftimit të policisë, aksioni është…",
+    "articleURI": "https://tv21.tv/arrestohen-dy-persona-sekuestrohen-rreth-2-mije-materiale-te-ndryshme-piroteknike/",
+    "sourceName": "TV 21",
+    "sourceLogo": "",
+    "imageCredit": "",
+    "time": "28.12. · 10:23",
+    "image": "images/news/rss_52283422b941b9.jpg",
+    "webURI": "",
+    "videoURI": ""
+   },
+   {
+    "title": "Aksidentoi të miturin me monopatinë/ Fier, arrestohet shoferi, dyshohet se kreu manovër të gabuar",
+    "description": "Një aksident i rëndë është regjistruar mbëmrjen e të dielës në pedonalen e qytetit të Fierit, ku një automjet ka përplasur një 14-vjeçar që po lëvizte me monopatinë. I mituri ka mbetur i plagosur rëndë dhe ndodhet në spital…",
+    "articleURI": "https://abcnews.al/aksidentoi-te-miturin-me-monopatine-fier-arrestohet-shoferi-dyshohet-se-kreu-manover-te-gabuar/",
+    "sourceName": "ABC News",
+    "sourceLogo": "",
+    "imageCredit": "",
+    "time": "28.12. · 10:23",
+    "image": "images/news/rss_c5d2b918fece0f.jpg",
+    "webURI": "",
+    "videoURI": ""
+   },
+   {
+    "title": "Kokainë në Durrës, hetime në Kanada/ Policia kërkon ndihmën e homologëve kanadezë në zbardhjen e trafikut",
+    "description": "Një sasi kokaine e nisur nga Kanadaja dhe e mbërritur rreth 20 ditë më parë në portin e Durrësit ka çuar në arrestimin e tre personave, ndërsa hetimet janë shtrirë edhe jashtë vendit për identifikimin e personave të tjerë të…",
+    "articleURI": "https://abcnews.al/kokaine-ne-durres-hetime-ne-kanada-policia-kerkon-ndihmen-e-homologeve-kanadeze-ne-zbardhjen-e-trafikut/",
+    "sourceName": "ABC News",
+    "sourceLogo": "",
+    "imageCredit": "",
+    "time": "28.12. · 10:17",
+    "image": "images/news/rss_879798ab6b8368.jpg",
+    "webURI": "",
+    "videoURI": ""
+   },
+   {
+    "title": "VIDEO/ Halit Valteri paraqitet në GJKKO",
+    "description": "Halit Valteri është paraqitur këtë të hënë në ambientet e Gjykatës së Posaçme kundër Korrupsionit dhe Krimit të Organizuar (GJKKO). Ende nuk ka detaje të tjera lidhur me arsyen e paraqitjes së tij apo çështjen për të cilën është…",
+    "articleURI": "https://www.balkanweb.com/video-halit-valteri-paraqitet-ne-gjkko/",
+    "sourceName": "BalkanWeb",
+    "sourceLogo": "",
+    "imageCredit": "",
+    "time": "28.12. · 09:57",
+    "image": "images/news/rss_2ea2f0b32215a9.jpg",
+    "webURI": "",
+    "videoURI": ""
+   },
+   {
+    "title": "Trump thotë se SHBA-ja ka kryer “sulm preciz” ndaj Kubës",
+    "description": "Presidenti amerikan, Donald Trump, tha se Shtetet e Bashkuara kanë kryer një sulm “preciz” ndaj Kubës, duke shkatërruar një ndërtesë ushtarake në kryeqytetin kuban, Havana.",
+    "articleURI": "https://www.evropaelire.org/a/trump-sulm-preciz-kuba/33929090.html",
+    "sourceName": "Evropa e Lirë",
+    "sourceLogo": "images/sources/rel.png",
+    "imageCredit": "",
+    "time": "28.12. · 09:12",
+    "image": "images/news/rss_d2aba201bc0575.jpg",
+    "webURI": "",
+    "videoURI": ""
+   },
+   {
+    "title": "Sipas Trumpit, SHBA-ja ka sulmuar objektiva në Kubë",
+    "description": "Prej ditësh ishin shtuar shenjat e një përshkallëzimi të mundshëm. Tani, sipas Presidentit Trump, Shtetet e Bashkuara kanë ndërmarrë një sulm ndaj Kubës.",
+    "articleURI": "https://www.dw.com/sq/sipas-trumpit-shba-ja-ka-sulmuar-objektiva-në-kubë/a-80303231?maca=alb-TB_alb_shkabj-5655-xml-mrss",
     "sourceName": "Deutsche Welle",
     "sourceLogo": "",
     "imageCredit": "",
-    "time": "27.12. · 22:38",
-    "image": "images/news/rss_eb777535cc7942.jpg",
-    "webURI": "",
-    "videoURI": ""
-   },
-   {
-    "title": "Suedi: 14-vjeçari Lorik Shala shkruan libër kundër bullizmit",
-    "description": "I riu nga Kalmar dëshiron t'i ndihmojë fëmijët të kërkojnë mbështetje dhe të gjejnë guximin për t'i thënë ndal bullizmit. The post Suedi: 14-vjeçari Lorik Shala shkruan libër kundër bullizmit appeared first on Albinfo.",
-    "articleURI": "https://www.albinfo.ch/suedi-14-vjecari-lorik-shala-shkruan-liber-kunder-bullizmit/",
-    "sourceName": "Albinfo",
-    "sourceLogo": "",
-    "imageCredit": "",
-    "time": "27.12. · 22:00",
-    "image": "images/news/rss_3efeffc3c072bd.png",
-    "webURI": "",
-    "videoURI": ""
-   },
-   {
-    "title": "VIDEO/ Aksident në Fier, makina përplas monopatinën që drejtohej nga një 14-vjeçar. I mituri përfundon në spital",
-    "description": "Një 14-vjeçar është lënduar si pasojë e një aksidenti rrugor të ndodhur mbrëmjen e sotme në lagjen “Konferenca e Pezës”, në Fier. Një automjet është përplasur me monopatinën që drejtohej nga i mituri, duke bërë që ky i fundit të…",
-    "articleURI": "https://www.balkanweb.com/aksident-ne-fier-makina-perplas-monopatinen-qe-drejtohej-nga-nje-14-vjecar-i-mituri-perfundon-ne-spital/",
-    "sourceName": "BalkanWeb",
-    "sourceLogo": "",
-    "imageCredit": "",
-    "time": "27.12. · 21:57",
-    "image": "images/news/rss_5033e73395a2af.jpg",
-    "webURI": "",
-    "videoURI": ""
-   },
-   {
-    "title": "Mbledhja e tatimit: Murati s’e rregullon sistemin, fajëson komunat",
-    "description": "“Komunat duhet të jenë më efikase në mbledhjen e të hyrave vetanake. Shumica e faturave të tatimit në pronë nuk mblidhen”. Ky deklarimi ministrit Hekuran Murati po shihet absurd meqë përgjegjësinë për mangësitë në Sistemi i…",
-    "articleURI": "https://ekonomiaonline.com/mbledhja-e-tatimit-murati-se-rregullon-sistemin-fajeson-komunat/",
-    "sourceName": "Ekonomia Online",
-    "sourceLogo": "images/sources/eo.png",
-    "imageCredit": "",
-    "time": "27.12. · 21:35",
-    "image": "images/news/rss_cbc0dfe9c471cb.webp",
-    "webURI": "",
-    "videoURI": ""
-   },
-   {
-    "title": "Makina përplas të miturin me monopatinë/ Fier, dërgohet në gjendje të rëndë në spital",
-    "description": "Një aksident i rëndë është regjistruar në pedonalen e qytetit të Fierit, ku një automjet që drejtohet Marjus Zejneli ka përplasur një të mitur që lëvizte me monopatinë. Si pasojë e përplasjes, i mituri ka mbetur i plagosur rëndë…",
-    "articleURI": "https://abcnews.al/makina-perplas-te-miturin-me-monopatine-fier-dergohet-ne-gjendje-te-rende-ne-spital/",
-    "sourceName": "ABC News",
-    "sourceLogo": "",
-    "imageCredit": "",
-    "time": "27.12. · 21:34",
-    "image": "images/news/rss_3fdeddf6953dfd.jpg",
-    "webURI": "",
-    "videoURI": ""
-   },
-   {
-    "title": "Ditë e ngarkuar nesër në Kuvend: Siguria, korrupsioni dhe transporti në agjendën e komisioneve",
-    "description": "Në Kuvendin e Kosovës pritet të mbahen katër mbledhje të komisioneve parlamentare, ku në rend dite do të jenë shqyrtimi i projektligjeve, raportet me rekomandime dhe planet e performancës së institucioneve për vitin 2027…",
-    "articleURI": "https://ekonomiaonline.com/dite-e-ngarkuar-neser-ne-kuvend-siguria-korrupsioni-dhe-transporti-ne-agjenden-e-komisioneve/",
-    "sourceName": "Ekonomia Online",
-    "sourceLogo": "images/sources/eo.png",
-    "imageCredit": "",
-    "time": "27.12. · 21:10",
-    "image": "images/news/rss_b55a763ba6f541.jpg",
-    "webURI": "",
-    "videoURI": ""
-   },
-   {
-    "title": "Shkëlzen Doli me koncert festiv të fundvitit në Vjenë",
-    "description": "Violinisti shqiptar do të drejtojë Philharmonic Ensemble në një koncert më 30 dhjetor në Palais Ferstel, së bashku me muzikantë të Filarmonisë së Vjenës. The post Shkëlzen Doli me koncert festiv të fundvitit në Vjenë appeared…",
-    "articleURI": "https://www.albinfo.ch/shkelzen-doli-me-koncert-festiv-te-fundvitit-ne-vjene/",
-    "sourceName": "Albinfo",
-    "sourceLogo": "",
-    "imageCredit": "",
-    "time": "27.12. · 21:00",
-    "image": "images/news/rss_3f8ed7b2dc49c7.jpg",
-    "webURI": "",
-    "videoURI": ""
-   },
-   {
-    "title": "Gjërat Tona/ Lufta e fundit e ish-policit. Droga apo fajdet, rrugët e një atentati që shkojnë drejt Shijakut",
-    "description": "Një përballje me armë zjarri në mes të ditës. Një ish-oficer i Forcave të Ndërhyrjes së Shpejtë që nuk u dorëzua pa luftuar. Një makinë që e përplas dhe më pas e kthen në shënjestër të plumbave të kallashnikovëve. Dhe një skenë…",
-    "articleURI": "https://abcnews.al/lufta-e-fundit-e-ish-policit-droga-apo-fajdet-rruget-e-nje-atentati-qe-shkojne-drejt-shijakut/",
-    "sourceName": "ABC News",
-    "sourceLogo": "",
-    "imageCredit": "",
-    "time": "27.12. · 20:41",
-    "image": "images/news/rss_19e71236adf76b.jpeg",
-    "webURI": "",
-    "videoURI": ""
-   },
-   {
-    "title": "Edhe Bebe Rexha do të jetë pjesë e spektaklit të Vitit të Ri në ABC, krahas Rita Orës",
-    "description": "Dy artiste me origjinë shqiptare, Rita Ora dhe Bebe Rexha, do të jenë pjesë e spektaklit \"Dick Clark's New Year's Rockin' Eve with Ryan Seacrest 2027\". The post Edhe Bebe Rexha do të jetë pjesë e spektaklit të Vitit të Ri në ABC…",
-    "articleURI": "https://www.albinfo.ch/edhe-bebe-rexha-do-te-jete-pjese-e-spektaklit-te-vitit-te-ri-ne-abc-krahas-rita-ores/",
-    "sourceName": "Albinfo",
-    "sourceLogo": "",
-    "imageCredit": "",
-    "time": "27.12. · 20:40",
-    "image": "images/news/rss_00274cbc155ce7.jpg",
-    "webURI": "",
-    "videoURI": ""
-   },
-   {
-    "title": "Merr flakë një apartament në katin e pestë të një pallati në Fier, dyshohet për shkëndijë elektrike",
-    "description": "Një zjarr ka rënë pak minuta më parë në një banesë në katin e pestë të një pallati pesëkatësh, në lagjen “Liri” të qytetit të Fierit, pranë Unazës “Skënderbeu”. Menjëherë në vendngjarje kanë mbërritur dy automjete zjarrfikëse, të…",
-    "articleURI": "https://www.balkanweb.com/merr-flake-nje-apartament-ne-katin-e-peste-te-nje-pallati-ne-fier-dyshohet-per-shkendije-elektrike/",
-    "sourceName": "BalkanWeb",
-    "sourceLogo": "",
-    "imageCredit": "",
-    "time": "27.12. · 20:01",
-    "image": "images/news/rss_0a25630da15780.jpg",
-    "webURI": "",
-    "videoURI": ""
-   },
-   {
-    "title": "Irena Toçi: Në Panairin e Librit mungoi gjallëria e fëmijëve, gratë mbeten lexueset më të mëdha",
-    "description": "Përfaqësuesja e Botimeve Toena, Irena Toçi, u shpreh se në Panairin e Librit këtë vit mungoi gjallëria e fëmijëve. Sipas Toçit, gratë dhe nënat janë ndër lexueset më të mëdha, ndërsa vëmendje të veçantë kanë edhe librat historikë…",
-    "articleURI": "https://abcnews.al/irena-toci-ne-panairin-e-librit-mungoi-gjalleria-e-femijeve-grate-mbeten-lexueset-me-te-medha/",
-    "sourceName": "ABC News",
-    "sourceLogo": "",
-    "imageCredit": "",
-    "time": "27.12. · 19:49",
-    "image": "images/news/rss_ea3908da662fa5.jpg",
-    "webURI": "",
-    "videoURI": ""
-   },
-   {
-    "title": "Protesta në Tiranë, qytetarët marshojnë në rrugët e qytetit",
-    "description": "Vazhdon protesta e 211-të qytetare kundër qeverisë gjatë mbrëmjes së sotme. Qytetarët, pasi kanë qëndruar përpara Kryeministrisë, kanë marshuar në rrugët e kryeqytetit. Numri i pjesëmarrësve në tubim është i lartë, edhe pse…",
-    "articleURI": "https://www.balkanweb.com/protesta-ne-tirane-qytetaret-marshojne-ne-rruget-e-qytetit/",
-    "sourceName": "BalkanWeb",
-    "sourceLogo": "",
-    "imageCredit": "",
-    "time": "27.12. · 19:34",
-    "image": "images/news/rss_3d60c80390db35.jpg",
-    "webURI": "",
-    "videoURI": ""
-   },
-   {
-    "title": "Ibrahim Kelmendi publikon emrat e katër personave që dyshohen për përfshirje në vrasjen e Qerim Kelmndit",
-    "description": "Ibrahim Kelmendi, vëllai i Qerim Kelmendit, ka publikuar emrat e katër personave që, sipas tij, dyshohen për përfshirje në vrasjen e vëllait të tij në shkurt të vitit 2020. Përmes një komenti në Facebook, Kelmendi ka pretenduar…",
-    "articleURI": "https://ekonomiaonline.com/ibrahim-kelmendi-publikon-emrat-e-kater-personave-qe-dyshohen-per-perfshirje-ne-vrasjen-e-qerim-kelmndit/",
-    "sourceName": "Ekonomia Online",
-    "sourceLogo": "images/sources/eo.png",
-    "imageCredit": "",
-    "time": "27.12. · 19:22",
-    "image": "images/news/rss_736ff9a029042e.jpeg",
+    "time": "28.12. · 09:11",
+    "image": "images/news/rss_684edc0aa61372.jpg",
     "webURI": "",
     "videoURI": ""
    }
@@ -232,7 +232,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_muzeradio1.png",
    "stream": "https://onlineradio.cfd/listen/muzeradio/",
    "type": "Shoutcast",
-   "listenings": 2710,
+   "listenings": 2723,
    "weight": 78
   },
   {
@@ -243,7 +243,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_zeriilire.png",
    "stream": "https://a11.asurahosting.com:7920/",
    "type": "Shoutcast",
-   "listenings": 25365,
+   "listenings": 25382,
    "weight": 79
   },
   {
@@ -254,7 +254,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiodecani.png",
    "stream": "https://mars.streamerr.co:8052/",
    "type": "Shoutcast",
-   "listenings": 199372,
+   "listenings": 199404,
    "weight": 80
   },
   {
@@ -265,7 +265,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_grabea_new.png",
    "stream": "https://or.mysonicserver.com:8054/",
    "type": "Shoutcast",
-   "listenings": 69321,
+   "listenings": 69353,
    "weight": 95
   },
   {
@@ -276,7 +276,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiorainca.png",
    "stream": "https://radiocast.ch:8000/",
    "type": "Shoutcast",
-   "listenings": 76552,
+   "listenings": 76563,
    "weight": 97
   },
   {
@@ -287,7 +287,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiovushtriaNew.png",
    "stream": "http://65.108.124.70:7288/",
    "type": "Shoutcast",
-   "listenings": 10004,
+   "listenings": 10007,
    "weight": 107
   },
   {
@@ -298,7 +298,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radioilirida.png",
    "stream": "http://eu1.reliastream.com:8015/",
    "type": "Shoutcast",
-   "listenings": 102883,
+   "listenings": 102888,
    "weight": 130
   },
   {
@@ -309,7 +309,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiolyra.png",
    "stream": "https://live.radiostreaming.al:9986/",
    "type": "Shoutcast",
-   "listenings": 374526,
+   "listenings": 374536,
    "weight": 150
   },
   {
@@ -320,7 +320,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiokohanew.png",
    "stream": "https://radiokoha.radioca.st/",
    "type": "Shoutcast",
-   "listenings": 140980,
+   "listenings": 140983,
    "weight": 155
   },
   {
@@ -331,7 +331,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radioliria.png",
    "stream": "https://live.radiostreaming.al/9998/stream",
    "type": "Shoutcast",
-   "listenings": 131994,
+   "listenings": 132005,
    "weight": 170
   },
   {
@@ -342,7 +342,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radioantena.png",
    "stream": "https://s38.myradiostream.com:8598/",
    "type": "Shoutcast",
-   "listenings": 39300,
+   "listenings": 39302,
    "weight": 180
   },
   {
@@ -353,7 +353,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_albradioch.png",
    "stream": "https://ec6.yesstreaming.net:2180/stream",
    "type": "Icecast",
-   "listenings": 47083,
+   "listenings": 47104,
    "weight": 185
   },
   {
@@ -364,7 +364,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_albradioch.png",
    "stream": "https://ec6.yesstreaming.net:1610/stream",
    "type": "Icecast",
-   "listenings": 24013,
+   "listenings": 24015,
    "weight": 187
   },
   {
@@ -397,7 +397,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiok4.png",
    "stream": "http://fm.radiokfor.com:8080/",
    "type": "Shoutcast",
-   "listenings": 70485,
+   "listenings": 70486,
    "weight": 250
   },
   {
@@ -408,7 +408,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_daors.png",
    "stream": "https://a8.asurahosting.com:8570/radio.mp3",
    "type": "Icecast",
-   "listenings": 68,
+   "listenings": 70,
    "weight": 277
   },
   {
@@ -419,7 +419,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_topgoldradionew.png",
    "stream": "https://live.topgold.al/topgold",
    "type": "Icecast",
-   "listenings": 61427,
+   "listenings": 61429,
    "weight": 280
   },
   {
@@ -430,7 +430,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_mymusicradio.png",
    "stream": "https://live.top-media.al/mmr",
    "type": "Icecast",
-   "listenings": 22916,
+   "listenings": 22919,
    "weight": 285
   },
   {
@@ -452,7 +452,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_glamcafe.png",
    "stream": "https://stream.glamradio.fm:8443/glamcoffee",
    "type": "Icecast",
-   "listenings": 19375,
+   "listenings": 19378,
    "weight": 310
   },
   {
@@ -463,7 +463,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_glamgold.png",
    "stream": "https://stream.glamradio.fm:8443/rockglam.ogg",
    "type": "Icecast",
-   "listenings": 23939,
+   "listenings": 23941,
    "weight": 320
   },
   {
@@ -496,7 +496,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiomaria.png",
    "stream": "http://dreamsiteradiocp2.com:8028/",
    "type": "Shoutcast",
-   "listenings": 26731,
+   "listenings": 26732,
    "weight": 350
   },
   {
@@ -518,7 +518,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_arkivaislame.png",
    "stream": "https://cast6.asurahosting.com/proxy/radioarkivaislame/",
    "type": "Shoutcast",
-   "listenings": 3881,
+   "listenings": 3883,
    "weight": 365
   },
   {
@@ -529,7 +529,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiopendimi.png",
    "stream": "http://rtvpendimi.com:8000/",
    "type": "Shoutcast",
-   "listenings": 271080,
+   "listenings": 271081,
    "weight": 370
   },
   {
@@ -540,7 +540,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_dodona.png",
    "stream": "https://yayin2.canliyayin.org/8062/stream",
    "type": "Icecast",
-   "listenings": 3194,
+   "listenings": 3197,
    "weight": 373
   },
   {
@@ -551,7 +551,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiozeri2.png",
    "stream": "https://mars.streamerr.co/8278/stream",
    "type": "Icecast",
-   "listenings": 82809,
+   "listenings": 82811,
    "weight": 410
   },
   {
@@ -562,7 +562,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiovicianapopullore.png",
    "stream": "http://radioviciana.org:8030/",
    "type": "Shoutcast",
-   "listenings": 96300,
+   "listenings": 96306,
    "weight": 420
   },
   {
@@ -584,7 +584,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiovizioni.png",
    "stream": "http://live.rcast.net:8864/",
    "type": "Shoutcast",
-   "listenings": 121255,
+   "listenings": 121257,
    "weight": 490
   },
   {
@@ -595,7 +595,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiopeja.png",
    "stream": "http://ns5.albaservers.com:8020/",
    "type": "Shoutcast",
-   "listenings": 112852,
+   "listenings": 112853,
    "weight": 500
   },
   {
@@ -617,7 +617,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiostar.png",
    "stream": "https://radio.1dhe1.com:9400/",
    "type": "Shoutcast",
-   "listenings": 145928,
+   "listenings": 145932,
    "weight": 530
   },
   {
@@ -628,7 +628,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiocapital.png",
    "stream": "http://cfm.albaservers.com:8010/",
    "type": "Shoutcast",
-   "listenings": 217266,
+   "listenings": 217269,
    "weight": 540
   },
   {
@@ -639,7 +639,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radioalba.png",
    "stream": "https://server.radioalba.eu:8443/",
    "type": "Shoutcast",
-   "listenings": 154367,
+   "listenings": 154370,
    "weight": 550
   },
   {
@@ -650,7 +650,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiovalarinore.png",
    "stream": "http://ca3.rcast.net:8024/",
    "type": "Shoutcast",
-   "listenings": 177314,
+   "listenings": 177317,
    "weight": 570
   },
   {
@@ -661,7 +661,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_gegfmHD.png",
    "stream": "https://carina.streamerr.co:8252/stream",
    "type": "Icecast",
-   "listenings": 8631,
+   "listenings": 8632,
    "weight": 573
   },
   {
@@ -672,7 +672,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiofontana.png",
    "stream": "https://live.radiostreaming.al:8010/",
    "type": "Shoutcast",
-   "listenings": 856987,
+   "listenings": 857053,
    "weight": 575
   },
   {
@@ -694,7 +694,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiojehonamk.png",
    "stream": "http://s26.myradiostream.com:10030/",
    "type": "Shoutcast",
-   "listenings": 41036,
+   "listenings": 41038,
    "weight": 580
   },
   {
@@ -705,7 +705,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiojehonaal.png",
    "stream": "https://stream.iradio.pro/proxy/radiojehona?mp=/1",
    "type": "Icecast",
-   "listenings": 34128,
+   "listenings": 34130,
    "weight": 590
   },
   {
@@ -716,7 +716,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_saranda.png",
    "stream": "https://s64.radiolize.com/radio/8050/radio.mp3",
    "type": "Icecast",
-   "listenings": 17480,
+   "listenings": 17485,
    "weight": 600
   },
   {
@@ -727,7 +727,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiolushnja.png",
    "stream": "https://stream.radiolushnja.al/listen/radio_lushnja/radio.mp3",
    "type": "MP3",
-   "listenings": 98685,
+   "listenings": 98689,
    "weight": 610
   },
   {
@@ -738,7 +738,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radio4plus.png",
    "stream": "https://play.4plusmedia.tv/radio.mp3",
    "type": "Icecast",
-   "listenings": 32366,
+   "listenings": 32367,
    "weight": 620
   },
   {
@@ -749,7 +749,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radioelita.png",
    "stream": "http://136.243.134.202:8098/",
    "type": "Shoutcast",
-   "listenings": 30127,
+   "listenings": 30128,
    "weight": 630
   },
   {
@@ -760,7 +760,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiogjirokastra.png",
    "stream": "http://79.106.48.2:8000/radiotiranagjirokaster",
    "type": "Icecast",
-   "listenings": 15890,
+   "listenings": 15891,
    "weight": 637
   },
   {
@@ -771,7 +771,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_alporadio941.png",
    "stream": "https://cp1.sednastream.com/proxy/alporadio/stream",
    "type": "Shoutcast",
-   "listenings": 59212,
+   "listenings": 59215,
    "weight": 670
   },
   {
@@ -782,7 +782,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radioemigranti.png",
    "stream": "http://www.radioemigranti.com:8000/radioauto48",
    "type": "Icecast",
-   "listenings": 202339,
+   "listenings": 202342,
    "weight": 690
   },
   {
@@ -804,7 +804,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiotriana2new.png",
    "stream": "http://79.106.48.2:8000/radiotirana2",
    "type": "Icecast",
-   "listenings": 60241,
+   "listenings": 60244,
    "weight": 750
   },
   {
@@ -815,7 +815,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiotriana1new.png",
    "stream": "http://79.106.48.2:8000/radiotirana1",
    "type": "Icecast",
-   "listenings": 104101,
+   "listenings": 104102,
    "weight": 760
   },
   {
@@ -826,7 +826,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiollapi.png",
    "stream": "https://radio.1dhe1.com:8555/",
    "type": "Shoutcast",
-   "listenings": 289708,
+   "listenings": 289714,
    "weight": 770
   },
   {
@@ -837,7 +837,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiohelix.png",
    "stream": "https://radyo1.radyo-dinle.tc:8276/",
    "type": "Shoutcast",
-   "listenings": 11116,
+   "listenings": 11118,
    "weight": 773
   },
   {
@@ -848,7 +848,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_urbanfm.png",
    "stream": "https://a4.asurahosting.com:7050/radio.mp3",
    "type": "Icecast",
-   "listenings": 39332,
+   "listenings": 39333,
    "weight": 775
   },
   {
@@ -859,7 +859,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radio1.png",
    "stream": "https://ec6.yesstreaming.net:3430/stream",
    "type": "Icecast",
-   "listenings": 288838,
+   "listenings": 288858,
    "weight": 780
   },
   {
@@ -870,7 +870,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiogjakova.png",
    "stream": "http://37.26.69.30:8080/",
    "type": "Shoutcast",
-   "listenings": 298505,
+   "listenings": 298514,
    "weight": 790
   },
   {
@@ -881,7 +881,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_klankosovafm.png",
    "stream": "https://s4.radio.co/sd1d1904dc/listen",
    "type": "Icecast",
-   "listenings": 49020,
+   "listenings": 49030,
    "weight": 800
   },
   {
@@ -892,7 +892,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiokosovaelire.png",
    "stream": "https://stream.radiokosovaelire.com/radio",
    "type": "Icecast",
-   "listenings": 594000,
+   "listenings": 594008,
    "weight": 820
   },
   {
@@ -903,7 +903,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radioviciana.png",
    "stream": "http://radioviciana.org:8000/",
    "type": "Shoutcast",
-   "listenings": 446455,
+   "listenings": 446460,
    "weight": 830
   },
   {
@@ -914,7 +914,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiotiranafemije.png",
    "stream": "http://79.106.48.2:8000/radiotiranafemije",
    "type": "Icecast",
-   "listenings": 14642,
+   "listenings": 14643,
    "weight": 855
   },
   {
@@ -925,7 +925,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiotradita.png",
    "stream": "https://onlineradio.cfd/listen/radiotradita/",
    "type": "Shoutcast",
-   "listenings": 64421,
+   "listenings": 64439,
    "weight": 856
   },
   {
@@ -936,7 +936,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiovixianafolklor.png",
    "stream": "http://radioviciana.org:8020/",
    "type": "Shoutcast",
-   "listenings": 365209,
+   "listenings": 365216,
    "weight": 870
   },
   {
@@ -947,7 +947,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_albafolk.png",
    "stream": "https://server.radioalba.eu:8443/folk",
    "type": "Icecast",
-   "listenings": 153613,
+   "listenings": 153620,
    "weight": 875
   },
   {
@@ -958,7 +958,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radioprishtina.png",
    "stream": "https://stream.radio.co/sbe73908d2/listen",
    "type": "Icecast",
-   "listenings": 150357,
+   "listenings": 150363,
    "weight": 890
   },
   {
@@ -969,7 +969,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_clubfmks.png",
    "stream": "https://cp1.sednastream.com/proxy/clubfmkosova?mp=/stream",
    "type": "Shoutcast",
-   "listenings": 52693,
+   "listenings": 52703,
    "weight": 910
   },
   {
@@ -980,7 +980,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radioshqipfm.png",
    "stream": "https://cp1.sednastream.com/proxy/radioshqip?mp=/stream/",
    "type": "Shoutcast",
-   "listenings": 249459,
+   "listenings": 249478,
    "weight": 920
   },
   {
@@ -991,7 +991,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_paperradioorange.png",
    "stream": "https://business.playfm.al:8040/paperplayprishtina",
    "type": "Icecast",
-   "listenings": 62443,
+   "listenings": 62452,
    "weight": 930
   },
   {
@@ -1002,7 +1002,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_rtkradiokosova1.png",
    "stream": "http://82.114.72.2:8088/",
    "type": "Shoutcast",
-   "listenings": 849664,
+   "listenings": 849676,
    "weight": 950
   },
   {
@@ -1013,7 +1013,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_topalbaniaradionew.png",
    "stream": "https://live.top-media.al/tar",
    "type": "Icecast",
-   "listenings": 266188,
+   "listenings": 266213,
    "weight": 955
   },
   {
@@ -1024,7 +1024,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_clubfmradio.png",
    "stream": "https://cp1.sednastream.com/proxy/clubfm?mp=/stream/",
    "type": "Shoutcast",
-   "listenings": 216131,
+   "listenings": 216144,
    "weight": 960
   },
   {
@@ -1035,7 +1035,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_dukagjiniradio.png",
    "stream": "https://s2.voscast.com:8825/radiodukagjini",
    "type": "Icecast",
-   "listenings": 2324722,
+   "listenings": 2324849,
    "weight": 970
   },
   {
@@ -1046,7 +1046,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_aradio.png",
    "stream": "https://radio.itprishtina.com/aradio",
    "type": "Icecast",
-   "listenings": 137866,
+   "listenings": 137913,
    "weight": 980
   },
   {
@@ -1057,7 +1057,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiomergimi2023.png",
    "stream": "https://radio.radiomergimi.com/8114/;",
    "type": "Shoutcast",
-   "listenings": 3140086,
+   "listenings": 3140176,
    "weight": 990
   },
   {
@@ -1068,7 +1068,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_glamradio.png",
    "stream": "https://stream.glamradio.fm:8443/glamradio",
    "type": "Icecast",
-   "listenings": 153530,
+   "listenings": 153545,
    "weight": 1000
   },
   {
@@ -1293,28 +1293,28 @@ window.SPIROWEB_DATA = {
      "site": "https://www.telegrafi.com/",
      "items": [
       {
-       "title": "Presidenti i ri i Serbisë: Isha në front gjatë luftës në Kosovë dhe bombardimeve të NATO-s",
-       "link": "https://telegrafi.com/presidenti-i-ri-i-serbise-isha-ne-front-gjate-luftes-ne-kosove-dhe-bombardimeve-te-nato-s/"
+       "title": "Mbi 5,700 shërbime për pacientë gjatë vitit 2026 në Klinikën e Alergologjisë dhe Imunologjisë Klinike",
+       "link": "https://telegrafi.com/mbi-5700-sherbime-per-paciente-gjate-vitit-2026-ne-kliniken-e-alergologjise-dhe-imunologjise-klinike/"
       },
       {
-       "title": "Platforma 'Dylberizm' shpjegon çfarë parasheh Projektkodi Civil për çiftet e të njëjtës gjini",
-       "link": "https://telegrafi.com/platforma-dylberizm-shpjegon-cfare-parasheh-projektkodi-civil-per-ciftet-e-te-njejtes-gjini/"
+       "title": "Nga 60 shtete të vizituara te aventurat e pazakonta - Lavdi Zymberi së shpejti në “Rrugëtimi”",
+       "link": "https://telegrafi.com/nga-60-shtete-te-vizituara-te-aventurat-e-pazakonta-lavdi-zymberi-se-shpejti-ne-rrugetimi/"
       },
       {
-       "title": "Kush është presidenti i ri i Serbisë dhe cili është qëndrimi i tij për Kosovën",
-       "link": "https://telegrafi.com/kush-eshte-presidenti-i-ri-i-serbise-dhe-cili-eshte-qendrimi-i-tij-per-kosoven/"
+       "title": "​Arbërie Nagavci larg politikës për fundvit, rrëfen traditat familjare dhe dëshirat për 2027-ën",
+       "link": "https://telegrafi.com/arberie-nagavci-larg-politikes-per-fundvit-rrefen-traditat-familjare-dhe-deshirat-per-2027-en/"
       },
       {
-       "title": "Martens: Serbia ende nuk e ka kuptuar rolin e saj në agresionet kundër Kroacisë, Bosnjës dhe Kosovës",
-       "link": "https://telegrafi.com/martens-serbia-ende-nuk-e-ka-kuptuar-rolin-e-saj-ne-agresionet-kunder-kroacise-bosnjes-dhe-kosoves/"
+       "title": "Zjarri fushor në Prishtinë dëmtoi kosheret e bletëve, Policia hap rast pesë muaj pas ngjarjes",
+       "link": "https://telegrafi.com/zjarri-fushor-ne-prishtine-demtoi-kosheret-e-bleteve-policia-hap-rast-pese-muaj-pas-ngjarjes/"
       },
       {
-       "title": "Kuvendi mblidhet të martën në dy seanca: Shiroka-Pula u drejtohet deputetëve, pasojnë 6 pika të jashtëzakonshme",
-       "link": "https://telegrafi.com/kuvendi-mblidhet-te-marten-ne-dy-seanca-shiroka-pula-u-drejtohet-deputeteve-pasojne-6-pika-te-jashtezakonshme/"
+       "title": "Kallas e gatshme për takim të nivelit të lartë mes Kosovës dhe Serbisë",
+       "link": "https://telegrafi.com/kallas-e-gatshme-per-takim-te-nivelit-te-larte-mes-kosoves-dhe-serbise/"
       },
       {
-       "title": "Një vit shpresë për 12 fëmijë me kancer – “Tomoni” shitet deri në kopjen e fundit",
-       "link": "https://telegrafi.com/nje-vit-shprese-per-12-femije-me-kancer-tomoni-shitet-deri-ne-kopjen-e-fundit/"
+       "title": "Moti sot në Maqedoninë e Veriut",
+       "link": "https://telegrafi.com/moti-sot-ne-maqedonine-e-veriut-2678868084/"
       }
      ]
     },
@@ -1323,28 +1323,28 @@ window.SPIROWEB_DATA = {
      "site": "https://ekonomiaonline.com/",
      "items": [
       {
-       "title": "Mbledhja e tatimit: Murati s’e rregullon sistemin, fajëson komunat",
-       "link": "https://ekonomiaonline.com/mbledhja-e-tatimit-murati-se-rregullon-sistemin-fajeson-komunat/"
+       "title": "Përplasje në Komisionin për Siguri për mungesën e drejtorit të Policisë në raportim",
+       "link": "https://ekonomiaonline.com/perplasje-ne-komisionin-per-siguri-per-mungesen-e-drejtorit-te-policise-ne-raportim/"
       },
       {
-       "title": "Ditë e ngarkuar nesër në Kuvend: Siguria, korrupsioni dhe transporti në agjendën e komisioneve",
-       "link": "https://ekonomiaonline.com/dite-e-ngarkuar-neser-ne-kuvend-siguria-korrupsioni-dhe-transporti-ne-agjenden-e-komisioneve/"
+       "title": "Nis mbledhja e Kryesisë së Kuvendit",
+       "link": "https://ekonomiaonline.com/nis-mbledhja-e-kryesise-se-kuvendit-6/"
       },
       {
-       "title": "Ibrahim Kelmendi publikon emrat e katër personave që dyshohen për përfshirje në vrasjen e Qerim Kelmndit",
-       "link": "https://ekonomiaonline.com/ibrahim-kelmendi-publikon-emrat-e-kater-personave-qe-dyshohen-per-perfshirje-ne-vrasjen-e-qerim-kelmndit/"
+       "title": "Komisioni për Çështje të Sigurisë dhe Mbrojtjes miraton raportin me rekomandime për Projektligjin për Agjencinë e Menaxhimit të Emergjencave",
+       "link": "https://ekonomiaonline.com/komisioni-per-ceshtje-te-sigurise-dhe-mbrojtjes-miraton-raportin-me-rekomandime-per-projektligjin-per-agjencine-e-menaxhimit-te-emergjencave/"
       },
       {
-       "title": "Kreu i OVL-UÇK: Nëse s’kalon Ligji dhe nëse bacës Jakup s’i lejohet vizita në Kosovë, do të protestojmë",
-       "link": "https://ekonomiaonline.com/kreu-i-ovl-uck-nese-skalon-ligji-dhe-nese-baces-jakup-si-lejohet-vizita-ne-kosove-do-te-protestojme/"
+       "title": "Kuvendi mban sot mbledhjen e Kryesisë, nuk është bërë i ditur rendi i ditës",
+       "link": "https://ekonomiaonline.com/kuvendi-mban-sot-mbledhjen-e-kryesise-nuk-eshte-bere-i-ditur-rendi-i-dites/"
       },
       {
-       "title": "Ahmetaj: 2027-a, mundësi e artë për Kosovën në Këshillin e Evropës",
-       "link": "https://ekonomiaonline.com/ahmetaj-2027-a-mundesi-e-arte-per-kosoven-ne-keshillin-e-evropes/"
+       "title": "BE: Kallas e gatshme për takim të nivelit të lartë mes Kosovës dhe Serbisë",
+       "link": "https://ekonomiaonline.com/be-kallas-e-gatshme-per-takim-te-nivelit-te-larte-mes-kosoves-dhe-serbise/"
       },
       {
-       "title": "Serbët nga Kosova votojnë në zgjedhjet në Serbi pa transport të organizuar e pa presion",
-       "link": "https://ekonomiaonline.com/serbet-nga-kosova-votojne-ne-zgjedhjet-ne-serbi-pa-transport-te-organizuar-e-pa-presion/"
+       "title": "Katër komisione parlamenatre mblidhen sot",
+       "link": "https://ekonomiaonline.com/kater-komisione-parlamenatre-mblidhen-sot/"
       }
      ]
     }
@@ -1359,28 +1359,28 @@ window.SPIROWEB_DATA = {
      "site": "https://www.balkanweb.com/",
      "items": [
       {
-       "title": "VIDEO/ Aksident në Fier, makina përplas monopatinën që drejtohej nga një 14-vjeçar. I mituri përfundon në spital",
-       "link": "https://www.balkanweb.com/aksident-ne-fier-makina-perplas-monopatinen-qe-drejtohej-nga-nje-14-vjecar-i-mituri-perfundon-ne-spital/"
+       "title": "E rëndë në Greqi! I riu gjendet i masakruar me thikë në dhomën e hotelit, në pranga dy shqiptarë",
+       "link": "https://www.balkanweb.com/e-rende-ne-greqi-i-riu-gjendet-i-masakruar-me-thike-ne-dhomen-e-hotelit-ne-pranga-dy-shqiptare/"
       },
       {
-       "title": "Merr flakë një apartament në katin e pestë të një pallati në Fier, dyshohet për shkëndijë elektrike",
-       "link": "https://www.balkanweb.com/merr-flake-nje-apartament-ne-katin-e-peste-te-nje-pallati-ne-fier-dyshohet-per-shkendije-elektrike/"
+       "title": "FOTO/ Transportonte 3 piktura të vjedhura në Itali me vlerë 25 mijë euro, arrestohet 25-vjeçari në Lushnjë, në kërkim bashkëpunëtori",
+       "link": "https://www.balkanweb.com/foto-transportonte-3-piktura-te-vjedhura-ne-itali-me-vlere-25-mije-euro-arrestohet-25-vjecari-ne-lushnje-ne-kerkim-bashkepunetori/"
       },
       {
-       "title": "Protesta në Tiranë, qytetarët marshojnë në rrugët e qytetit",
-       "link": "https://www.balkanweb.com/protesta-ne-tirane-qytetaret-marshojne-ne-rruget-e-qytetit/"
+       "title": "VIDEO/ Halit Valteri paraqitet në GJKKO",
+       "link": "https://www.balkanweb.com/video-halit-valteri-paraqitet-ne-gjkko/"
       },
       {
-       "title": "Mbahet protesta e 211 qytetare kundër qeverisë, protestuesit mblidhen para Kryeministrisë",
-       "link": "https://www.balkanweb.com/mbahet-protesta-e-211-qytetare-kunder-qeverise-protestuesit-mblidhen-para-kryeministrise/"
+       "title": "Tragjedi në Ksamil, 22-vjeçari gjendet i pajetë brenda lokalit të familjes, dyshohet se…",
+       "link": "https://www.balkanweb.com/tragjedi-ne-ksamil-22-vjecari-gjendet-i-pajete-brenda-lokalit-te-familjes-dyshohet-se/"
       },
       {
-       "title": "Trafik i rënduar në Elbasan! Qytetarët kthehen pas festimit të Krishtlindjeve, makinat në radhë drejt Tiranës",
-       "link": "https://www.balkanweb.com/trafik-i-renduar-ne-elbasan-qytetaret-kthehen-pas-festimit-te-krishtlindjeve-makinat-ne-radhe-drejt-tiranes/"
+       "title": "E rëndë në Korçë/ Gjendet një person i mbytur në rezervuarin e Parkut Japonez",
+       "link": "https://www.balkanweb.com/e-rende-ne-korce-gjendet-nje-person-i-mbytur-ne-rezervuarin-e-parkut-japonez/"
       },
       {
-       "title": "Panairi i Librit në Tiranë, botuesi Bujar Hudhri: Misioni ynë të promovojmë letërsinë shqipe. Të mbështesim autorët shqiptarë",
-       "link": "https://www.balkanweb.com/panairi-i-librit-ne-tirane-botuesi-bujar-hudhri-misioni-yne-te-promovojme-letersine-shqipe-te-mbeshtesim-autoret-shqiptare/"
+       "title": "Lëvizte i armatosur me “Range Rover” në Tiranë, arrestohet 25-vjeçari te Kthesa e Kamzës",
+       "link": "https://www.balkanweb.com/levizte-i-armatosur-me-range-rover-ne-tirane-arrestohet-25-vjecari-te-kthesa-e-kamzes/"
       }
      ]
     },
@@ -1389,28 +1389,28 @@ window.SPIROWEB_DATA = {
      "site": "http://abcnews.al/",
      "items": [
       {
-       "title": "Makina përplas të miturin me monopatinë/ Fier, dërgohet në gjendje të rëndë në spital",
-       "link": "https://abcnews.al/makina-perplas-te-miturin-me-monopatine-fier-dergohet-ne-gjendje-te-rende-ne-spital/"
+       "title": "Trafikonte piktura të vjedhura në Itali, arrestohet 25-vjeçari në Lushnjë, në kërkim bashkëpunëtori 43-vjeçar",
+       "link": "https://abcnews.al/trafikonte-piktura-te-vjedhura-ne-itali-arrestohet-25-vjecari-ne-lushnje-ne-kerkim-bashkepunetori-43-vjecar/"
       },
       {
-       "title": "Gjërat Tona/ Lufta e fundit e ish-policit. Droga apo fajdet, rrugët e një atentati që shkojnë drejt Shijakut",
-       "link": "https://abcnews.al/lufta-e-fundit-e-ish-policit-droga-apo-fajdet-rruget-e-nje-atentati-qe-shkojne-drejt-shijakut/"
+       "title": "Aksidentoi të miturin me monopatinë/ Fier, arrestohet shoferi, dyshohet se kreu manovër të gabuar",
+       "link": "https://abcnews.al/aksidentoi-te-miturin-me-monopatine-fier-arrestohet-shoferi-dyshohet-se-kreu-manover-te-gabuar/"
       },
       {
-       "title": "Irena Toçi: Në Panairin e Librit mungoi gjallëria e fëmijëve, gratë mbeten lexueset më të mëdha",
-       "link": "https://abcnews.al/irena-toci-ne-panairin-e-librit-mungoi-gjalleria-e-femijeve-grate-mbeten-lexueset-me-te-medha/"
+       "title": "Kokainë në Durrës, hetime në Kanada/ Policia kërkon ndihmën e homologëve kanadezë në zbardhjen e trafikut",
+       "link": "https://abcnews.al/kokaine-ne-durres-hetime-ne-kanada-policia-kerkon-ndihmen-e-homologeve-kanadeze-ne-zbardhjen-e-trafikut/"
       },
       {
-       "title": "Zjarr në një apartament në Fier, shkrumbohet banesa",
-       "link": "https://abcnews.al/zjarr-ne-nje-apartament-ne-fier-shkrumbohet-banesa/"
+       "title": "Vlorë/ Shisnin fishekzjarre dhe kapsolla kontrabandë, procedohen dy pronarë subjektesh",
+       "link": "https://abcnews.al/vlore-shisnin-fishekzjarre-dhe-kapsolla-kontrabande-procedohen-dy-pronare-subjektesh/"
       },
       {
-       "title": "I morën me dhunë 9600 euro dhe dy celularë 25-vjeçarit në Lezhë, arrestohen tre persona",
-       "link": "https://abcnews.al/i-moren-me-dhune-9600-euro-dhe-dy-celulare-25-vjecarit-ne-lezhe-arrestohen-tre-persona/"
+       "title": "Korçë/ Gjendet i pajetë në rezervuarin e Parkut Japonez, viktima përdorues i lëndëve narkotike (EMRI)",
+       "link": "https://abcnews.al/korce-gjendet-i-pajete-ne-rezervuarin-e-parkut-japonez-viktima-perdorues-i-lendeve-narkotike-emri/"
       },
       {
-       "title": "Aksident zinxhir mbi urën e Vijës se Ngjalës në Fier, rëndohet trafiku",
-       "link": "https://abcnews.al/aksident-zinxhir-mbi-uren-e-vijes-se-ngjales-ne-fier-rendohet-trafiku/"
+       "title": "E rëndë në Ksamil, 23-vjeçari vetëvritet me armë gjahu në hotel",
+       "link": "https://abcnews.al/e-rende-ne-ksamil-23-vjecari-vetevritet-me-arme-gjahu-ne-hotel/"
       }
      ]
     }
@@ -1425,28 +1425,28 @@ window.SPIROWEB_DATA = {
      "site": "https://www.telegrafi.com/",
      "items": [
       {
-       "title": "DPHM: Viti 2026 në Maqedoni do të përmbyllet me mot të butë, më 31 dhjetor temperatura mund të arrijë deri në 12 gradë Celsius",
-       "link": "https://telegrafi.com/dphm-viti-2026-ne-maqedoni-do-te-permbyllet-me-mot-te-bute-me-31-dhjetor-temperatura-mund-te-arrije-deri-ne-12-grade-celsius/"
+       "title": "VLEN: Në dy vite, trefish më shumë shqiptarë në institucione se BDI-ja në katër vite",
+       "link": "https://telegrafi.com/vlen-ne-dy-vite-trefish-me-shume-shqiptare-ne-institucione-se-bdi-ja-ne-kater-vite/"
       },
       {
-       "title": "Mexhiti: Shqiptarët e Maqedonisë kanë nevojë për Tiranën dhe Prishtinën, raportet me Ramën dhe Kurtin janë të rëndësishme",
-       "link": "https://telegrafi.com/mexhiti-shqiptaret-e-maqedonise-kane-nevoje-per-tiranen-dhe-prishtinen-raportet-me-ramen-dhe-kurtin-jane-te-rendesishme/"
+       "title": "Qytetarët e Maqedonisë së Veriut konsumojnë rreth 6 litra alkool në vit",
+       "link": "https://telegrafi.com/qytetaret-e-maqedonise-se-veriut-konsumojne-rreth-6-litra-alkool-ne-vit/"
       },
       {
-       "title": "Komisioni Evropian: 535 mijë qytetarë jashtë vendit, Maqedonia po përballet me mungesë të fuqisë punëtore",
-       "link": "https://telegrafi.com/komisioni-evropian-535-mije-qytetare-jashte-vendit-maqedonia-po-perballet-me-mungese-te-fuqise-punetore/"
+       "title": "LSDM: Mickoski ta pranojë propozimin tonë për uljen e TVSH-së për energjinë elektrike",
+       "link": "https://telegrafi.com/lsdm-mickoski-ta-pranoje-propozimin-tone-per-uljen-e-tvsh-se-per-energjine-elektrike/"
       },
       {
-       "title": "Mickoski: Shkalla e varfërisë te pensionistët ka rënë në 10 për qind",
-       "link": "https://telegrafi.com/mickoski-shkalla-e-varferise-te-pensionistet-ka-rene-ne-10-per-qind/"
+       "title": "Sekuestrohen rreth 1800 fishekzjarrë, ndalohen dy persona",
+       "link": "https://telegrafi.com/sekuestrohen-rreth-1800-fishekzjarre-ndalohen-dy-persona/"
       },
       {
-       "title": "Ahmeti: Partitë maqedonase po veprojnë pa strategji, duhet ta dinë se vetëm në harmoni mes shqiptarëve dhe maqedonasve ky vend mund të ecë përpara",
-       "link": "https://telegrafi.com/ahmeti-partite-maqedonase-po-veprojne-pa-strategji-duhet-ta-dine-se-vetem-ne-harmoni-mes-shqiptareve-dhe-maqedonasve-ky-vend-mund-te-ece-perpara/"
+       "title": "NP \"Ujësjellësi dhe kanalizimi\": Uji për pije në Shkup është i sigurt",
+       "link": "https://telegrafi.com/np-ujesjellesi-dhe-kanalizimi-uji-per-pije-ne-shkup-eshte-i-sigurt/"
       },
       {
-       "title": "OBRM-PDUKM: LSDM vetëm përhap gënjeshtra për energjinë elektrike",
-       "link": "https://telegrafi.com/obrm-pdukm-lsdm-vetem-perhap-genjeshtra-per-energjine-elektrike/"
+       "title": "Komunikacioni në Maqedoni, mjegull në Strazhë dhe Gjavato",
+       "link": "https://telegrafi.com/komunikacioni-ne-maqedoni-mjegull-ne-strazhe-dhe-gjavato/"
       }
      ]
     },
@@ -1455,28 +1455,28 @@ window.SPIROWEB_DATA = {
      "site": "https://tv21.tv/",
      "items": [
       {
+       "title": "Gjendet bombë dore në një park në Shkup!",
+       "link": "https://tv21.tv/gjendet-bombe-dore-ne-nje-park-ne-shkup/"
+      },
+      {
+       "title": "Kapet duhan pa dokumentacion, arrestohen dy persona nga rajoni i Shkupit!",
+       "link": "https://tv21.tv/kapet-duhan-pa-dokumentacion-arrestohen-dy-persona-nga-rajoni-i-shkupit/"
+      },
+      {
+       "title": "Arrestohen dy persona, sekuestrohen rreth 2 mijë materiale të ndryshme piroteknike",
+       "link": "https://tv21.tv/arrestohen-dy-persona-sekuestrohen-rreth-2-mije-materiale-te-ndryshme-piroteknike/"
+      },
+      {
+       "title": "Qytetarët e Maqedonisë nuk e kursejnë gotën! 6,23 litra alkool të pastër në vit për kokë banori!",
+       "link": "https://tv21.tv/qytetaret-e-maqedonise-nuk-e-kursejne-goten-623-litra-alkool-te-paster-ne-vit-per-koke-banori/"
+      },
+      {
+       "title": "Disa pjesë të Shkupit pa energji elektrike",
+       "link": "https://tv21.tv/disa-pjese-te-shkupit-pa-energji-elektrike-6/"
+      },
+      {
        "title": "I rrejshëm alarmi për bombë në Spitalin e Tetovës",
        "link": "https://tv21.tv/i-rrejshem-alarmi-per-bombe-ne-spitalin-e-tetoves/"
-      },
-      {
-       "title": "Alarm për bo’mbë në Spitalin e Tetovës, policia në vendin e ngjarjes",
-       "link": "https://tv21.tv/alarm-per-bombe-ne-spitalin-e-tetoves-policia-ne-vendin-e-ngjarjes/"
-      },
-      {
-       "title": "LSDM akuzon Mickoskin për premtime të pambajtura! Kryeministri fajëson qeverisjen e kaluar për rritjen e faturave",
-       "link": "https://tv21.tv/lsdm-akuzon-mickoskin-per-premtime-te-pambajtura-kryeministri-fajeson-qeverisjen-e-kaluar-per-rritjen-e-faturave/"
-      },
-      {
-       "title": "Mickoski inkurajon kushtetuesen të vendosë për ligjin për transformimin e vendeve të punës! LSDM e akuzon për presion ndaj gjyqësorit",
-       "link": "https://tv21.tv/mickoski-inkurajon-kushtetuesen-te-vendose-per-ligjin-per-transformimin-e-vendeve-te-punes-lsdm-e-akuzon-per-presion-ndaj-gjyqesorit/"
-      },
-      {
-       "title": "Komisioni Evropian alarmon: 535 mijë qytetarë jashtë vendit! Maqedonia përballet me mungesë të fuqisë punëtore",
-       "link": "https://tv21.tv/komisioni-evropian-alarmon-535-mije-qytetare-jashte-vendit-maqedonia-perballet-me-mungese-te-fuqise-punetore/"
-      },
-      {
-       "title": "Zjarrfikësit e Tetovës: Mungojnë rreth 40 punëtorë, mjetet të vjetruara! Mbi 1.170 intervenime në vitin 2026",
-       "link": "https://tv21.tv/zjarrfikesit-e-tetoves-mungojne-rreth-40-punetore-mjetet-te-vjetruara-mbi-1-170-intervenime-ne-vitin-2026/"
       }
      ]
     }
@@ -1521,6 +1521,14 @@ window.SPIROWEB_DATA = {
      "site": "https://www.evropaelire.org/",
      "items": [
       {
+       "title": "Vështrim në të ardhmen: Imazhet më mbresëlënëse të teknologjisë më 2026",
+       "link": "https://www.evropaelire.org/a/inteligjenca-artificiale-robotet-teknologjia-2026/33912020.html"
+      },
+      {
+       "title": "Trump thotë se SHBA-ja ka kryer “sulm preciz” ndaj Kubës",
+       "link": "https://www.evropaelire.org/a/trump-sulm-preciz-kuba/33929090.html"
+      },
+      {
        "title": "OSBE shmang krizën, pasi Gjeorgjia hoqi dorë nga kundërshtimi i marrëveshjes katërvjeçare",
        "link": "https://www.evropaelire.org/a/osbe-shmang-krizen-gjoergjia-heq-kundershtimin/33928616.html"
       },
@@ -1535,14 +1543,6 @@ window.SPIROWEB_DATA = {
       {
        "title": "Sulmet ruse vrasin dy persona dhe plagosin të tjerë në Ukrainë pas përfundimit të armëpushimit",
        "link": "https://www.evropaelire.org/a/shperthime-kiev-finlanda-shkelje-hapesires-rusia/33928212.html"
-      },
-      {
-       "title": "SpaceX e pranon se kufizoi qasjen e Ukrainës në Starlink",
-       "link": "https://www.evropaelire.org/a/spacex-kufizim-qasje-starlink-ukraine/33927348.html"
-      },
-      {
-       "title": "Hyn në fuqi armëpushimi i Krishtlindjes mes Rusisë dhe Ukrainës, pak pas sulmeve ruse",
-       "link": "https://www.evropaelire.org/a/hyn-fuqi-armepushimi-krishtlindje-rusi-ukraine/33927026.html"
       }
      ]
     },
@@ -1551,20 +1551,20 @@ window.SPIROWEB_DATA = {
      "site": "https://www.dw.com/sq/fokus/s-10250",
      "items": [
       {
+       "title": "Francë: Zgjedhjet presidenciale do të zhvillohen më herët",
+       "link": "https://www.dw.com/sq/francë-zgjedhjet-presidenciale-do-të-zhvillohen-më-herët/a-80294984?maca=alb-TB_alb_shkabj-5655-xml-mrss"
+      },
+      {
        "title": "Syzet e Metës cenojnë privatësinë, Holanda ndalon shitjen",
        "link": "https://www.dw.com/sq/syzet-e-metës-cenojnë-privatësinë-holanda-ndalon-shitjen/a-80292934?maca=alb-TB_alb_shkabj-5655-xml-mrss"
       },
       {
-       "title": "Liderët e BE-së kërkojnë zgjatjen e armëpushimit në Ukrainë",
-       "link": "https://www.dw.com/sq/liderët-e-be-së-kërkojnë-zgjatjen-e-armëpushimit-në-ukrainë/a-80291974?maca=alb-TB_alb_shkabj-5655-xml-mrss"
+       "title": "Sipas Trumpit, SHBA-ja ka sulmuar objektiva në Kubë",
+       "link": "https://www.dw.com/sq/sipas-trumpit-shba-ja-ka-sulmuar-objektiva-në-kubë/a-80303231?maca=alb-TB_alb_shkabj-5655-xml-mrss"
       },
       {
        "title": "Shtohen shqetësimet për një sulm të mundshëm amerikan ndaj Kubës",
        "link": "https://www.dw.com/sq/shtohen-shqetësimet-për-një-sulm-të-mundshëm-amerikan-ndaj-kubës/a-80300820?maca=alb-TB_alb_shkabj-5655-xml-mrss"
-      },
-      {
-       "title": "Evropë: Frikë në industrinë ushtarake nga sabotimet ruse",
-       "link": "https://www.dw.com/sq/evropë-frikë-në-industrinë-ushtarake-nga-sabotimet-ruse/a-80294857?maca=alb-TB_alb_shkabj-5655-xml-mrss"
       },
       {
        "title": "Radomir Saiçiç fiton ndaj Ivica Daçiçit dhe Bogoljub Kariçit",
@@ -1613,28 +1613,28 @@ window.SPIROWEB_DATA = {
      "site": "https://www.telegrafi.com/",
      "items": [
       {
-       "title": "Aktori i ri i Harry Potter tregon takimin me Daniel Radcliffe: Patëm një bisedë vërtet të këndshme",
-       "link": "https://telegrafi.com/aktori-i-ri-i-harry-potter-tregon-takimin-me-daniel-radcliffe-patem-nje-bisede-vertet-te-kendshme/"
+       "title": "Sofia Vergara tërheq vëmendjen me fustanin me lule dhe shpinën e zbuluar",
+       "link": "https://telegrafi.com/sofia-vergara-terheq-vemendjen-me-fustanin-me-lule-dhe-shpinen-e-zbuluar/"
       },
       {
-       "title": "Për tre banorë, 200 cigare - Dita zgjedh Albanin, Renenë dhe Dianën, vendimi shkakton debate në shtëpi",
-       "link": "https://telegrafi.com/per-tre-banore-200-cigare-dita-zgjedh-albanin-renene-dhe-dianen-vendimi-shkakton-debate-ne-shtepi/"
+       "title": "Akili dhe Shkurta afrohen sërish, përqafohen dhe diskutojnë për raportin e tyre",
+       "link": "https://telegrafi.com/akili-dhe-shkurta-afrohen-serish-perqafohen-dhe-diskutojne-per-raportin-e-tyre/"
       },
       {
-       "title": "Cindy Crawford kalon Krishtlindjet në Meksikë me vajzën Kaia, pas humbjes së të birit Presley",
-       "link": "https://telegrafi.com/cindy-crawford-kalon-krishtlindjet-ne-meksike-me-vajzen-kaia-pas-humbjes-se-te-birit-presley/"
+       "title": "“Çdo gjë vjen me moshë”, Buta flet për herë të parë për vendimin për të qëndruar esëll",
+       "link": "https://telegrafi.com/cdo-gje-vjen-me-moshe-buta-flet-per-here-te-pare-per-vendimin-per-te-qendruar-esell/"
       },
       {
-       "title": "“A dalim në date, Nora?”, Gjaku surprizon banoren me ftesën në Big Brother VIP Kosova",
-       "link": "https://telegrafi.com/a-dalim-ne-date-nora-gjaku-surprizon-banoren-me-ftesen-ne-big-brother-vip-kosova/"
+       "title": "Kim Kardashian shfaqet me mikun e saj të vjetër pas gati tre vitesh, konfirmojnë se miqësia vazhdon",
+       "link": "https://telegrafi.com/kim-kardashian-shfaqet-me-mikun-e-saj-te-vjeter-pas-gati-tre-vitesh-konfirmojne-se-miqesia-vazhdon/"
       },
       {
-       "title": "Zgjidhet misteri i skenës virale në “Emily in Paris”, Lily Collins zbulon kush ishte në vend të saj",
-       "link": "https://telegrafi.com/zgjidhet-misteri-i-skenes-virale-ne-emily-in-paris-lily-collins-zbulon-kush-ishte-ne-vend-te-saj/"
+       "title": "“Nëse ma gjen raportin mjekësor, shkëputem nga gjithçka”, Fero flet për akuzat e ish-partneres",
+       "link": "https://telegrafi.com/nese-ma-gjen-raportin-mjekesor-shkeputem-nga-gjithcka-fero-flet-per-akuzat-e-ish-partneres/"
       },
       {
-       "title": "Future përballet me padi për sulm seksual dhe dhunë në familje, e akuzon nëna e djalit të tij",
-       "link": "https://telegrafi.com/future-perballet-me-padi-per-sulm-seksual-dhe-dhune-ne-familje-e-akuzon-nena-e-djalit-te-tij/"
+       "title": "“Isha në një njohje e sipër jashtë”, Fero përlotet teksa rrëfen frikën që e mundon brenda BBVA",
+       "link": "https://telegrafi.com/isha-ne-nje-njohje-e-siper-jashte-fero-perlotet-teksa-rrefen-friken-qe-e-mundon-brenda-bbva/"
       }
      ]
     }
@@ -1649,28 +1649,28 @@ window.SPIROWEB_DATA = {
      "site": "https://www.telegrafi.com/sport",
      "items": [
       {
-       "title": "Çka nuk shkoi ndaj Crystal Palace? Mikel Arteta shpjegon gabimet e Arsenalit",
-       "link": "https://telegrafi.com/cka-nuk-shkoi-ndaj-crystal-palace-mikel-arteta-shpjegon-gabimet-e-arsenalit/"
+       "title": "2.7 milionë euro, vëllau i Messit dhe Bartomeu: Prapaskenat si ndodhi skandali i madh te Barcelona?",
+       "link": "https://telegrafi.com/2-7-milione-euro-vellau-i-messit-dhe-bartomeu-prapaskenat-si-ndodhi-skandali-i-madh-te-barcelona/"
       },
       {
-       "title": "Roma e bën prioritet lojtarin e kritikuar të Chelseas",
-       "link": "https://telegrafi.com/roma-e-ben-prioritet-lojtarin-e-kritikuar-te-chelseas/"
+       "title": "AC Milani hap “kuletën”, ofron 70 milionë euro për yllin e Realit",
+       "link": "https://telegrafi.com/ac-milani-hap-kuleten-ofron-70-milione-euro-per-yllin-e-realit/"
       },
       {
-       "title": "Kush është presidenti i ri i Serbisë dhe cili është qëndrimi i tij për Kosovën",
-       "link": "https://telegrafi.com/kush-eshte-presidenti-i-ri-i-serbise-dhe-cili-eshte-qendrimi-i-tij-per-kosoven/"
+       "title": "PSG, Milani dhe Atletico në aksion për yllin e Man Unitedit, vendimi tani i takon klubit anglez",
+       "link": "https://telegrafi.com/psg-milani-dhe-atletico-ne-aksion-per-yllin-e-man-unitedit-vendimi-tani-i-takon-klubit-anglez/"
       },
       {
-       "title": "Klubi i njohur turk interesohet për Milot Rashicën, negociatat nisin javën tjetër",
-       "link": "https://telegrafi.com/klubi-i-njohur-turk-interesohet-per-milot-rashicen-negociatat-nisin-javen-tjeter/"
+       "title": "Mourinho e ka fjalën përfundimtare: Edhe ylli tjetër i Realit kërkon largimin",
+       "link": "https://telegrafi.com/mourinho-e-ka-fjalen-perfundimtare-edhe-ylli-tjeter-i-realit-kerkon-largimin/"
       },
       {
-       "title": "Arsenali bën hap fals, ndalet nga Crystal Palace",
-       "link": "https://telegrafi.com/arsenali-ben-hap-fals-ndalet-nga-crystal-palace/"
+       "title": "Bruno Fernandes thyen rekordin e madh të Thierry Henry në Ligën Premier",
+       "link": "https://telegrafi.com/bruno-fernandes-thyen-rekordin-e-madh-te-thierry-henry-ne-ligen-premier/"
       },
       {
-       "title": "Dinamo City e fiton Superkupën e Shqipërisë, mposht Egnatinë",
-       "link": "https://telegrafi.com/dinamo-city-e-fiton-superkupen-e-shqiperise-mposht-egnatine/"
+       "title": "Domino e rrallë: Real Madridi po e shtynë Erling Haalandin drejt Barcelonës",
+       "link": "https://telegrafi.com/domino-e-rralle-real-madridi-po-e-shtyne-erling-haalandin-drejt-barcelones/"
       }
      ]
     }
@@ -1685,28 +1685,28 @@ window.SPIROWEB_DATA = {
      "site": "https://www.telegrafi.com/teknologji",
      "items": [
       {
+       "title": "Rrezik nga zjarri, Renault u kërkon mijëra pronarëve të ndalojnë vozitjen",
+       "link": "https://telegrafi.com/rrezik-nga-zjarri-renault-u-kerkon-mijera-pronareve-te-ndalojne-vozitjen/"
+      },
+      {
+       "title": "Trump refuzon të nënshkruajë ligjin për çipat: Dëmton marrëdhëniet me Kinën",
+       "link": "https://telegrafi.com/trump-refuzon-te-nenshkruaje-ligjin-per-cipat-demton-marredheniet-me-kinen/"
+      },
+      {
+       "title": "Gjysma e të punësuarve në Zvicër përdorin inteligjencën artificiale çdo ditë në punë, por frika nga humbja e vendeve të punës mbetet e lartë",
+       "link": "https://telegrafi.com/gjysma-e-te-punesuarve-ne-zvicer-perdorin-inteligjencen-artificiale-cdo-dite-ne-pune-por-frika-nga-humbja-e-vendeve-te-punes-mbetet-e-larte/"
+      },
+      {
+       "title": "Drejtori ekzekutiv i Kawasaki: Robotët humanoidë në fabrika janë të mbivlerësuar",
+       "link": "https://telegrafi.com/drejtori-ekzekutiv-i-kawasaki-robotet-humanoide-ne-fabrika-jane-te-mbivleresuar/"
+      },
+      {
        "title": "Policia u ankua se Tonale nuk ishte për ndjekje, Alfa Romeo e ktheu në veturë më të fuqishme policore",
        "link": "https://telegrafi.com/policia-u-ankua-se-tonale-nuk-ishte-per-ndjekje-alfa-romeo-e-ktheu-ne-veture-me-te-fuqishme-policore/"
       },
       {
        "title": "Honor Tablet X10 Note do të dalë në shitje para fundit të vitit",
        "link": "https://telegrafi.com/honor-tablet-x10-note-do-te-dale-ne-shitje-para-fundit-te-vitit/"
-      },
-      {
-       "title": "Toyota ringjall Celican, gati për një epokë të re në automobilizëm",
-       "link": "https://telegrafi.com/toyota-ringjall-celican-gati-per-nje-epoke-te-re-ne-automobilizem/"
-      },
-      {
-       "title": "Çipat e rinj, robotika dhe konkurrenca në rritje – sfidat që e presin Nvidian në vitin 2027",
-       "link": "https://telegrafi.com/cipat-e-rinj-robotika-dhe-konkurrenca-ne-rritje-sfidat-qe-e-presin-nvidian-ne-vitin-2027/"
-      },
-      {
-       "title": "“E hoqa kushërirën nga Instagrami, por Meta ma zbuloi sekretin”, gazetari zviceran ironizon ndryshimin e rrjetit social",
-       "link": "https://telegrafi.com/e-hoqa-kusheriren-nga-instagrami-por-meta-ma-zbuloi-sekretin-gazetari-zviceran-ironizon-ndryshimin-e-rrjetit-social/"
-      },
-      {
-       "title": "Miliona vetura me probleme sigurie në Kinë, Tesla më e prekura",
-       "link": "https://telegrafi.com/miliona-vetura-me-probleme-sigurie-ne-kine-tesla-me-e-prekura/"
       }
      ]
     },
@@ -1746,14 +1746,14 @@ window.SPIROWEB_DATA = {
  "weather": {
   "42.6629,21.1655": {
    "current": {
-    "time": "2026-12-28T03:45",
+    "time": "2026-12-28T11:30",
     "interval": 900,
-    "temperature_2m": -0.4,
-    "relative_humidity_2m": 95,
-    "apparent_temperature": -2.7,
-    "is_day": 0,
-    "weather_code": 2,
-    "wind_speed_10m": 0.4
+    "temperature_2m": 3.4,
+    "relative_humidity_2m": 77,
+    "apparent_temperature": 0.8,
+    "is_day": 1,
+    "weather_code": 3,
+    "wind_speed_10m": 3.4
    },
    "daily": {
     "time": [
@@ -1771,38 +1771,38 @@ window.SPIROWEB_DATA = {
      61
     ],
     "temperature_2m_max": [
-     4.1,
-     7.2,
-     7.9,
-     10.8,
-     11.1
+     4.4,
+     7.3,
+     7.8,
+     10.4,
+     10.2
     ],
     "temperature_2m_min": [
-     -1.0,
      -0.2,
-     -0.6,
-     0.1,
-     4.2
+     -0.0,
+     -0.3,
+     0.5,
+     3.7
     ],
     "precipitation_probability_max": [
-     23,
+     58,
      5,
      0,
      0,
-     20
+     31
     ]
    }
   },
   "42.2139,20.7397": {
    "current": {
-    "time": "2026-12-28T03:45",
+    "time": "2026-12-28T11:30",
     "interval": 900,
-    "temperature_2m": -0.3,
-    "relative_humidity_2m": 91,
-    "apparent_temperature": -2.7,
-    "is_day": 0,
-    "weather_code": 1,
-    "wind_speed_10m": 0.7
+    "temperature_2m": 3.1,
+    "relative_humidity_2m": 80,
+    "apparent_temperature": 0.7,
+    "is_day": 1,
+    "weather_code": 3,
+    "wind_speed_10m": 1.5
    },
    "daily": {
     "time": [
@@ -1814,43 +1814,92 @@ window.SPIROWEB_DATA = {
     ],
     "weather_code": [
      3,
-     3,
-     3,
+     2,
+     2,
      3,
      61
     ],
     "temperature_2m_max": [
-     4.7,
-     8.2,
-     9.0,
-     12.8,
-     15.3
+     5.1,
+     8.9,
+     9.3,
+     12.9,
+     13.8
     ],
     "temperature_2m_min": [
-     -1.0,
+     -0.6,
      0.3,
-     -0.1,
-     2.3,
-     5.9
+     0.3,
+     3.1,
+     6.1
     ],
     "precipitation_probability_max": [
      0,
      0,
      0,
-     1,
-     35
+     2,
+     52
     ]
    }
   },
   "42.6593,20.2887": {
    "current": {
-    "time": "2026-12-28T03:45",
+    "time": "2026-12-28T11:30",
     "interval": 900,
-    "temperature_2m": 0.3,
+    "temperature_2m": 2.7,
     "relative_humidity_2m": 80,
-    "apparent_temperature": -2.4,
-    "is_day": 0,
-    "weather_code": 2,
+    "apparent_temperature": -0.4,
+    "is_day": 1,
+    "weather_code": 3,
+    "wind_speed_10m": 6.1
+   },
+   "daily": {
+    "time": [
+     "2026-12-28",
+     "2026-12-29",
+     "2026-12-30",
+     "2026-12-31",
+     "2027-01-01"
+    ],
+    "weather_code": [
+     45,
+     3,
+     1,
+     3,
+     61
+    ],
+    "temperature_2m_max": [
+     3.5,
+     7.8,
+     6.4,
+     7.2,
+     9.8
+    ],
+    "temperature_2m_min": [
+     -0.6,
+     0.2,
+     1.2,
+     4.1,
+     5.6
+    ],
+    "precipitation_probability_max": [
+     3,
+     10,
+     0,
+     7,
+     74
+    ]
+   }
+  },
+  "42.3803,20.4308": {
+   "current": {
+    "time": "2026-12-28T11:30",
+    "interval": 900,
+    "temperature_2m": 4.2,
+    "relative_humidity_2m": 74,
+    "apparent_temperature": 2.0,
+    "is_day": 1,
+    "weather_code": 3,
     "wind_speed_10m": 1.1
    },
    "daily": {
@@ -1862,94 +1911,45 @@ window.SPIROWEB_DATA = {
      "2027-01-01"
     ],
     "weather_code": [
-     45,
-     3,
-     3,
-     3,
-     80
-    ],
-    "temperature_2m_max": [
-     2.9,
-     7.1,
-     6.2,
-     6.4,
-     10.3
-    ],
-    "temperature_2m_min": [
-     -1.2,
-     -0.2,
-     1.7,
-     4.2,
-     5.6
-    ],
-    "precipitation_probability_max": [
-     0,
-     3,
-     0,
-     4,
-     69
-    ]
-   }
-  },
-  "42.3803,20.4308": {
-   "current": {
-    "time": "2026-12-28T03:45",
-    "interval": 900,
-    "temperature_2m": -0.3,
-    "relative_humidity_2m": 91,
-    "apparent_temperature": -3.0,
-    "is_day": 0,
-    "weather_code": 2,
-    "wind_speed_10m": 2.2
-   },
-   "daily": {
-    "time": [
-     "2026-12-28",
-     "2026-12-29",
-     "2026-12-30",
-     "2026-12-31",
-     "2027-01-01"
-    ],
-    "weather_code": [
      3,
      45,
      45,
      61,
-     63
+     61
     ],
     "temperature_2m_max": [
-     4.7,
-     7.7,
-     8.9,
-     12.4,
-     14.3
+     5.5,
+     8.6,
+     9.3,
+     12.8,
+     14.4
     ],
     "temperature_2m_min": [
-     -0.9,
-     -0.8,
-     -1.9,
-     3.2,
-     10.1
+     -0.0,
+     -0.6,
+     -1.5,
+     4.5,
+     9.5
     ],
     "precipitation_probability_max": [
      0,
      0,
      0,
-     10,
-     49
+     15,
+     60
     ]
    }
   },
   "42.8914,20.866": {
    "current": {
-    "time": "2026-12-28T03:45",
+    "time": "2026-12-28T11:30",
     "interval": 900,
-    "temperature_2m": -0.1,
-    "relative_humidity_2m": 92,
-    "apparent_temperature": -2.8,
-    "is_day": 0,
-    "weather_code": 2,
-    "wind_speed_10m": 2.5
+    "temperature_2m": 4.1,
+    "relative_humidity_2m": 71,
+    "apparent_temperature": 1.5,
+    "is_day": 1,
+    "weather_code": 3,
+    "wind_speed_10m": 2.9
    },
    "daily": {
     "time": [
@@ -1967,38 +1967,38 @@ window.SPIROWEB_DATA = {
      61
     ],
     "temperature_2m_max": [
-     4.4,
-     8.4,
-     7.6,
-     10.2,
-     13.3
+     5.0,
+     8.8,
+     7.8,
+     10.3,
+     12.2
     ],
     "temperature_2m_min": [
      -0.7,
-     -1.1,
-     -1.2,
-     1.2,
-     5.3
+     -0.6,
+     -0.8,
+     2.0,
+     4.4
     ],
     "precipitation_probability_max": [
+     30,
+     5,
      0,
-     3,
      0,
-     3,
-     44
+     29
     ]
    }
   },
   "42.3702,21.1553": {
    "current": {
-    "time": "2026-12-28T03:45",
+    "time": "2026-12-28T11:30",
     "interval": 900,
-    "temperature_2m": 0.1,
-    "relative_humidity_2m": 90,
-    "apparent_temperature": -2.8,
-    "is_day": 0,
+    "temperature_2m": 3.9,
+    "relative_humidity_2m": 74,
+    "apparent_temperature": 1.2,
+    "is_day": 1,
     "weather_code": 3,
-    "wind_speed_10m": 4.0
+    "wind_speed_10m": 3.7
    },
    "daily": {
     "time": [
@@ -2009,45 +2009,45 @@ window.SPIROWEB_DATA = {
      "2027-01-01"
     ],
     "weather_code": [
-     61,
      3,
-     2,
+     3,
+     1,
      3,
      61
     ],
     "temperature_2m_max": [
-     4.6,
-     8.8,
-     8.0,
-     8.4,
-     10.0
+     5.1,
+     9.3,
+     8.1,
+     8.3,
+     8.4
     ],
     "temperature_2m_min": [
-     -0.0,
-     0.4,
-     -0.2,
-     0.9,
-     3.5
+     0.1,
+     0.1,
+     0.0,
+     1.4,
+     3.2
     ],
     "precipitation_probability_max": [
-     3,
+     8,
      0,
      0,
-     2,
-     21
+     0,
+     18
     ]
    }
   },
   "42.4635,21.4694": {
    "current": {
-    "time": "2026-12-28T03:45",
+    "time": "2026-12-28T11:30",
     "interval": 900,
-    "temperature_2m": 0.1,
-    "relative_humidity_2m": 93,
-    "apparent_temperature": -2.7,
-    "is_day": 0,
+    "temperature_2m": 4.0,
+    "relative_humidity_2m": 74,
+    "apparent_temperature": 1.1,
+    "is_day": 1,
     "weather_code": 3,
-    "wind_speed_10m": 3.6
+    "wind_speed_10m": 5.7
    },
    "daily": {
     "time": [
@@ -2062,41 +2062,41 @@ window.SPIROWEB_DATA = {
      45,
      45,
      45,
-     61
+     45
     ],
     "temperature_2m_max": [
-     5.0,
+     5.4,
      9.2,
      8.6,
-     9.1,
-     11.3
+     8.7,
+     8.9
     ],
     "temperature_2m_min": [
      -0.5,
-     -0.3,
-     -1.5,
-     -1.7,
-     1.9
+     0.2,
+     -1.3,
+     -1.3,
+     0.8
     ],
     "precipitation_probability_max": [
-     13,
-     5,
+     63,
+     3,
      0,
      0,
-     11
+     22
     ]
    }
   },
   "41.3275,19.8187": {
    "current": {
-    "time": "2026-12-28T03:45",
+    "time": "2026-12-28T11:30",
     "interval": 900,
-    "temperature_2m": 2.2,
-    "relative_humidity_2m": 87,
-    "apparent_temperature": -0.7,
-    "is_day": 0,
-    "weather_code": 0,
-    "wind_speed_10m": 5.9
+    "temperature_2m": 11.9,
+    "relative_humidity_2m": 45,
+    "apparent_temperature": 9.6,
+    "is_day": 1,
+    "weather_code": 1,
+    "wind_speed_10m": 2.2
    },
    "daily": {
     "time": [
@@ -2111,41 +2111,41 @@ window.SPIROWEB_DATA = {
      1,
      0,
      3,
-     63
+     61
     ],
     "temperature_2m_max": [
-     12.5,
-     12.6,
-     15.3,
+     12.7,
+     12.8,
+     15.4,
      15.0,
-     13.9
+     14.3
     ],
     "temperature_2m_min": [
-     1.9,
-     1.8,
-     2.6,
-     4.4,
-     11.8
+     2.0,
+     2.2,
+     2.7,
+     4.3,
+     11.7
     ],
     "precipitation_probability_max": [
      0,
      0,
      0,
      3,
-     68
+     78
     ]
    }
   },
   "41.3246,19.4565": {
    "current": {
-    "time": "2026-12-28T03:45",
+    "time": "2026-12-28T11:30",
     "interval": 900,
-    "temperature_2m": 2.3,
-    "relative_humidity_2m": 86,
-    "apparent_temperature": -0.2,
-    "is_day": 0,
-    "weather_code": 0,
-    "wind_speed_10m": 2.6
+    "temperature_2m": 11.2,
+    "relative_humidity_2m": 52,
+    "apparent_temperature": 9.4,
+    "is_day": 1,
+    "weather_code": 1,
+    "wind_speed_10m": 0.0
    },
    "daily": {
     "time": [
@@ -2164,37 +2164,37 @@ window.SPIROWEB_DATA = {
     ],
     "temperature_2m_max": [
      12.9,
-     13.4,
-     14.9,
+     13.5,
+     15.1,
      15.0,
-     14.5
+     14.2
     ],
     "temperature_2m_min": [
-     1.8,
-     2.1,
+     1.7,
      2.5,
-     6.5,
-     12.4
+     2.9,
+     6.4,
+     12.3
     ],
     "precipitation_probability_max": [
      0,
      0,
      0,
-     11,
-     69
+     17,
+     74
     ]
    }
   },
   "40.4667,19.4897": {
    "current": {
-    "time": "2026-12-28T03:45",
+    "time": "2026-12-28T11:30",
     "interval": 900,
-    "temperature_2m": 7.9,
-    "relative_humidity_2m": 67,
-    "apparent_temperature": 5.0,
-    "is_day": 0,
-    "weather_code": 1,
-    "wind_speed_10m": 7.5
+    "temperature_2m": 14.0,
+    "relative_humidity_2m": 57,
+    "apparent_temperature": 12.5,
+    "is_day": 1,
+    "weather_code": 0,
+    "wind_speed_10m": 2.6
    },
    "daily": {
     "time": [
@@ -2209,40 +2209,383 @@ window.SPIROWEB_DATA = {
      1,
      0,
      3,
-     63
+     61
     ],
     "temperature_2m_max": [
-     13.8,
-     14.0,
-     16.2,
+     14.1,
+     14.1,
      16.4,
-     17.1
+     16.4,
+     17.7
     ],
     "temperature_2m_min": [
-     7.9,
+     7.6,
      8.1,
-     9.2,
-     9.2,
-     13.3
+     9.1,
+     9.4,
+     13.0
     ],
     "precipitation_probability_max": [
      3,
      0,
      0,
-     3,
-     45
+     0,
+     55
     ]
    }
   },
   "42.0683,19.5126": {
    "current": {
-    "time": "2026-12-28T03:45",
+    "time": "2026-12-28T11:30",
     "interval": 900,
-    "temperature_2m": 3.7,
-    "relative_humidity_2m": 78,
-    "apparent_temperature": 1.1,
-    "is_day": 0,
-    "weather_code": 0,
+    "temperature_2m": 9.8,
+    "relative_humidity_2m": 57,
+    "apparent_temperature": 7.2,
+    "is_day": 1,
+    "weather_code": 2,
+    "wind_speed_10m": 4.7
+   },
+   "daily": {
+    "time": [
+     "2026-12-28",
+     "2026-12-29",
+     "2026-12-30",
+     "2026-12-31",
+     "2027-01-01"
+    ],
+    "weather_code": [
+     3,
+     1,
+     3,
+     61,
+     80
+    ],
+    "temperature_2m_max": [
+     11.0,
+     12.2,
+     13.1,
+     13.6,
+     12.7
+    ],
+    "temperature_2m_min": [
+     3.3,
+     2.7,
+     3.7,
+     6.3,
+     10.6
+    ],
+    "precipitation_probability_max": [
+     0,
+     0,
+     13,
+     84,
+     100
+    ]
+   }
+  },
+  "41.1125,20.0822": {
+   "current": {
+    "time": "2026-12-28T11:30",
+    "interval": 900,
+    "temperature_2m": 11.7,
+    "relative_humidity_2m": 44,
+    "apparent_temperature": 9.2,
+    "is_day": 1,
+    "weather_code": 1,
+    "wind_speed_10m": 2.6
+   },
+   "daily": {
+    "time": [
+     "2026-12-28",
+     "2026-12-29",
+     "2026-12-30",
+     "2026-12-31",
+     "2027-01-01"
+    ],
+    "weather_code": [
+     3,
+     1,
+     0,
+     3,
+     80
+    ],
+    "temperature_2m_max": [
+     12.7,
+     13.4,
+     14.5,
+     14.4,
+     14.8
+    ],
+    "temperature_2m_min": [
+     4.0,
+     2.9,
+     4.2,
+     4.2,
+     9.4
+    ],
+    "precipitation_probability_max": [
+     0,
+     0,
+     0,
+     0,
+     66
+    ]
+   }
+  },
+  "40.6186,20.7808": {
+   "current": {
+    "time": "2026-12-28T11:30",
+    "interval": 900,
+    "temperature_2m": 3.0,
+    "relative_humidity_2m": 72,
+    "apparent_temperature": 0.5,
+    "is_day": 1,
+    "weather_code": 1,
+    "wind_speed_10m": 1.1
+   },
+   "daily": {
+    "time": [
+     "2026-12-28",
+     "2026-12-29",
+     "2026-12-30",
+     "2026-12-31",
+     "2027-01-01"
+    ],
+    "weather_code": [
+     45,
+     45,
+     45,
+     3,
+     61
+    ],
+    "temperature_2m_max": [
+     6.2,
+     7.6,
+     7.9,
+     10.1,
+     10.9
+    ],
+    "temperature_2m_min": [
+     -2.3,
+     -2.3,
+     -2.5,
+     -0.3,
+     3.9
+    ],
+    "precipitation_probability_max": [
+     0,
+     0,
+     0,
+     0,
+     37
+    ]
+   }
+  },
+  "41.9981,21.4254": {
+   "current": {
+    "time": "2026-12-28T11:30",
+    "interval": 900,
+    "temperature_2m": 4.9,
+    "relative_humidity_2m": 71,
+    "apparent_temperature": 2.5,
+    "is_day": 1,
+    "weather_code": 3,
+    "wind_speed_10m": 1.8
+   },
+   "daily": {
+    "time": [
+     "2026-12-28",
+     "2026-12-29",
+     "2026-12-30",
+     "2026-12-31",
+     "2027-01-01"
+    ],
+    "weather_code": [
+     45,
+     45,
+     0,
+     3,
+     45
+    ],
+    "temperature_2m_max": [
+     6.6,
+     11.0,
+     8.1,
+     7.4,
+     7.0
+    ],
+    "temperature_2m_min": [
+     -0.5,
+     -0.3,
+     1.5,
+     1.0,
+     1.4
+    ],
+    "precipitation_probability_max": [
+     0,
+     0,
+     0,
+     0,
+     3
+    ]
+   }
+  },
+  "41.9987,20.9714": {
+   "current": {
+    "time": "2026-12-28T11:30",
+    "interval": 900,
+    "temperature_2m": 4.0,
+    "relative_humidity_2m": 75,
+    "apparent_temperature": 1.8,
+    "is_day": 1,
+    "weather_code": 3,
+    "wind_speed_10m": 0.8
+   },
+   "daily": {
+    "time": [
+     "2026-12-28",
+     "2026-12-29",
+     "2026-12-30",
+     "2026-12-31",
+     "2027-01-01"
+    ],
+    "weather_code": [
+     45,
+     45,
+     45,
+     3,
+     61
+    ],
+    "temperature_2m_max": [
+     5.7,
+     9.3,
+     9.4,
+     8.7,
+     7.7
+    ],
+    "temperature_2m_min": [
+     -1.3,
+     -0.7,
+     -1.4,
+     -0.3,
+     0.7
+    ],
+    "precipitation_probability_max": [
+     0,
+     8,
+     0,
+     2,
+     47
+    ]
+   }
+  },
+  "41.7961,20.9082": {
+   "current": {
+    "time": "2026-12-28T11:30",
+    "interval": 900,
+    "temperature_2m": 3.2,
+    "relative_humidity_2m": 74,
+    "apparent_temperature": 0.8,
+    "is_day": 1,
+    "weather_code": 3,
+    "wind_speed_10m": 1.3
+   },
+   "daily": {
+    "time": [
+     "2026-12-28",
+     "2026-12-29",
+     "2026-12-30",
+     "2026-12-31",
+     "2027-01-01"
+    ],
+    "weather_code": [
+     3,
+     3,
+     0,
+     3,
+     61
+    ],
+    "temperature_2m_max": [
+     4.2,
+     9.1,
+     7.3,
+     6.4,
+     6.3
+    ],
+    "temperature_2m_min": [
+     -0.5,
+     -0.4,
+     0.1,
+     0.1,
+     1.6
+    ],
+    "precipitation_probability_max": [
+     0,
+     0,
+     0,
+     5,
+     51
+    ]
+   }
+  },
+  "41.5244,20.5242": {
+   "current": {
+    "time": "2026-12-28T11:30",
+    "interval": 900,
+    "temperature_2m": 3.2,
+    "relative_humidity_2m": 73,
+    "apparent_temperature": 0.6,
+    "is_day": 1,
+    "weather_code": 3,
+    "wind_speed_10m": 1.9
+   },
+   "daily": {
+    "time": [
+     "2026-12-28",
+     "2026-12-29",
+     "2026-12-30",
+     "2026-12-31",
+     "2027-01-01"
+    ],
+    "weather_code": [
+     3,
+     1,
+     1,
+     3,
+     61
+    ],
+    "temperature_2m_max": [
+     5.5,
+     7.6,
+     8.8,
+     9.2,
+     12.1
+    ],
+    "temperature_2m_min": [
+     -0.5,
+     -0.1,
+     0.7,
+     1.2,
+     7.2
+    ],
+    "precipitation_probability_max": [
+     0,
+     0,
+     0,
+     1,
+     67
+    ]
+   }
+  },
+  "41.1778,20.6783": {
+   "current": {
+    "time": "2026-12-28T11:30",
+    "interval": 900,
+    "temperature_2m": 5.6,
+    "relative_humidity_2m": 64,
+    "apparent_temperature": 2.9,
+    "is_day": 1,
+    "weather_code": 2,
     "wind_speed_10m": 3.3
    },
    "daily": {
@@ -2255,423 +2598,80 @@ window.SPIROWEB_DATA = {
     ],
     "weather_code": [
      3,
-     3,
      2,
-     80,
-     80
-    ],
-    "temperature_2m_max": [
-     10.8,
-     12.1,
-     13.1,
-     13.2,
-     12.9
-    ],
-    "temperature_2m_min": [
-     3.0,
-     2.6,
-     3.7,
-     5.6,
-     10.9
-    ],
-    "precipitation_probability_max": [
-     0,
-     0,
-     1,
-     69,
-     100
-    ]
-   }
-  },
-  "41.1125,20.0822": {
-   "current": {
-    "time": "2026-12-28T03:45",
-    "interval": 900,
-    "temperature_2m": 4.8,
-    "relative_humidity_2m": 70,
-    "apparent_temperature": 1.9,
-    "is_day": 0,
-    "weather_code": 0,
-    "wind_speed_10m": 5.4
-   },
-   "daily": {
-    "time": [
-     "2026-12-28",
-     "2026-12-29",
-     "2026-12-30",
-     "2026-12-31",
-     "2027-01-01"
-    ],
-    "weather_code": [
-     3,
-     3,
-     0,
-     3,
-     63
-    ],
-    "temperature_2m_max": [
-     12.5,
-     13.9,
-     14.6,
-     14.5,
-     13.5
-    ],
-    "temperature_2m_min": [
-     3.9,
-     2.4,
-     4.3,
-     4.1,
-     9.3
-    ],
-    "precipitation_probability_max": [
-     0,
-     0,
-     0,
-     3,
-     63
-    ]
-   }
-  },
-  "40.6186,20.7808": {
-   "current": {
-    "time": "2026-12-28T03:45",
-    "interval": 900,
-    "temperature_2m": -2.0,
-    "relative_humidity_2m": 99,
-    "apparent_temperature": -4.5,
-    "is_day": 0,
-    "weather_code": 45,
-    "wind_speed_10m": 0.4
-   },
-   "daily": {
-    "time": [
-     "2026-12-28",
-     "2026-12-29",
-     "2026-12-30",
-     "2026-12-31",
-     "2027-01-01"
-    ],
-    "weather_code": [
      45,
      45,
-     45,
-     3,
      61
     ],
     "temperature_2m_max": [
-     6.3,
-     7.5,
-     7.6,
-     9.4,
-     10.0
-    ],
-    "temperature_2m_min": [
-     -2.8,
-     -2.2,
-     -3.1,
-     -0.4,
-     4.8
-    ],
-    "precipitation_probability_max": [
-     0,
-     0,
-     0,
-     0,
-     66
-    ]
-   }
-  },
-  "41.9981,21.4254": {
-   "current": {
-    "time": "2026-12-28T03:45",
-    "interval": 900,
-    "temperature_2m": -0.4,
-    "relative_humidity_2m": 96,
-    "apparent_temperature": -3.0,
-    "is_day": 0,
-    "weather_code": 45,
-    "wind_speed_10m": 2.2
-   },
-   "daily": {
-    "time": [
-     "2026-12-28",
-     "2026-12-29",
-     "2026-12-30",
-     "2026-12-31",
-     "2027-01-01"
-    ],
-    "weather_code": [
-     45,
-     45,
-     1,
-     3,
-     61
-    ],
-    "temperature_2m_max": [
-     6.5,
-     10.6,
-     7.9,
-     7.6,
-     9.6
-    ],
-    "temperature_2m_min": [
-     -1.0,
-     -0.7,
-     1.3,
-     0.8,
-     2.0
-    ],
-    "precipitation_probability_max": [
-     0,
-     0,
-     0,
-     0,
-     9
-    ]
-   }
-  },
-  "41.9987,20.9714": {
-   "current": {
-    "time": "2026-12-28T03:45",
-    "interval": 900,
-    "temperature_2m": -1.1,
-    "relative_humidity_2m": 92,
-    "apparent_temperature": -3.8,
-    "is_day": 0,
-    "weather_code": 0,
-    "wind_speed_10m": 2.1
-   },
-   "daily": {
-    "time": [
-     "2026-12-28",
-     "2026-12-29",
-     "2026-12-30",
-     "2026-12-31",
-     "2027-01-01"
-    ],
-    "weather_code": [
-     45,
-     45,
-     45,
-     3,
-     61
-    ],
-    "temperature_2m_max": [
-     5.4,
-     9.3,
-     9.4,
+     6.6,
      8.2,
-     10.1
-    ],
-    "temperature_2m_min": [
-     -1.3,
-     -1.3,
-     -1.6,
-     -0.5,
-     1.3
-    ],
-    "precipitation_probability_max": [
-     0,
-     3,
-     0,
-     1,
-     37
-    ]
-   }
-  },
-  "41.7961,20.9082": {
-   "current": {
-    "time": "2026-12-28T03:45",
-    "interval": 900,
-    "temperature_2m": 1.1,
-    "relative_humidity_2m": 76,
-    "apparent_temperature": -1.5,
-    "is_day": 0,
-    "weather_code": 0,
-    "wind_speed_10m": 0.8
-   },
-   "daily": {
-    "time": [
-     "2026-12-28",
-     "2026-12-29",
-     "2026-12-30",
-     "2026-12-31",
-     "2027-01-01"
-    ],
-    "weather_code": [
-     3,
-     3,
-     1,
-     45,
-     61
-    ],
-    "temperature_2m_max": [
-     4.3,
-     8.8,
-     7.2,
-     5.7,
-     15.4
-    ],
-    "temperature_2m_min": [
-     -0.5,
-     0.0,
-     -0.2,
-     0.1,
-     2.4
-    ],
-    "precipitation_probability_max": [
-     0,
-     0,
-     0,
-     6,
-     42
-    ]
-   }
-  },
-  "41.5244,20.5242": {
-   "current": {
-    "time": "2026-12-28T03:45",
-    "interval": 900,
-    "temperature_2m": -0.5,
-    "relative_humidity_2m": 88,
-    "apparent_temperature": -3.6,
-    "is_day": 0,
-    "weather_code": 0,
-    "wind_speed_10m": 4.4
-   },
-   "daily": {
-    "time": [
-     "2026-12-28",
-     "2026-12-29",
-     "2026-12-30",
-     "2026-12-31",
-     "2027-01-01"
-    ],
-    "weather_code": [
-     3,
-     3,
-     2,
-     3,
-     63
-    ],
-    "temperature_2m_max": [
-     5.4,
-     7.4,
+     8.0,
      8.5,
-     8.9,
-     12.3
+     11.3
     ],
     "temperature_2m_min": [
-     -0.9,
-     -0.4,
-     0.2,
-     0.7,
-     7.3
-    ],
-    "precipitation_probability_max": [
-     0,
-     0,
-     0,
-     5,
-     76
-    ]
-   }
-  },
-  "41.1778,20.6783": {
-   "current": {
-    "time": "2026-12-28T03:45",
-    "interval": 900,
-    "temperature_2m": 2.5,
-    "relative_humidity_2m": 82,
-    "apparent_temperature": -0.4,
-    "is_day": 0,
-    "weather_code": 0,
-    "wind_speed_10m": 4.6
-   },
-   "daily": {
-    "time": [
-     "2026-12-28",
-     "2026-12-29",
-     "2026-12-30",
-     "2026-12-31",
-     "2027-01-01"
-    ],
-    "weather_code": [
-     3,
-     1,
-     45,
-     45,
-     61
-    ],
-    "temperature_2m_max": [
-     6.5,
-     8.2,
-     7.9,
-     8.1,
-     12.3
-    ],
-    "temperature_2m_min": [
-     2.0,
-     2.6,
-     1.5,
-     1.2,
-     4.7
-    ],
-    "precipitation_probability_max": [
-     0,
-     0,
-     0,
-     3,
-     60
-    ]
-   }
-  },
-  "41.0297,21.3292": {
-   "current": {
-    "time": "2026-12-28T03:45",
-    "interval": 900,
-    "temperature_2m": 0.2,
-    "relative_humidity_2m": 86,
-    "apparent_temperature": -2.7,
-    "is_day": 0,
-    "weather_code": 0,
-    "wind_speed_10m": 3.5
-   },
-   "daily": {
-    "time": [
-     "2026-12-28",
-     "2026-12-29",
-     "2026-12-30",
-     "2026-12-31",
-     "2027-01-01"
-    ],
-    "weather_code": [
-     3,
-     2,
-     0,
-     3,
-     61
-    ],
-    "temperature_2m_max": [
-     5.3,
-     7.1,
-     7.4,
-     8.9,
-     10.9
-    ],
-    "temperature_2m_min": [
-     -0.4,
-     0.2,
-     1.0,
-     2.4,
+     2.2,
+     2.9,
+     0.9,
+     1.4,
      3.8
     ],
     "precipitation_probability_max": [
      0,
      0,
      0,
-     1,
-     19
+     0,
+     59
+    ]
+   }
+  },
+  "41.0297,21.3292": {
+   "current": {
+    "time": "2026-12-28T11:30",
+    "interval": 900,
+    "temperature_2m": 3.9,
+    "relative_humidity_2m": 73,
+    "apparent_temperature": 1.3,
+    "is_day": 1,
+    "weather_code": 2,
+    "wind_speed_10m": 2.6
+   },
+   "daily": {
+    "time": [
+     "2026-12-28",
+     "2026-12-29",
+     "2026-12-30",
+     "2026-12-31",
+     "2027-01-01"
+    ],
+    "weather_code": [
+     3,
+     2,
+     0,
+     3,
+     61
+    ],
+    "temperature_2m_max": [
+     5.4,
+     7.0,
+     7.5,
+     9.1,
+     10.6
+    ],
+    "temperature_2m_min": [
+     -0.4,
+     0.3,
+     1.1,
+     2.6,
+     3.7
+    ],
+    "precipitation_probability_max": [
+     0,
+     0,
+     0,
+     0,
+     29
     ]
    }
   }
