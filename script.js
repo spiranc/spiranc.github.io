@@ -1,7 +1,7 @@
 /* ==========================================================================
    Spiroweb – Fillo Këtu
    Portal-Logik + Design-Interaktionen aus dem Silvester-Design
-   (Header, Mobile-Menü, Countdown, WebGL/Canvas-Partikelfeld)
+   (Header, Mobile-Menü, WebGL/Canvas-Partikelfeld)
    Keine Tracker, keine Werbung, keine externen Skripte.
    ========================================================================== */
 (function () {
@@ -82,43 +82,11 @@
   }
 
   /* ------------------------------------------------------------------------
-     Header, Mobile-Menü, Countdown, Jahr
+     Header, Mobile-Menü, Jahr
      ------------------------------------------------------------------------ */
   function initFooterYear() {
     var year = document.getElementById('year');
     if (year) year.textContent = String(new Date().getFullYear());
-  }
-
-  function newYearTarget() {
-    var now = new Date();
-    var year = now.getFullYear();
-    var target = new Date(year + '-01-01T00:00:00+01:00');
-    if (target.getTime() <= now.getTime()) {
-      target = new Date((year + 1) + '-01-01T00:00:00+01:00');
-    }
-    return target;
-  }
-
-  function initNewYearCountdown() {
-    var daysNode = document.getElementById('countdown-days');
-    var hoursNode = document.getElementById('countdown-hours');
-    var minutesNode = document.getElementById('countdown-minutes');
-    var secondsNode = document.getElementById('countdown-seconds');
-    if (!daysNode || !hoursNode || !minutesNode || !secondsNode) return;
-    var target = newYearTarget().getTime();
-    $all('[data-countdown-year]').forEach(function (node) {
-      node.textContent = String(new Date(target).getFullYear());
-    });
-    function update() {
-      var remaining = Math.max(0, target - Date.now());
-      var totalSeconds = Math.floor(remaining / 1000);
-      daysNode.textContent = String(Math.floor(totalSeconds / 86400)).padStart(2, '0');
-      hoursNode.textContent = String(Math.floor((totalSeconds % 86400) / 3600)).padStart(2, '0');
-      minutesNode.textContent = String(Math.floor((totalSeconds % 3600) / 60)).padStart(2, '0');
-      secondsNode.textContent = String(totalSeconds % 60).padStart(2, '0');
-    }
-    update();
-    window.setInterval(update, 1000);
   }
 
   function initHeader() {
@@ -2045,7 +2013,6 @@
     initHeader();
     initMobileMenu();
     initEmberField();
-    initNewYearCountdown();
     initFooterYear();
     initScrollSpy();
     renderHeroCounts();
