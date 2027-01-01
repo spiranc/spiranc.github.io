@@ -1,16 +1,76 @@
 {
- "timestamp": "2026-12-31 22:26 UTC",
- "updatedAt": "2026-12-31T22:26:42+00:00",
+ "timestamp": "2027-01-01 03:00 UTC",
+ "updatedAt": "2027-01-01T03:00:23+00:00",
  "items": [
   {
-   "title": "Qytetarët mbushin rrugët e Tetovës /VIDEO",
-   "description": "Tetova është përfshirë nga një fluks i madh automjetesh dhe qytetarësh në mbrëmjen e fundit të vitit 2026. Rrugët qendrore të qytetit janë mbushur me vetura, ndërsa shumë qytetarë kanë zgjedhur të dalin dhe ta presin Vitin e Ri…",
-   "articleURI": "https://tv21.tv/qytetaret-mbushin-rruget-e-tetoves-video/",
+   "title": "Në ora 00:01 erdhi në jetë Alina, foshnja e parë për vitin 2027 në Spitalin e Çairit",
+   "description": "Drejtoresha e Spitalit Gjinekologjik të Çairit, Meral Uzeiri Ferati ka njoftuar se në këtë spital ka ardhur në jetë foshnja e parë për vitin 2027. “Viti 2027 në Spitalin Gjinekologjik të Çairit ka nisur me ardhjen në jetë të një…",
+   "articleURI": "https://tv21.tv/ne-ora-0001-erdhi-ne-jete-alina-foshnja-e-pare-per-vitin-2027-ne-spitalin-e-cairit/",
    "sourceName": "TV 21",
    "sourceLogo": "",
    "imageCredit": "",
-   "time": "31.12. · 23:06",
-   "image": "images/news/rss_a7c2ac56e1a00c.png",
+   "time": "01.01. · 01:26",
+   "image": "images/news/rss_4644541dbaf595.jpg",
+   "webURI": "",
+   "videoURI": ""
+  },
+  {
+   "title": "Tri foshnjat e para të vitit 2027 në Shqipëri, Rama publikon emrat e tyre",
+   "description": "Kryeministri i Shqipërisë, Edi Rama, ka ndarë lajmin për lindjen e tri foshnjave të para në minutat e para të vitit 2027. Sipas njoftimit të Ramës, foshnja e parë, e quajtur Leo, ka ardhur në jetë në maternitetin “Koço…",
+   "articleURI": "https://tv21.tv/tri-foshnjat-e-para-te-vitit-2027-ne-shqiperi-rama-publikon-emrat-e-tyre/",
+   "sourceName": "TV 21",
+   "sourceLogo": "",
+   "imageCredit": "",
+   "time": "01.01. · 00:44",
+   "image": "images/news/rss_59e0a9c9a0c168.png",
+   "webURI": "",
+   "videoURI": ""
+  },
+  {
+   "title": "Maqedonia e Veriut e priti vitin 2027, qytetarët shënuan ndërrimin e motmoteve",
+   "description": "Maqedonia e Veriut ka hyrë në vitin 2027. Me ardhjen e mesnatës, qytetarët në të gjithë vendin kanë shënuar ndërrimin e motmoteve, duke përcjellë vitin 2026 dhe duke uruar një vit të ri me shëndet, lumturi dhe mbarësi. Në Shkup…",
+   "articleURI": "https://tv21.tv/maqedonia-e-veriut-e-priti-vitin-2027-qytetaret-shenuan-nderrimin-e-motmoteve/",
+   "sourceName": "TV 21",
+   "sourceLogo": "",
+   "imageCredit": "",
+   "time": "01.01. · 00:36",
+   "image": "images/news/rss_c1d6581e96ba7d.png",
+   "webURI": "",
+   "videoURI": ""
+  },
+  {
+   "title": "VIDEO/ Shqipëria feston ardhjen e vitit 2027, atmosferë festive dhe fishekzjarre në qytetet e vendit",
+   "description": "Viti 2027 është pritur me festë dhe entuziazëm në të gjithë Shqipërinë. Qytetarë të shumtë janë mbledhur në sheshet kryesore të qyteteve për të festuar ndërrimin e viteve, ndërsa mesnata është shoqëruar me fishekzjarre, muzikë…",
+   "articleURI": "https://abcnews.al/video-shqiperia-feston-ardhjen-e-vitit-2027-atmosfere-festive-dhe-fishekzjarre-ne-qytetet-e-vendit/",
+   "sourceName": "ABC News",
+   "sourceLogo": "",
+   "imageCredit": "",
+   "time": "01.01. · 00:35",
+   "image": "images/news/rss_7107d96674463d.jpeg",
+   "webURI": "",
+   "videoURI": ""
+  },
+  {
+   "title": "Fëmijët e parë të 2027/ Tre djem lindin në dy maternitetet e Tiranës",
+   "description": "Viti 2027 ka nisur me lajme të gëzueshme në maternitetet e Tiranës. Tre foshnjat e para kanë ardhur në jetë në minutat e para të vitit të ri. I pari është Leo, i cili ka lindur në Spitalin Universitar Obstetrik-Gjinekologjik…",
+   "articleURI": "https://abcnews.al/femijet-e-pare-te-2027-tre-djem-lindin-ne-dy-maternitetet-e-tiranes/",
+   "sourceName": "ABC News",
+   "sourceLogo": "",
+   "imageCredit": "",
+   "time": "01.01. · 00:20",
+   "image": "images/news/rss_69e94cd7f36be3.jpg",
+   "webURI": "",
+   "videoURI": ""
+  },
+  {
+   "title": "Viti i Ri troket në Shqipëri! ABC NEWS uron: GËZUAR 2027!",
+   "description": "Shqipëria ka hyrë zyrtarisht në vitin 2027. Trokitja e akrepave në mesnatë ka shënuar ndërrimin e viteve, ndërsa qielli mbi qytetet shqiptare është ndriçuar nga spektakli shumëngjyrësh i fishekzjarreve. Nga Tirana në qytetet e…",
+   "articleURI": "https://abcnews.al/viti-i-ri-troket-ne-shqiperi-abc-news-uron-gezuar-2027/",
+   "sourceName": "ABC News",
+   "sourceLogo": "",
+   "imageCredit": "",
+   "time": "01.01. · 00:00",
+   "image": "images/news/rss_b53a31e51e208c.jpeg",
    "webURI": "",
    "videoURI": ""
   },
@@ -39,18 +99,6 @@
    "videoURI": ""
   },
   {
-   "title": "Komunikacioni pa pengesa, në disa vende rrugët janë të lagështa",
-   "description": "Qarkullimi në rrugët shtetërore po zhvillohet pa pengesa, në kushte dimërore dhe me rrugë pjesërisht të lagështa, njofton NP “Makedonijapat”. Në disa akse rrugore që kalojnë afër shkëmbijve dhe gryka malore, ekziston mundësia e…",
-   "articleURI": "https://tv21.tv/komunikacioni-pa-pengesa-ne-disa-vende-rruget-jane-te-lageshta/",
-   "sourceName": "TV 21",
-   "sourceLogo": "",
-   "imageCredit": "",
-   "time": "31.12. · 22:37",
-   "image": "images/news/rss_bf8122bc1a3e0d.webp",
-   "webURI": "",
-   "videoURI": ""
-  },
-  {
    "title": "Altin Krasniqi me urim prekës për ditëlindjen e babait të tij, Jakup Krasniqit",
    "description": "Altin Krasniqi, djali i ish-kryetarit të Kuvendit të Kosovës, Jakup Krasniqi, ka ndarë një mesazh emocional me rastin e ditëlindjes së babait të tij.Përmes një postimi në Facebook, Altini ka shprehur mallin për të atin, i cili po…",
    "articleURI": "https://telegrafi.com/altin-krasniqi-me-urim-prekes-per-ditelindjen-e-babait-te-tij-jakup-krasniqit/",
@@ -59,30 +107,6 @@
    "imageCredit": "",
    "time": "31.12. · 22:16",
    "image": "images/news/rss_2fafc289f335a4.png",
-   "webURI": "",
-   "videoURI": ""
-  },
-  {
-   "title": "Elbasan/ Mijëra banorë pa energji elektrike prej 4 orësh në zonën e Shpatit, rrezikojnë ta presin Vitin e Ri në errësirë",
-   "description": "Banorët e zonës së Shpatit në Elbasan po përballen me mungesën e energjisë elektrike prej rreth 4 orësh, pikërisht në ditën e ndërrimit të viteve. Sipas…",
-   "articleURI": "https://www.vizionplus.tv/elbasan-mijera-banore-pa-energji-elektrike-prej-4-oresh-ne-zonen-e-shpatit-rrezikojne-ta-presin-vitin-e-ri-ne-erresire/",
-   "sourceName": "Vizion Plus",
-   "sourceLogo": "",
-   "imageCredit": "",
-   "time": "31.12. · 22:09",
-   "image": "images/news/rss_229455cea338df.jpeg",
-   "webURI": "",
-   "videoURI": ""
-  },
-  {
-   "title": "Tetovari voziti me 184 km/h në autostradën Gostivar–Tetovë, policia ia konfiskon veturën",
-   "description": "Një shofer nga Tetova është kapur duke drejtuar automjetin me shpejtësi prej 184 kilometrash në orë në autostradën Gostivar–Tetovë, në një segment ku shpejtësia maksimale e lejuar është 80 km/h. Ai është zbuluar nga policia…",
-   "articleURI": "https://tv21.tv/tetovari-voziti-me-184-km-h-ne-autostraden-gostivar-tetove-policia-ia-konfiskon-veturen/",
-   "sourceName": "TV 21",
-   "sourceLogo": "",
-   "imageCredit": "",
-   "time": "31.12. · 22:07",
-   "image": "images/news/rss_bbabfea26f3d3e.webp",
    "webURI": "",
    "videoURI": ""
   },
@@ -135,54 +159,6 @@
    "videoURI": ""
   },
   {
-   "title": "Shkodër/ Dy persona qëllojnë me armë zjarri në ajër, tentojnë të ndalojnë makinën e 30-vjeçarit",
-   "description": "Të shtëna me armë zjarri janë raportuar mbrëmjen e sotme në Shkodër, në afërsi të Urës së Mesit. Sipas informacionit paraprak të Policisë, rreth orës 18:55, një 39-vjeçar, banues në fshatin Mes, ka njoftuar Sallën Operative se…",
-   "articleURI": "https://abcnews.al/shkoder-dy-persona-qellojne-me-arme-zjarri-ne-ajer-tentojne-te-ndalojne-makinen-e-30-vjecarit/",
-   "sourceName": "ABC News",
-   "sourceLogo": "",
-   "imageCredit": "",
-   "time": "31.12. · 20:19",
-   "image": "images/news/rss_200d4e57c80101.jpg",
-   "webURI": "",
-   "videoURI": ""
-  },
-  {
-   "title": "Hita uron Vitin e Ri 2027: Mirënjohje për efektivët e Policisë! Apel për më shumë bashkëpunim me qytetarët",
-   "description": "Drejtori i Përgjithshëm i Policisë së Shtetit, Skënder Hita, ka përcjellë një mesazh urimi me rastin e ndërrimit të viteve, duke shprehur mirënjohje për punonjësit e…",
-   "articleURI": "https://www.vizionplus.tv/hita-uron-vitin-e-ri-2027-mirenjohje-per-efektivet-e-policise-apel-per-me-shume-bashkepunim-me-qytetaret/",
-   "sourceName": "Vizion Plus",
-   "sourceLogo": "",
-   "imageCredit": "",
-   "time": "31.12. · 19:12",
-   "image": "images/news/rss_2b84958d0bccf0.webp",
-   "webURI": "",
-   "videoURI": ""
-  },
-  {
-   "title": "Skënder Hita uron Vitin e Ri 2027: Mirënjohje për efektivët. Kryepolici thirrje për më shumë bashkëpunim me qytetarët",
-   "description": "Drejtori i Përgjithshëm i Policisë së Shtetit, Drejtues Madhor Skender Hita, në vigjilje të ndërrimit të viteve, mesazh urimi për Vitin e Ri 2027, për punonjësit e Policisë, familjet e dëshmorëve të Policisë dhe qytetarët. “Në…",
-   "articleURI": "https://abcnews.al/skender-hita-uron-vitin-e-ri-2027-mirenjohje-per-efektivet-kryepolici-thirrje-per-me-shume-bashkepunim-me-qytetaret/",
-   "sourceName": "ABC News",
-   "sourceLogo": "",
-   "imageCredit": "",
-   "time": "31.12. · 18:46",
-   "image": "images/news/rss_20026dbfb4527c.jpeg",
-   "webURI": "",
-   "videoURI": ""
-  },
-  {
-   "title": "Bestytnitë e Vitit të Ri, nga 12 kokrrat e rrushit te monedhat në shtëpi, traditat që premtojnë fat dhe mbarësi",
-   "description": "Bestytnitë dhe ritualet që shoqërojnë ndërrimin e viteve ishin në fokus të një bisede festive në emisionin “Takohemi n’Vizion” në Vizion Plus. Të ftuarat në studio,…",
-   "articleURI": "https://www.vizionplus.tv/bestytnite-e-vitit-te-ri-nga-12-kokrrat-e-rrushit-te-monedhat-ne-shtepi-traditat-qe-premtojne-fat-dhe-mbaresi/",
-   "sourceName": "Vizion Plus",
-   "sourceLogo": "",
-   "imageCredit": "",
-   "time": "31.12. · 17:43",
-   "image": "images/news/rss_f716e5540d6abc.webp",
-   "webURI": "",
-   "videoURI": ""
-  },
-  {
    "title": "Sabahet Meta, njeriu që i vuri themelet festivalit “Kino Kosova”",
    "description": "“Kino Kosova ka qenë për ne edhe hapësira ku mund të tregojmë perspektiva të ndryshme nga Kosova”, thotë Sabahet Meta i vlerësuar nga albinfo.ch me çmimin Personalitet i Vitit në fushë të kulturës The post Sabahet Meta, njeriu që…",
    "articleURI": "https://www.albinfo.ch/sabahet-meta-njeriu-qe-i-themelet-e-festivalit-kino-kosova/",
@@ -207,14 +183,38 @@
    "videoURI": ""
   },
   {
-   "title": "Aksident i dyfishtë pranë Fushë-Kuqes, dy persona të plagosur",
-   "description": "Një aksident rrugor është regjistruar pak minuta më parë në afërsi të zonës së Fushë-Kuqes, ku dy automjete janë përplasur me njëri-tjetrin. Si pasojë e përplasjes, kanë mbetur të plagosur të dy drejtuesit e mjeteve, të cilët…",
-   "articleURI": "https://abcnews.al/aksident-i-dyfishte-prane-fushe-kuqes-dy-persona-te-plagosur/",
-   "sourceName": "ABC News",
+   "title": "26 materiale të REL-it të vitit 2026",
+   "description": "Nga raportimet në terren dh hulumtimet gazetareske tek analizat, fotogaleritë dhe rrëfimet njerëzore, kemi përzgjedhur 26 materiale nga puna e ekipit të Radios Evropa e Lirë gjatë vitit që po lëmë pas.",
+   "articleURI": "https://www.evropaelire.org/a/materiale-te-perzgjedhura-radio-evropa-e-lire/33930765.html",
+   "sourceName": "Evropa e Lirë",
+   "sourceLogo": "images/sources/rel.png",
+   "imageCredit": "",
+   "time": "31.12. · 16:06",
+   "image": "images/news/rss_ae5660da3c2d94.jpg",
+   "webURI": "",
+   "videoURI": ""
+  },
+  {
+   "title": "Kosova më 2026, në fotografitë e REL-it",
+   "description": "Përmes fotografive të fotoreporterëve të Radios Evropa e Lirë - Arben Hoti, Ibrahim Berisha dhe Rrahman Osmani - rikthehemi te disa prej çasteve që shënuan vitin 2026, nga zhvillimet e rëndësishme te përditshmëria e qytetarëve.",
+   "articleURI": "https://www.evropaelire.org/a/kosova-2026-fotografite-rel/33919591.html",
+   "sourceName": "Evropa e Lirë",
+   "sourceLogo": "images/sources/rel.png",
+   "imageCredit": "",
+   "time": "31.12. · 13:47",
+   "image": "images/news/rss_2f5adf6d8fc814.png",
+   "webURI": "",
+   "videoURI": ""
+  },
+  {
+   "title": "Idetë të bëjnë më shumë zhurmë se shuplakat",
+   "description": "Editorial në përmbyllje të vitit 2026 nga Dr. Bashkim Iseni, themelues i Albinfo.ch The post Idetë të bëjnë më shumë zhurmë se shuplakat appeared first on Albinfo.",
+   "articleURI": "https://www.albinfo.ch/shuplaka-dhe-e-qeshura-e-rugoves/",
+   "sourceName": "Albinfo",
    "sourceLogo": "",
    "imageCredit": "",
-   "time": "31.12. · 16:22",
-   "image": "images/news/rss_656bee61119a9d.jpeg",
+   "time": "31.12. · 11:36",
+   "image": "images/news/rss_e21c987c2394b1.jpg",
    "webURI": "",
    "videoURI": ""
   }

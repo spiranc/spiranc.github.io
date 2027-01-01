@@ -1,19 +1,79 @@
 /* Automatisch erzeugt von tools/build-data.py – nicht manuell bearbeiten */
 window.SPIROWEB_DATA = {
- "generatedAt": "2026-12-31 22:26 UTC",
+ "generatedAt": "2027-01-01 03:00 UTC",
  "news": {
-  "timestamp": "2026-12-31 22:26 UTC",
-  "updatedAt": "2026-12-31T22:26:42+00:00",
+  "timestamp": "2027-01-01 03:00 UTC",
+  "updatedAt": "2027-01-01T03:00:23+00:00",
   "items": [
    {
-    "title": "Qytetarët mbushin rrugët e Tetovës /VIDEO",
-    "description": "Tetova është përfshirë nga një fluks i madh automjetesh dhe qytetarësh në mbrëmjen e fundit të vitit 2026. Rrugët qendrore të qytetit janë mbushur me vetura, ndërsa shumë qytetarë kanë zgjedhur të dalin dhe ta presin Vitin e Ri…",
-    "articleURI": "https://tv21.tv/qytetaret-mbushin-rruget-e-tetoves-video/",
+    "title": "Në ora 00:01 erdhi në jetë Alina, foshnja e parë për vitin 2027 në Spitalin e Çairit",
+    "description": "Drejtoresha e Spitalit Gjinekologjik të Çairit, Meral Uzeiri Ferati ka njoftuar se në këtë spital ka ardhur në jetë foshnja e parë për vitin 2027. “Viti 2027 në Spitalin Gjinekologjik të Çairit ka nisur me ardhjen në jetë të një…",
+    "articleURI": "https://tv21.tv/ne-ora-0001-erdhi-ne-jete-alina-foshnja-e-pare-per-vitin-2027-ne-spitalin-e-cairit/",
     "sourceName": "TV 21",
     "sourceLogo": "",
     "imageCredit": "",
-    "time": "31.12. · 23:06",
-    "image": "images/news/rss_a7c2ac56e1a00c.png",
+    "time": "01.01. · 01:26",
+    "image": "images/news/rss_4644541dbaf595.jpg",
+    "webURI": "",
+    "videoURI": ""
+   },
+   {
+    "title": "Tri foshnjat e para të vitit 2027 në Shqipëri, Rama publikon emrat e tyre",
+    "description": "Kryeministri i Shqipërisë, Edi Rama, ka ndarë lajmin për lindjen e tri foshnjave të para në minutat e para të vitit 2027. Sipas njoftimit të Ramës, foshnja e parë, e quajtur Leo, ka ardhur në jetë në maternitetin “Koço…",
+    "articleURI": "https://tv21.tv/tri-foshnjat-e-para-te-vitit-2027-ne-shqiperi-rama-publikon-emrat-e-tyre/",
+    "sourceName": "TV 21",
+    "sourceLogo": "",
+    "imageCredit": "",
+    "time": "01.01. · 00:44",
+    "image": "images/news/rss_59e0a9c9a0c168.png",
+    "webURI": "",
+    "videoURI": ""
+   },
+   {
+    "title": "Maqedonia e Veriut e priti vitin 2027, qytetarët shënuan ndërrimin e motmoteve",
+    "description": "Maqedonia e Veriut ka hyrë në vitin 2027. Me ardhjen e mesnatës, qytetarët në të gjithë vendin kanë shënuar ndërrimin e motmoteve, duke përcjellë vitin 2026 dhe duke uruar një vit të ri me shëndet, lumturi dhe mbarësi. Në Shkup…",
+    "articleURI": "https://tv21.tv/maqedonia-e-veriut-e-priti-vitin-2027-qytetaret-shenuan-nderrimin-e-motmoteve/",
+    "sourceName": "TV 21",
+    "sourceLogo": "",
+    "imageCredit": "",
+    "time": "01.01. · 00:36",
+    "image": "images/news/rss_c1d6581e96ba7d.png",
+    "webURI": "",
+    "videoURI": ""
+   },
+   {
+    "title": "VIDEO/ Shqipëria feston ardhjen e vitit 2027, atmosferë festive dhe fishekzjarre në qytetet e vendit",
+    "description": "Viti 2027 është pritur me festë dhe entuziazëm në të gjithë Shqipërinë. Qytetarë të shumtë janë mbledhur në sheshet kryesore të qyteteve për të festuar ndërrimin e viteve, ndërsa mesnata është shoqëruar me fishekzjarre, muzikë…",
+    "articleURI": "https://abcnews.al/video-shqiperia-feston-ardhjen-e-vitit-2027-atmosfere-festive-dhe-fishekzjarre-ne-qytetet-e-vendit/",
+    "sourceName": "ABC News",
+    "sourceLogo": "",
+    "imageCredit": "",
+    "time": "01.01. · 00:35",
+    "image": "images/news/rss_7107d96674463d.jpeg",
+    "webURI": "",
+    "videoURI": ""
+   },
+   {
+    "title": "Fëmijët e parë të 2027/ Tre djem lindin në dy maternitetet e Tiranës",
+    "description": "Viti 2027 ka nisur me lajme të gëzueshme në maternitetet e Tiranës. Tre foshnjat e para kanë ardhur në jetë në minutat e para të vitit të ri. I pari është Leo, i cili ka lindur në Spitalin Universitar Obstetrik-Gjinekologjik…",
+    "articleURI": "https://abcnews.al/femijet-e-pare-te-2027-tre-djem-lindin-ne-dy-maternitetet-e-tiranes/",
+    "sourceName": "ABC News",
+    "sourceLogo": "",
+    "imageCredit": "",
+    "time": "01.01. · 00:20",
+    "image": "images/news/rss_69e94cd7f36be3.jpg",
+    "webURI": "",
+    "videoURI": ""
+   },
+   {
+    "title": "Viti i Ri troket në Shqipëri! ABC NEWS uron: GËZUAR 2027!",
+    "description": "Shqipëria ka hyrë zyrtarisht në vitin 2027. Trokitja e akrepave në mesnatë ka shënuar ndërrimin e viteve, ndërsa qielli mbi qytetet shqiptare është ndriçuar nga spektakli shumëngjyrësh i fishekzjarreve. Nga Tirana në qytetet e…",
+    "articleURI": "https://abcnews.al/viti-i-ri-troket-ne-shqiperi-abc-news-uron-gezuar-2027/",
+    "sourceName": "ABC News",
+    "sourceLogo": "",
+    "imageCredit": "",
+    "time": "01.01. · 00:00",
+    "image": "images/news/rss_b53a31e51e208c.jpeg",
     "webURI": "",
     "videoURI": ""
    },
@@ -42,18 +102,6 @@ window.SPIROWEB_DATA = {
     "videoURI": ""
    },
    {
-    "title": "Komunikacioni pa pengesa, në disa vende rrugët janë të lagështa",
-    "description": "Qarkullimi në rrugët shtetërore po zhvillohet pa pengesa, në kushte dimërore dhe me rrugë pjesërisht të lagështa, njofton NP “Makedonijapat”. Në disa akse rrugore që kalojnë afër shkëmbijve dhe gryka malore, ekziston mundësia e…",
-    "articleURI": "https://tv21.tv/komunikacioni-pa-pengesa-ne-disa-vende-rruget-jane-te-lageshta/",
-    "sourceName": "TV 21",
-    "sourceLogo": "",
-    "imageCredit": "",
-    "time": "31.12. · 22:37",
-    "image": "images/news/rss_bf8122bc1a3e0d.webp",
-    "webURI": "",
-    "videoURI": ""
-   },
-   {
     "title": "Altin Krasniqi me urim prekës për ditëlindjen e babait të tij, Jakup Krasniqit",
     "description": "Altin Krasniqi, djali i ish-kryetarit të Kuvendit të Kosovës, Jakup Krasniqi, ka ndarë një mesazh emocional me rastin e ditëlindjes së babait të tij.Përmes një postimi në Facebook, Altini ka shprehur mallin për të atin, i cili po…",
     "articleURI": "https://telegrafi.com/altin-krasniqi-me-urim-prekes-per-ditelindjen-e-babait-te-tij-jakup-krasniqit/",
@@ -62,30 +110,6 @@ window.SPIROWEB_DATA = {
     "imageCredit": "",
     "time": "31.12. · 22:16",
     "image": "images/news/rss_2fafc289f335a4.png",
-    "webURI": "",
-    "videoURI": ""
-   },
-   {
-    "title": "Elbasan/ Mijëra banorë pa energji elektrike prej 4 orësh në zonën e Shpatit, rrezikojnë ta presin Vitin e Ri në errësirë",
-    "description": "Banorët e zonës së Shpatit në Elbasan po përballen me mungesën e energjisë elektrike prej rreth 4 orësh, pikërisht në ditën e ndërrimit të viteve. Sipas…",
-    "articleURI": "https://www.vizionplus.tv/elbasan-mijera-banore-pa-energji-elektrike-prej-4-oresh-ne-zonen-e-shpatit-rrezikojne-ta-presin-vitin-e-ri-ne-erresire/",
-    "sourceName": "Vizion Plus",
-    "sourceLogo": "",
-    "imageCredit": "",
-    "time": "31.12. · 22:09",
-    "image": "images/news/rss_229455cea338df.jpeg",
-    "webURI": "",
-    "videoURI": ""
-   },
-   {
-    "title": "Tetovari voziti me 184 km/h në autostradën Gostivar–Tetovë, policia ia konfiskon veturën",
-    "description": "Një shofer nga Tetova është kapur duke drejtuar automjetin me shpejtësi prej 184 kilometrash në orë në autostradën Gostivar–Tetovë, në një segment ku shpejtësia maksimale e lejuar është 80 km/h. Ai është zbuluar nga policia…",
-    "articleURI": "https://tv21.tv/tetovari-voziti-me-184-km-h-ne-autostraden-gostivar-tetove-policia-ia-konfiskon-veturen/",
-    "sourceName": "TV 21",
-    "sourceLogo": "",
-    "imageCredit": "",
-    "time": "31.12. · 22:07",
-    "image": "images/news/rss_bbabfea26f3d3e.webp",
     "webURI": "",
     "videoURI": ""
    },
@@ -138,54 +162,6 @@ window.SPIROWEB_DATA = {
     "videoURI": ""
    },
    {
-    "title": "Shkodër/ Dy persona qëllojnë me armë zjarri në ajër, tentojnë të ndalojnë makinën e 30-vjeçarit",
-    "description": "Të shtëna me armë zjarri janë raportuar mbrëmjen e sotme në Shkodër, në afërsi të Urës së Mesit. Sipas informacionit paraprak të Policisë, rreth orës 18:55, një 39-vjeçar, banues në fshatin Mes, ka njoftuar Sallën Operative se…",
-    "articleURI": "https://abcnews.al/shkoder-dy-persona-qellojne-me-arme-zjarri-ne-ajer-tentojne-te-ndalojne-makinen-e-30-vjecarit/",
-    "sourceName": "ABC News",
-    "sourceLogo": "",
-    "imageCredit": "",
-    "time": "31.12. · 20:19",
-    "image": "images/news/rss_200d4e57c80101.jpg",
-    "webURI": "",
-    "videoURI": ""
-   },
-   {
-    "title": "Hita uron Vitin e Ri 2027: Mirënjohje për efektivët e Policisë! Apel për më shumë bashkëpunim me qytetarët",
-    "description": "Drejtori i Përgjithshëm i Policisë së Shtetit, Skënder Hita, ka përcjellë një mesazh urimi me rastin e ndërrimit të viteve, duke shprehur mirënjohje për punonjësit e…",
-    "articleURI": "https://www.vizionplus.tv/hita-uron-vitin-e-ri-2027-mirenjohje-per-efektivet-e-policise-apel-per-me-shume-bashkepunim-me-qytetaret/",
-    "sourceName": "Vizion Plus",
-    "sourceLogo": "",
-    "imageCredit": "",
-    "time": "31.12. · 19:12",
-    "image": "images/news/rss_2b84958d0bccf0.webp",
-    "webURI": "",
-    "videoURI": ""
-   },
-   {
-    "title": "Skënder Hita uron Vitin e Ri 2027: Mirënjohje për efektivët. Kryepolici thirrje për më shumë bashkëpunim me qytetarët",
-    "description": "Drejtori i Përgjithshëm i Policisë së Shtetit, Drejtues Madhor Skender Hita, në vigjilje të ndërrimit të viteve, mesazh urimi për Vitin e Ri 2027, për punonjësit e Policisë, familjet e dëshmorëve të Policisë dhe qytetarët. “Në…",
-    "articleURI": "https://abcnews.al/skender-hita-uron-vitin-e-ri-2027-mirenjohje-per-efektivet-kryepolici-thirrje-per-me-shume-bashkepunim-me-qytetaret/",
-    "sourceName": "ABC News",
-    "sourceLogo": "",
-    "imageCredit": "",
-    "time": "31.12. · 18:46",
-    "image": "images/news/rss_20026dbfb4527c.jpeg",
-    "webURI": "",
-    "videoURI": ""
-   },
-   {
-    "title": "Bestytnitë e Vitit të Ri, nga 12 kokrrat e rrushit te monedhat në shtëpi, traditat që premtojnë fat dhe mbarësi",
-    "description": "Bestytnitë dhe ritualet që shoqërojnë ndërrimin e viteve ishin në fokus të një bisede festive në emisionin “Takohemi n’Vizion” në Vizion Plus. Të ftuarat në studio,…",
-    "articleURI": "https://www.vizionplus.tv/bestytnite-e-vitit-te-ri-nga-12-kokrrat-e-rrushit-te-monedhat-ne-shtepi-traditat-qe-premtojne-fat-dhe-mbaresi/",
-    "sourceName": "Vizion Plus",
-    "sourceLogo": "",
-    "imageCredit": "",
-    "time": "31.12. · 17:43",
-    "image": "images/news/rss_f716e5540d6abc.webp",
-    "webURI": "",
-    "videoURI": ""
-   },
-   {
     "title": "Sabahet Meta, njeriu që i vuri themelet festivalit “Kino Kosova”",
     "description": "“Kino Kosova ka qenë për ne edhe hapësira ku mund të tregojmë perspektiva të ndryshme nga Kosova”, thotë Sabahet Meta i vlerësuar nga albinfo.ch me çmimin Personalitet i Vitit në fushë të kulturës The post Sabahet Meta, njeriu që…",
     "articleURI": "https://www.albinfo.ch/sabahet-meta-njeriu-qe-i-themelet-e-festivalit-kino-kosova/",
@@ -210,14 +186,38 @@ window.SPIROWEB_DATA = {
     "videoURI": ""
    },
    {
-    "title": "Aksident i dyfishtë pranë Fushë-Kuqes, dy persona të plagosur",
-    "description": "Një aksident rrugor është regjistruar pak minuta më parë në afërsi të zonës së Fushë-Kuqes, ku dy automjete janë përplasur me njëri-tjetrin. Si pasojë e përplasjes, kanë mbetur të plagosur të dy drejtuesit e mjeteve, të cilët…",
-    "articleURI": "https://abcnews.al/aksident-i-dyfishte-prane-fushe-kuqes-dy-persona-te-plagosur/",
-    "sourceName": "ABC News",
+    "title": "26 materiale të REL-it të vitit 2026",
+    "description": "Nga raportimet në terren dh hulumtimet gazetareske tek analizat, fotogaleritë dhe rrëfimet njerëzore, kemi përzgjedhur 26 materiale nga puna e ekipit të Radios Evropa e Lirë gjatë vitit që po lëmë pas.",
+    "articleURI": "https://www.evropaelire.org/a/materiale-te-perzgjedhura-radio-evropa-e-lire/33930765.html",
+    "sourceName": "Evropa e Lirë",
+    "sourceLogo": "images/sources/rel.png",
+    "imageCredit": "",
+    "time": "31.12. · 16:06",
+    "image": "images/news/rss_ae5660da3c2d94.jpg",
+    "webURI": "",
+    "videoURI": ""
+   },
+   {
+    "title": "Kosova më 2026, në fotografitë e REL-it",
+    "description": "Përmes fotografive të fotoreporterëve të Radios Evropa e Lirë - Arben Hoti, Ibrahim Berisha dhe Rrahman Osmani - rikthehemi te disa prej çasteve që shënuan vitin 2026, nga zhvillimet e rëndësishme te përditshmëria e qytetarëve.",
+    "articleURI": "https://www.evropaelire.org/a/kosova-2026-fotografite-rel/33919591.html",
+    "sourceName": "Evropa e Lirë",
+    "sourceLogo": "images/sources/rel.png",
+    "imageCredit": "",
+    "time": "31.12. · 13:47",
+    "image": "images/news/rss_2f5adf6d8fc814.png",
+    "webURI": "",
+    "videoURI": ""
+   },
+   {
+    "title": "Idetë të bëjnë më shumë zhurmë se shuplakat",
+    "description": "Editorial në përmbyllje të vitit 2026 nga Dr. Bashkim Iseni, themelues i Albinfo.ch The post Idetë të bëjnë më shumë zhurmë se shuplakat appeared first on Albinfo.",
+    "articleURI": "https://www.albinfo.ch/shuplaka-dhe-e-qeshura-e-rugoves/",
+    "sourceName": "Albinfo",
     "sourceLogo": "",
     "imageCredit": "",
-    "time": "31.12. · 16:22",
-    "image": "images/news/rss_656bee61119a9d.jpeg",
+    "time": "31.12. · 11:36",
+    "image": "images/news/rss_e21c987c2394b1.jpg",
     "webURI": "",
     "videoURI": ""
    }
@@ -254,7 +254,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiodecani.png",
    "stream": "https://mars.streamerr.co:8052/",
    "type": "Shoutcast",
-   "listenings": 199615,
+   "listenings": 199624,
    "weight": 80
   },
   {
@@ -276,7 +276,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiorainca.png",
    "stream": "https://radiocast.ch:8000/",
    "type": "Shoutcast",
-   "listenings": 76621,
+   "listenings": 76626,
    "weight": 97
   },
   {
@@ -287,7 +287,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiovushtriaNew.png",
    "stream": "http://65.108.124.70:7288/",
    "type": "Shoutcast",
-   "listenings": 10036,
+   "listenings": 10037,
    "weight": 107
   },
   {
@@ -298,7 +298,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radioilirida.png",
    "stream": "http://eu1.reliastream.com:8015/",
    "type": "Shoutcast",
-   "listenings": 102931,
+   "listenings": 102934,
    "weight": 130
   },
   {
@@ -309,7 +309,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiolyra.png",
    "stream": "https://live.radiostreaming.al:9986/",
    "type": "Shoutcast",
-   "listenings": 374651,
+   "listenings": 374658,
    "weight": 150
   },
   {
@@ -320,7 +320,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiokohanew.png",
    "stream": "https://radiokoha.radioca.st/",
    "type": "Shoutcast",
-   "listenings": 141070,
+   "listenings": 141072,
    "weight": 155
   },
   {
@@ -331,7 +331,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radioliria.png",
    "stream": "https://live.radiostreaming.al/9998/stream",
    "type": "Shoutcast",
-   "listenings": 132098,
+   "listenings": 132103,
    "weight": 170
   },
   {
@@ -342,7 +342,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radioantena.png",
    "stream": "https://s38.myradiostream.com:8598/",
    "type": "Shoutcast",
-   "listenings": 39333,
+   "listenings": 39334,
    "weight": 180
   },
   {
@@ -353,7 +353,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_albradioch.png",
    "stream": "https://ec6.yesstreaming.net:2180/stream",
    "type": "Icecast",
-   "listenings": 47284,
+   "listenings": 47291,
    "weight": 185
   },
   {
@@ -364,7 +364,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_albradioch.png",
    "stream": "https://ec6.yesstreaming.net:1610/stream",
    "type": "Icecast",
-   "listenings": 24091,
+   "listenings": 24092,
    "weight": 187
   },
   {
@@ -375,7 +375,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_ubtcampusradio.png",
    "stream": "https://radiostream.ubt-uni.net/live",
    "type": "Icecast",
-   "listenings": 35147,
+   "listenings": 35148,
    "weight": 200
   },
   {
@@ -573,7 +573,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiovicianapopullore.png",
    "stream": "http://radioviciana.org:8030/",
    "type": "Shoutcast",
-   "listenings": 96354,
+   "listenings": 96355,
    "weight": 420
   },
   {
@@ -606,7 +606,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiopeja.png",
    "stream": "http://ns5.albaservers.com:8020/",
    "type": "Shoutcast",
-   "listenings": 112874,
+   "listenings": 112875,
    "weight": 500
   },
   {
@@ -628,7 +628,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiostar.png",
    "stream": "https://radio.1dhe1.com:9400/",
    "type": "Shoutcast",
-   "listenings": 145979,
+   "listenings": 145981,
    "weight": 530
   },
   {
@@ -683,7 +683,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiofontana.png",
    "stream": "https://live.radiostreaming.al:8010/",
    "type": "Shoutcast",
-   "listenings": 857318,
+   "listenings": 857325,
    "weight": 575
   },
   {
@@ -793,7 +793,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radioemigranti.png",
    "stream": "http://www.radioemigranti.com:8000/radioauto48",
    "type": "Icecast",
-   "listenings": 202366,
+   "listenings": 202367,
    "weight": 690
   },
   {
@@ -837,7 +837,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiollapi.png",
    "stream": "https://radio.1dhe1.com:8555/",
    "type": "Shoutcast",
-   "listenings": 289760,
+   "listenings": 289762,
    "weight": 770
   },
   {
@@ -870,7 +870,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radio1.png",
    "stream": "https://ec6.yesstreaming.net:3430/stream",
    "type": "Icecast",
-   "listenings": 289005,
+   "listenings": 289007,
    "weight": 780
   },
   {
@@ -903,7 +903,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiokosovaelire.png",
    "stream": "https://stream.radiokosovaelire.com/radio",
    "type": "Icecast",
-   "listenings": 594092,
+   "listenings": 594093,
    "weight": 820
   },
   {
@@ -914,7 +914,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radioviciana.png",
    "stream": "http://radioviciana.org:8000/",
    "type": "Shoutcast",
-   "listenings": 446542,
+   "listenings": 446544,
    "weight": 830
   },
   {
@@ -936,7 +936,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiotradita.png",
    "stream": "https://onlineradio.cfd/listen/radiotradita/",
    "type": "Shoutcast",
-   "listenings": 64681,
+   "listenings": 64682,
    "weight": 856
   },
   {
@@ -947,7 +947,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiovixianafolklor.png",
    "stream": "http://radioviciana.org:8020/",
    "type": "Shoutcast",
-   "listenings": 365312,
+   "listenings": 365316,
    "weight": 870
   },
   {
@@ -958,7 +958,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_albafolk.png",
    "stream": "https://server.radioalba.eu:8443/folk",
    "type": "Icecast",
-   "listenings": 153771,
+   "listenings": 153776,
    "weight": 875
   },
   {
@@ -969,7 +969,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radioprishtina.png",
    "stream": "https://stream.radio.co/sbe73908d2/listen",
    "type": "Icecast",
-   "listenings": 150399,
+   "listenings": 150401,
    "weight": 890
   },
   {
@@ -991,7 +991,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radioshqipfm.png",
    "stream": "https://cp1.sednastream.com/proxy/radioshqip?mp=/stream/",
    "type": "Shoutcast",
-   "listenings": 249654,
+   "listenings": 249655,
    "weight": 920
   },
   {
@@ -1013,7 +1013,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_rtkradiokosova1.png",
    "stream": "http://82.114.72.2:8088/",
    "type": "Shoutcast",
-   "listenings": 849773,
+   "listenings": 849775,
    "weight": 950
   },
   {
@@ -1046,7 +1046,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_dukagjiniradio.png",
    "stream": "https://s2.voscast.com:8825/radiodukagjini",
    "type": "Icecast",
-   "listenings": 2325505,
+   "listenings": 2325521,
    "weight": 970
   },
   {
@@ -1057,7 +1057,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_aradio.png",
    "stream": "https://radio.itprishtina.com/aradio",
    "type": "Icecast",
-   "listenings": 138145,
+   "listenings": 138148,
    "weight": 980
   },
   {
@@ -1068,7 +1068,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_radiomergimi2023.png",
    "stream": "https://radio.radiomergimi.com/8114/;",
    "type": "Shoutcast",
-   "listenings": 3140950,
+   "listenings": 3140978,
    "weight": 990
   },
   {
@@ -1079,7 +1079,7 @@ window.SPIROWEB_DATA = {
    "logo": "images/radio/appradio_glamradio.png",
    "stream": "https://stream.glamradio.fm:8443/glamradio",
    "type": "Icecast",
-   "listenings": 153736,
+   "listenings": 153740,
    "weight": 1000
   },
   {
@@ -1366,62 +1366,32 @@ window.SPIROWEB_DATA = {
    "name": "Shqipëri",
    "feeds": [
     {
-     "name": "Vizion Plus",
-     "site": "https://www.vizionplus.tv/",
-     "items": [
-      {
-       "title": "Elbasan/ Mijëra banorë pa energji elektrike prej 4 orësh në zonën e Shpatit, rrezikojnë ta presin Vitin e Ri në errësirë",
-       "link": "https://www.vizionplus.tv/elbasan-mijera-banore-pa-energji-elektrike-prej-4-oresh-ne-zonen-e-shpatit-rrezikojne-ta-presin-vitin-e-ri-ne-erresire/"
-      },
-      {
-       "title": "Hita uron Vitin e Ri 2027: Mirënjohje për efektivët e Policisë! Apel për më shumë bashkëpunim me qytetarët",
-       "link": "https://www.vizionplus.tv/hita-uron-vitin-e-ri-2027-mirenjohje-per-efektivet-e-policise-apel-per-me-shume-bashkepunim-me-qytetaret/"
-      },
-      {
-       "title": "Bestytnitë e Vitit të Ri, nga 12 kokrrat e rrushit te monedhat në shtëpi, traditat që premtojnë fat dhe mbarësi",
-       "link": "https://www.vizionplus.tv/bestytnite-e-vitit-te-ri-nga-12-kokrrat-e-rrushit-te-monedhat-ne-shtepi-traditat-qe-premtojne-fat-dhe-mbaresi/"
-      },
-      {
-       "title": "Presidenti Begaj dekreton Naureda Llagamin gjyqtare të Gjykatës Kushtetuese",
-       "link": "https://www.vizionplus.tv/presidenti-begaj-dekreton-naureda-llagamin-gjyqtare-te-gjykates-kushtetuese/"
-      },
-      {
-       "title": "Kryepiskopi Joani uron Vitin e Ri: Të afrohemi më shumë me Perëndinë, të ndihmojmë njëri-tjetrin dhe të jetojmë me dashuri",
-       "link": "https://www.vizionplus.tv/kryepiskopi-joani-uron-vitin-e-ri-te-afrohemi-me-shume-me-perendine-te-ndihmojme-njeri-tjetrin-dhe-te-jetojme-me-dashuri/"
-      },
-      {
-       "title": "Ambasadorja e BE-së uron në shqip Vitin e Ri: 2027 mund të jetë viti i Shqipërisë",
-       "link": "https://www.vizionplus.tv/ambasadorja-e-be-se-uron-ne-shqip-vitin-e-ri-2027-mund-te-jete-viti-i-shqiperise/"
-      }
-     ]
-    },
-    {
      "name": "ABC News",
      "site": "http://abcnews.al/",
      "items": [
       {
-       "title": "Shkodër/ Dy persona qëllojnë me armë zjarri në ajër, tentojnë të ndalojnë makinën e 30-vjeçarit",
-       "link": "https://abcnews.al/shkoder-dy-persona-qellojne-me-arme-zjarri-ne-ajer-tentojne-te-ndalojne-makinen-e-30-vjecarit/"
+       "title": "VIDEO/ Shqipëria feston ardhjen e vitit 2027, atmosferë festive dhe fishekzjarre në qytetet e vendit",
+       "link": "https://abcnews.al/video-shqiperia-feston-ardhjen-e-vitit-2027-atmosfere-festive-dhe-fishekzjarre-ne-qytetet-e-vendit/"
       },
       {
-       "title": "Skënder Hita uron Vitin e Ri 2027: Mirënjohje për efektivët. Kryepolici thirrje për më shumë bashkëpunim me qytetarët",
-       "link": "https://abcnews.al/skender-hita-uron-vitin-e-ri-2027-mirenjohje-per-efektivet-kryepolici-thirrje-per-me-shume-bashkepunim-me-qytetaret/"
+       "title": "Fëmijët e parë të 2027/ Tre djem lindin në dy maternitetet e Tiranës",
+       "link": "https://abcnews.al/femijet-e-pare-te-2027-tre-djem-lindin-ne-dy-maternitetet-e-tiranes/"
       },
       {
-       "title": "Aksident i dyfishtë pranë Fushë-Kuqes, dy persona të plagosur",
-       "link": "https://abcnews.al/aksident-i-dyfishte-prane-fushe-kuqes-dy-persona-te-plagosur/"
+       "title": "Viti i Ri troket në Shqipëri! ABC NEWS uron: GËZUAR 2027!",
+       "link": "https://abcnews.al/viti-i-ri-troket-ne-shqiperi-abc-news-uron-gezuar-2027/"
       },
       {
-       "title": "Naureda Llagami, anëtare e Kushtetueses/ Presidenti dekreton pasuesen e Sonila Bejtjës",
-       "link": "https://abcnews.al/naureda-llagami-anetare-e-kushtetueses-presidenti-dekreton-pasuesen-e-sonila-bejtjes/"
+       "title": "Kujdes me ushqimin dhe alkoolin/ Toksikologia Xhufi: Sa më pak pije me nivel të lartë sheqeri",
+       "link": "https://abcnews.al/kujdes-me-ushqimin-dhe-alkoolin-toksikologia-xhufi-sa-me-pak-pije-me-nivel-te-larte-sheqeri/"
       },
       {
-       "title": "Në janar ulen çmimet e ushqimeve/ Qeveria miraton listën me 54 produkte, ulet TVSH në 6 për qind",
-       "link": "https://abcnews.al/ne-janar-ulen-cmimet-e-ushqimeve-qeveria-miraton-listen-me-54-produkte-ulet-tvsh-ne-per-qind/"
+       "title": "Policia Rrugore në gatishmëri për natën e Vitit të Ri, Hunda: Kontrolle dhe teste alkooli për drejtuesit e mjeteve",
+       "link": "https://abcnews.al/policia-rrugore-ne-gatishmeri-per-naten-e-vitit-te-ri-hunda-kontrolle-dhe-teste-alkooli-per-drejtuesit-e-mjeteve/"
       },
       {
-       "title": "U kërkua për gjashtë ditë nga Policia dhe RENEA, 71-vjeçari gjendet i pajetë në Vjosë",
-       "link": "https://abcnews.al/u-kerkua-per-gjashte-dite-nga-policia-dhe-renea-71-vjecari-gjendet-i-pajete-ne-vjose/"
+       "title": "Urgjencat, të hapura për festat/ Brataj: Jemi në gatishmëri, është shtuar personeli mjekësor",
+       "link": "https://abcnews.al/urgjencat-te-hapura-per-festat-brataj-jemi-ne-gatishmeri-eshte-shtuar-personeli-mjekesor/"
       }
      ]
     }
@@ -1466,28 +1436,28 @@ window.SPIROWEB_DATA = {
      "site": "https://tv21.tv/",
      "items": [
       {
-       "title": "Qytetarët mbushin rrugët e Tetovës /VIDEO",
-       "link": "https://tv21.tv/qytetaret-mbushin-rruget-e-tetoves-video/"
+       "title": "Në ora 00:01 erdhi në jetë Alina, foshnja e parë për vitin 2027 në Spitalin e Çairit",
+       "link": "https://tv21.tv/ne-ora-0001-erdhi-ne-jete-alina-foshnja-e-pare-per-vitin-2027-ne-spitalin-e-cairit/"
       },
       {
-       "title": "Komunikacioni pa pengesa, në disa vende rrugët janë të lagështa",
-       "link": "https://tv21.tv/komunikacioni-pa-pengesa-ne-disa-vende-rruget-jane-te-lageshta/"
+       "title": "Tri foshnjat e para të vitit 2027 në Shqipëri, Rama publikon emrat e tyre",
+       "link": "https://tv21.tv/tri-foshnjat-e-para-te-vitit-2027-ne-shqiperi-rama-publikon-emrat-e-tyre/"
       },
       {
-       "title": "Tetovari voziti me 184 km/h në autostradën Gostivar–Tetovë, policia ia konfiskon veturën",
-       "link": "https://tv21.tv/tetovari-voziti-me-184-km-h-ne-autostraden-gostivar-tetove-policia-ia-konfiskon-veturen/"
+       "title": "Maqedonia e Veriut e priti vitin 2027, qytetarët shënuan ndërrimin e motmoteve",
+       "link": "https://tv21.tv/maqedonia-e-veriut-e-priti-vitin-2027-qytetaret-shenuan-nderrimin-e-motmoteve/"
       },
       {
-       "title": "Urime nga krerët e shtetit për Vitin e Ri 2027! Urojnë shëndet, paqe, mirëqenie dhe një të ardhme më të mirë për shtetin",
-       "link": "https://tv21.tv/urime-nga-kreret-e-shtetit-per-vitin-e-ri-2027-urojne-shendet-paqe-mireqenie-dhe-nje-te-ardhme-me-te-mire-per-shtetin/"
+       "title": "“Edhe në këtë natë festive, pranë jush dhe në shërbim të jetës” – thonë nga Urgjenca e Tetovës",
+       "link": "https://tv21.tv/edhe-ne-kete-nate-festive-prane-jush-dhe-ne-sherbim-te-jetes-thone-nga-urgjenca-e-tetoves/"
       },
       {
-       "title": "Ohri në atmosferë festive! Rezervimet arrijnë deri në 80 për qind",
-       "link": "https://tv21.tv/ohri-ne-atmosfere-festive-rezervimet-arrijne-deri-ne-80-per-qind/"
+       "title": "Zjarrfikësit në krye të detyrës: Jemi gjithmonë aty ku ka nevojë",
+       "link": "https://tv21.tv/zjarrfikesit-ne-krye-te-detyres-jemi-gjithmone-aty-ku-ka-nevoje/"
       },
       {
-       "title": "Atmosferë festive në sheshin “Maqedonia”! Qytetarët me shpresa për një vit më të mirë",
-       "link": "https://tv21.tv/atmosfere-festive-ne-sheshin-maqedonia-qytetaret-me-shpresa-per-nje-vit-me-te-mire/"
+       "title": "Agim Islami nga burgu: I 19-ti vit i ri larg shtëpisë, larg përqafimit të nënës",
+       "link": "https://tv21.tv/agim-islami-nga-burgu-i-19-ti-vit-i-ri-larg-shtepise-larg-perqafimit-te-nenes/"
       }
      ]
     }
@@ -1757,932 +1727,932 @@ window.SPIROWEB_DATA = {
  "weather": {
   "42.6629,21.1655": {
    "current": {
-    "time": "2026-12-31T23:15",
+    "time": "2027-01-01T04:00",
     "interval": 900,
-    "temperature_2m": 5.3,
-    "relative_humidity_2m": 75,
-    "apparent_temperature": 2.6,
+    "temperature_2m": 5.5,
+    "relative_humidity_2m": 78,
+    "apparent_temperature": 2.7,
     "is_day": 0,
     "weather_code": 3,
-    "wind_speed_10m": 5.4
+    "wind_speed_10m": 7.2
    },
    "daily": {
     "time": [
-     "2026-12-31",
      "2027-01-01",
      "2027-01-02",
      "2027-01-03",
-     "2027-01-04"
+     "2027-01-04",
+     "2027-01-05"
     ],
     "weather_code": [
-     3,
      61,
      3,
      61,
-     73
+     73,
+     3
     ],
     "temperature_2m_max": [
-     9.8,
-     9.8,
+     9.9,
      11.2,
      10.1,
-     5.9
+     5.9,
+     1.1
     ],
     "temperature_2m_min": [
-     0.0,
-     3.3,
-     3.3,
+     3.6,
+     3.4,
      5.5,
-     -2.3
+     -2.3,
+     -6.8
     ],
     "precipitation_probability_max": [
-     0,
      80,
      0,
      45,
-     66
+     66,
+     45
     ]
    }
   },
   "42.2139,20.7397": {
    "current": {
-    "time": "2026-12-31T23:15",
+    "time": "2027-01-01T04:00",
     "interval": 900,
-    "temperature_2m": 5.9,
-    "relative_humidity_2m": 84,
-    "apparent_temperature": 3.7,
+    "temperature_2m": 5.7,
+    "relative_humidity_2m": 83,
+    "apparent_temperature": 3.4,
     "is_day": 0,
-    "weather_code": 3,
-    "wind_speed_10m": 4.2
+    "weather_code": 2,
+    "wind_speed_10m": 5.1
    },
    "daily": {
     "time": [
-     "2026-12-31",
      "2027-01-01",
      "2027-01-02",
      "2027-01-03",
-     "2027-01-04"
+     "2027-01-04",
+     "2027-01-05"
     ],
     "weather_code": [
-     3,
      61,
      3,
      61,
-     63
+     63,
+     3
     ],
     "temperature_2m_max": [
-     11.2,
-     14.3,
+     14.0,
      12.6,
      12.0,
-     5.8
+     5.8,
+     4.2
     ],
     "temperature_2m_min": [
-     2.3,
-     4.4,
-     4.4,
+     4.1,
      4.3,
-     1.2
+     4.3,
+     1.2,
+     -0.4
     ],
     "precipitation_probability_max": [
-     5,
      98,
      0,
      80,
-     83
+     83,
+     55
     ]
    }
   },
   "42.6593,20.2887": {
    "current": {
-    "time": "2026-12-31T23:15",
+    "time": "2027-01-01T04:00",
     "interval": 900,
-    "temperature_2m": 6.0,
+    "temperature_2m": 6.3,
     "relative_humidity_2m": 91,
-    "apparent_temperature": 3.8,
+    "apparent_temperature": 4.3,
     "is_day": 0,
     "weather_code": 3,
-    "wind_speed_10m": 6.2
+    "wind_speed_10m": 5.2
    },
    "daily": {
     "time": [
-     "2026-12-31",
      "2027-01-01",
      "2027-01-02",
      "2027-01-03",
-     "2027-01-04"
+     "2027-01-04",
+     "2027-01-05"
     ],
     "weather_code": [
-     3,
-     80,
      61,
      61,
-     61
+     61,
+     61,
+     3
     ],
     "temperature_2m_max": [
-     6.7,
-     11.1,
+     11.4,
      8.2,
      10.7,
-     5.7
+     5.7,
+     4.0
     ],
     "temperature_2m_min": [
-     1.3,
      2.9,
-     2.5,
+     2.2,
      5.3,
-     1.0
+     1.0,
+     -0.3
     ],
     "precipitation_probability_max": [
-     8,
      85,
      89,
      100,
-     85
+     85,
+     52
     ]
    }
   },
   "42.3803,20.4308": {
    "current": {
-    "time": "2026-12-31T23:15",
+    "time": "2027-01-01T04:00",
     "interval": 900,
-    "temperature_2m": 11.2,
-    "relative_humidity_2m": 73,
-    "apparent_temperature": 8.7,
+    "temperature_2m": 12.0,
+    "relative_humidity_2m": 71,
+    "apparent_temperature": 9.2,
     "is_day": 0,
-    "weather_code": 61,
-    "wind_speed_10m": 11.2
+    "weather_code": 3,
+    "wind_speed_10m": 14.0
    },
    "daily": {
     "time": [
-     "2026-12-31",
      "2027-01-01",
      "2027-01-02",
      "2027-01-03",
-     "2027-01-04"
+     "2027-01-04",
+     "2027-01-05"
     ],
     "weather_code": [
      61,
      61,
-     61,
      63,
-     61
+     61,
+     45
     ],
     "temperature_2m_max": [
-     12.8,
-     13.9,
+     14.2,
      12.0,
      12.4,
-     6.6
+     6.6,
+     5.1
     ],
     "temperature_2m_min": [
-     9.3,
      8.5,
-     8.9,
+     8.7,
      6.6,
-     1.0
+     1.0,
+     0.1
     ],
     "precipitation_probability_max": [
-     45,
      65,
      38,
      93,
-     81
+     81,
+     45
     ]
    }
   },
   "42.8914,20.866": {
    "current": {
-    "time": "2026-12-31T23:15",
+    "time": "2027-01-01T04:00",
     "interval": 900,
-    "temperature_2m": 8.6,
-    "relative_humidity_2m": 78,
-    "apparent_temperature": 6.0,
+    "temperature_2m": 6.1,
+    "relative_humidity_2m": 83,
+    "apparent_temperature": 3.5,
     "is_day": 0,
     "weather_code": 3,
-    "wind_speed_10m": 9.6
+    "wind_speed_10m": 8.0
    },
    "daily": {
     "time": [
-     "2026-12-31",
      "2027-01-01",
      "2027-01-02",
      "2027-01-03",
-     "2027-01-04"
+     "2027-01-04",
+     "2027-01-05"
     ],
     "weather_code": [
-     3,
      80,
      3,
      61,
-     71
+     71,
+     3
     ],
     "temperature_2m_max": [
-     9.3,
-     9.3,
+     9.1,
      10.3,
      10.2,
-     5.7
+     5.7,
+     2.9
     ],
     "temperature_2m_min": [
-     0.3,
      5.6,
-     5.4,
+     5.3,
      5.7,
-     0.2
+     0.2,
+     -1.3
     ],
     "precipitation_probability_max": [
-     0,
      88,
      15,
      84,
-     76
+     76,
+     41
     ]
    }
   },
   "42.3702,21.1553": {
    "current": {
-    "time": "2026-12-31T23:15",
+    "time": "2027-01-01T04:00",
     "interval": 900,
-    "temperature_2m": 3.4,
-    "relative_humidity_2m": 82,
-    "apparent_temperature": 0.6,
+    "temperature_2m": 3.9,
+    "relative_humidity_2m": 83,
+    "apparent_temperature": 1.3,
     "is_day": 0,
     "weather_code": 3,
-    "wind_speed_10m": 5.5
+    "wind_speed_10m": 4.8
    },
    "daily": {
     "time": [
-     "2026-12-31",
      "2027-01-01",
      "2027-01-02",
      "2027-01-03",
-     "2027-01-04"
+     "2027-01-04",
+     "2027-01-05"
     ],
     "weather_code": [
-     3,
      61,
      3,
      61,
-     73
+     73,
+     85
     ],
     "temperature_2m_max": [
-     7.5,
-     9.2,
+     9.5,
      10.1,
      10.3,
-     5.6
+     5.6,
+     0.9
     ],
     "temperature_2m_min": [
-     -0.1,
-     1.9,
-     1.1,
+     1.7,
+     1.0,
      3.0,
-     -1.1
+     -1.1,
+     -3.6
     ],
     "precipitation_probability_max": [
-     3,
      88,
      0,
      74,
-     85
+     85,
+     51
     ]
    }
   },
   "42.4635,21.4694": {
    "current": {
-    "time": "2026-12-31T23:15",
+    "time": "2027-01-01T04:00",
     "interval": 900,
-    "temperature_2m": 1.3,
+    "temperature_2m": 2.0,
     "relative_humidity_2m": 92,
-    "apparent_temperature": -1.4,
+    "apparent_temperature": -0.7,
     "is_day": 0,
     "weather_code": 3,
-    "wind_speed_10m": 4.7
+    "wind_speed_10m": 5.2
    },
    "daily": {
     "time": [
-     "2026-12-31",
      "2027-01-01",
      "2027-01-02",
      "2027-01-03",
-     "2027-01-04"
+     "2027-01-04",
+     "2027-01-05"
     ],
     "weather_code": [
-     45,
      80,
      45,
      61,
-     73
+     73,
+     45
     ],
     "temperature_2m_max": [
-     8.3,
-     10.2,
+     10.0,
      10.2,
      11.2,
-     5.9
+     5.9,
+     1.6
     ],
     "temperature_2m_min": [
-     -3.2,
-     0.9,
+     1.3,
      0.3,
      4.0,
-     -3.4
+     -3.4,
+     -7.2
     ],
     "precipitation_probability_max": [
-     0,
      78,
      3,
      48,
-     79
+     79,
+     58
     ]
    }
   },
   "41.3275,19.8187": {
    "current": {
-    "time": "2026-12-31T23:15",
+    "time": "2027-01-01T04:00",
     "interval": 900,
-    "temperature_2m": 11.3,
-    "relative_humidity_2m": 78,
-    "apparent_temperature": 9.4,
+    "temperature_2m": 11.8,
+    "relative_humidity_2m": 80,
+    "apparent_temperature": 10.3,
     "is_day": 0,
     "weather_code": 3,
-    "wind_speed_10m": 9.0
+    "wind_speed_10m": 8.1
    },
    "daily": {
     "time": [
-     "2026-12-31",
      "2027-01-01",
      "2027-01-02",
      "2027-01-03",
-     "2027-01-04"
+     "2027-01-04",
+     "2027-01-05"
     ],
     "weather_code": [
-     3,
      80,
      3,
      63,
-     63
+     63,
+     1
     ],
     "temperature_2m_max": [
-     13.2,
-     13.1,
+     13.5,
      14.5,
      12.7,
-     8.6
+     8.6,
+     9.9
     ],
     "temperature_2m_min": [
-     3.4,
-     7.3,
+     7.0,
      7.6,
      8.6,
-     4.5
+     4.5,
+     0.0
     ],
     "precipitation_probability_max": [
-     8,
      100,
      8,
      98,
-     96
+     96,
+     22
     ]
    }
   },
   "41.3246,19.4565": {
    "current": {
-    "time": "2026-12-31T23:15",
+    "time": "2027-01-01T04:00",
     "interval": 900,
-    "temperature_2m": 12.1,
-    "relative_humidity_2m": 75,
-    "apparent_temperature": 9.9,
+    "temperature_2m": 13.1,
+    "relative_humidity_2m": 77,
+    "apparent_temperature": 10.8,
     "is_day": 0,
     "weather_code": 3,
-    "wind_speed_10m": 11.3
+    "wind_speed_10m": 14.7
    },
    "daily": {
     "time": [
-     "2026-12-31",
      "2027-01-01",
      "2027-01-02",
      "2027-01-03",
-     "2027-01-04"
+     "2027-01-04",
+     "2027-01-05"
     ],
     "weather_code": [
-     3,
      80,
      3,
      80,
-     80
+     80,
+     3
     ],
     "temperature_2m_max": [
-     13.9,
      14.6,
      15.2,
      14.0,
-     9.4
+     9.4,
+     10.8
     ],
     "temperature_2m_min": [
-     6.0,
-     10.6,
+     9.7,
      9.8,
      9.4,
-     7.2
+     7.2,
+     2.5
     ],
     "precipitation_probability_max": [
-     8,
      100,
      10,
      96,
-     95
+     95,
+     27
     ]
    }
   },
   "40.4667,19.4897": {
    "current": {
-    "time": "2026-12-31T23:15",
+    "time": "2027-01-01T04:00",
     "interval": 900,
-    "temperature_2m": 13.7,
-    "relative_humidity_2m": 82,
-    "apparent_temperature": 12.9,
+    "temperature_2m": 15.1,
+    "relative_humidity_2m": 76,
+    "apparent_temperature": 13.7,
     "is_day": 0,
     "weather_code": 3,
-    "wind_speed_10m": 7.6
+    "wind_speed_10m": 11.8
    },
    "daily": {
     "time": [
-     "2026-12-31",
      "2027-01-01",
      "2027-01-02",
      "2027-01-03",
-     "2027-01-04"
+     "2027-01-04",
+     "2027-01-05"
     ],
     "weather_code": [
-     3,
-     80,
+     61,
      3,
      63,
-     95
+     95,
+     3
     ],
     "temperature_2m_max": [
-     16.4,
-     16.5,
+     16.8,
      16.8,
      15.1,
-     10.6
+     10.6,
+     10.8
     ],
     "temperature_2m_min": [
-     8.2,
+     10.8,
+     10.2,
      10.6,
-     10.0,
-     10.6,
-     5.3
+     5.3,
+     4.5
     ],
     "precipitation_probability_max": [
-     5,
      98,
      3,
      100,
-     99
+     99,
+     40
     ]
    }
   },
   "42.0683,19.5126": {
    "current": {
-    "time": "2026-12-31T23:15",
+    "time": "2027-01-01T04:00",
     "interval": 900,
-    "temperature_2m": 10.6,
-    "relative_humidity_2m": 88,
-    "apparent_temperature": 9.3,
+    "temperature_2m": 11.7,
+    "relative_humidity_2m": 90,
+    "apparent_temperature": 10.4,
     "is_day": 0,
-    "weather_code": 61,
-    "wind_speed_10m": 6.4
+    "weather_code": 80,
+    "wind_speed_10m": 8.9
    },
    "daily": {
     "time": [
-     "2026-12-31",
      "2027-01-01",
      "2027-01-02",
      "2027-01-03",
-     "2027-01-04"
+     "2027-01-04",
+     "2027-01-05"
     ],
     "weather_code": [
      80,
-     95,
      80,
      80,
-     61
+     61,
+     3
     ],
     "temperature_2m_max": [
-     13.3,
-     13.8,
+     14.0,
      14.1,
      13.2,
-     7.9
+     7.9,
+     9.4
     ],
     "temperature_2m_min": [
-     6.9,
-     8.3,
+     8.2,
      8.3,
      7.9,
-     3.3
+     3.3,
+     1.3
     ],
     "precipitation_probability_max": [
-     88,
      100,
      85,
      100,
-     93
+     93,
+     32
     ]
    }
   },
   "41.1125,20.0822": {
    "current": {
-    "time": "2026-12-31T23:15",
+    "time": "2027-01-01T04:00",
     "interval": 900,
     "temperature_2m": 9.5,
-    "relative_humidity_2m": 79,
-    "apparent_temperature": 7.5,
+    "relative_humidity_2m": 85,
+    "apparent_temperature": 7.9,
     "is_day": 0,
     "weather_code": 3,
-    "wind_speed_10m": 6.4
+    "wind_speed_10m": 5.2
    },
    "daily": {
     "time": [
-     "2026-12-31",
      "2027-01-01",
      "2027-01-02",
      "2027-01-03",
-     "2027-01-04"
+     "2027-01-04",
+     "2027-01-05"
     ],
     "weather_code": [
-     3,
      80,
      3,
      63,
-     80
+     80,
+     1
     ],
     "temperature_2m_max": [
-     12.7,
-     11.6,
+     12.3,
      14.8,
      11.0,
-     9.1
+     9.1,
+     11.3
     ],
     "temperature_2m_min": [
-     3.6,
-     7.3,
+     7.4,
      6.0,
      7.7,
-     4.5
+     4.5,
+     1.5
     ],
     "precipitation_probability_max": [
-     15,
      100,
      15,
      99,
-     99
+     99,
+     31
     ]
    }
   },
   "40.6186,20.7808": {
    "current": {
-    "time": "2026-12-31T23:15",
+    "time": "2027-01-01T04:00",
     "interval": 900,
-    "temperature_2m": 5.3,
+    "temperature_2m": 6.1,
     "relative_humidity_2m": 88,
-    "apparent_temperature": 2.9,
+    "apparent_temperature": 3.9,
     "is_day": 0,
     "weather_code": 3,
-    "wind_speed_10m": 5.7
+    "wind_speed_10m": 5.6
    },
    "daily": {
     "time": [
-     "2026-12-31",
      "2027-01-01",
      "2027-01-02",
      "2027-01-03",
-     "2027-01-04"
+     "2027-01-04",
+     "2027-01-05"
     ],
     "weather_code": [
-     3,
      61,
      3,
      61,
-     61
+     61,
+     3
     ],
     "temperature_2m_max": [
-     9.4,
-     11.0,
+     10.8,
      9.3,
      9.8,
-     5.5
+     5.5,
+     4.4
     ],
     "temperature_2m_min": [
-     -1.9,
-     3.4,
+     3.3,
      1.9,
      5.1,
-     0.1
+     0.1,
+     -1.9
     ],
     "precipitation_probability_max": [
-     3,
      100,
      0,
      95,
-     96
+     96,
+     30
     ]
    }
   },
   "41.9981,21.4254": {
    "current": {
-    "time": "2026-12-31T23:15",
+    "time": "2027-01-01T04:00",
     "interval": 900,
-    "temperature_2m": 2.0,
-    "relative_humidity_2m": 87,
-    "apparent_temperature": -0.4,
+    "temperature_2m": 0.9,
+    "relative_humidity_2m": 92,
+    "apparent_temperature": -1.8,
     "is_day": 0,
     "weather_code": 3,
-    "wind_speed_10m": 2.3
+    "wind_speed_10m": 3.7
    },
    "daily": {
     "time": [
-     "2026-12-31",
      "2027-01-01",
      "2027-01-02",
      "2027-01-03",
-     "2027-01-04"
+     "2027-01-04",
+     "2027-01-05"
     ],
     "weather_code": [
-     45,
      61,
      45,
      61,
-     63
+     63,
+     45
     ],
     "temperature_2m_max": [
-     3.5,
-     9.5,
+     8.9,
      9.8,
      11.0,
-     7.7
+     7.7,
+     5.9
     ],
     "temperature_2m_min": [
-     -0.7,
      0.5,
-     1.1,
+     0.9,
      3.2,
-     0.3
+     0.3,
+     -2.2
     ],
     "precipitation_probability_max": [
-     0,
      20,
      0,
      63,
-     80
+     80,
+     48
     ]
    }
   },
   "41.9987,20.9714": {
    "current": {
-    "time": "2026-12-31T23:15",
+    "time": "2027-01-01T04:00",
     "interval": 900,
-    "temperature_2m": 0.6,
-    "relative_humidity_2m": 92,
-    "apparent_temperature": -2.1,
+    "temperature_2m": 1.0,
+    "relative_humidity_2m": 95,
+    "apparent_temperature": -1.5,
     "is_day": 0,
-    "weather_code": 2,
-    "wind_speed_10m": 3.4
+    "weather_code": 3,
+    "wind_speed_10m": 3.3
    },
    "daily": {
     "time": [
-     "2026-12-31",
      "2027-01-01",
      "2027-01-02",
      "2027-01-03",
-     "2027-01-04"
+     "2027-01-04",
+     "2027-01-05"
     ],
     "weather_code": [
-     45,
      61,
      3,
      61,
-     61
+     61,
+     2
     ],
     "temperature_2m_max": [
-     7.7,
-     9.9,
+     9.4,
      12.0,
      9.3,
-     5.9
+     5.9,
+     4.6
     ],
     "temperature_2m_min": [
-     -3.5,
-     1.0,
+     0.7,
      1.3,
      1.4,
-     -0.3
+     -0.3,
+     -2.1
     ],
     "precipitation_probability_max": [
-     0,
      98,
      5,
      96,
-     91
+     91,
+     57
     ]
    }
   },
   "41.7961,20.9082": {
    "current": {
-    "time": "2026-12-31T23:15",
+    "time": "2027-01-01T04:00",
     "interval": 900,
-    "temperature_2m": 4.4,
-    "relative_humidity_2m": 85,
-    "apparent_temperature": 2.0,
+    "temperature_2m": 3.2,
+    "relative_humidity_2m": 91,
+    "apparent_temperature": 0.9,
     "is_day": 0,
     "weather_code": 3,
-    "wind_speed_10m": 4.3
+    "wind_speed_10m": 4.0
    },
    "daily": {
     "time": [
-     "2026-12-31",
      "2027-01-01",
      "2027-01-02",
      "2027-01-03",
-     "2027-01-04"
+     "2027-01-04",
+     "2027-01-05"
     ],
     "weather_code": [
-     45,
      61,
      3,
      61,
-     61
+     61,
+     3
     ],
     "temperature_2m_max": [
-     5.9,
-     9.1,
+     8.4,
      11.8,
      9.9,
-     7.0
+     7.0,
+     4.3
     ],
     "temperature_2m_min": [
-     -1.6,
-     1.9,
-     5.9,
+     1.7,
+     5.8,
      5.5,
-     -0.1
+     -0.1,
+     -0.6
     ],
     "precipitation_probability_max": [
-     13,
      98,
      10,
      94,
-     86
+     86,
+     53
     ]
    }
   },
   "41.5244,20.5242": {
    "current": {
-    "time": "2026-12-31T23:15",
+    "time": "2027-01-01T04:00",
     "interval": 900,
-    "temperature_2m": 7.5,
-    "relative_humidity_2m": 82,
-    "apparent_temperature": 5.3,
+    "temperature_2m": 8.6,
+    "relative_humidity_2m": 79,
+    "apparent_temperature": 6.4,
     "is_day": 0,
     "weather_code": 3,
-    "wind_speed_10m": 6.7
+    "wind_speed_10m": 7.4
    },
    "daily": {
     "time": [
-     "2026-12-31",
      "2027-01-01",
      "2027-01-02",
      "2027-01-03",
-     "2027-01-04"
+     "2027-01-04",
+     "2027-01-05"
     ],
     "weather_code": [
-     61,
-     61,
+     80,
      3,
      63,
-     61
+     61,
+     3
     ],
     "temperature_2m_max": [
-     7.7,
      11.6,
      10.4,
      9.9,
-     5.2
+     5.2,
+     5.1
     ],
     "temperature_2m_min": [
-     0.2,
-     2.9,
      2.8,
+     2.7,
      5.2,
-     1.8
+     1.8,
+     0.5
     ],
     "precipitation_probability_max": [
-     20,
      100,
      3,
      99,
-     94
+     94,
+     48
     ]
    }
   },
   "41.1778,20.6783": {
    "current": {
-    "time": "2026-12-31T23:15",
+    "time": "2027-01-01T04:00",
     "interval": 900,
-    "temperature_2m": 8.1,
-    "relative_humidity_2m": 82,
-    "apparent_temperature": 6.7,
+    "temperature_2m": 6.3,
+    "relative_humidity_2m": 96,
+    "apparent_temperature": 4.7,
     "is_day": 0,
-    "weather_code": 3,
-    "wind_speed_10m": 1.5
+    "weather_code": 61,
+    "wind_speed_10m": 3.7
    },
    "daily": {
     "time": [
-     "2026-12-31",
      "2027-01-01",
      "2027-01-02",
      "2027-01-03",
-     "2027-01-04"
+     "2027-01-04",
+     "2027-01-05"
     ],
     "weather_code": [
-     45,
      61,
      3,
      61,
-     61
+     61,
+     3
     ],
     "temperature_2m_max": [
-     9.7,
-     11.9,
+     11.8,
      10.7,
      10.9,
-     7.4
+     7.4,
+     5.1
     ],
     "temperature_2m_min": [
-     0.1,
-     5.8,
+     6.0,
      5.7,
      7.4,
-     2.8
+     2.8,
+     1.7
     ],
     "precipitation_probability_max": [
-     23,
      100,
      3,
      95,
-     95
+     95,
+     34
     ]
    }
   },
   "41.0297,21.3292": {
    "current": {
-    "time": "2026-12-31T23:15",
+    "time": "2027-01-01T04:00",
     "interval": 900,
     "temperature_2m": 4.7,
-    "relative_humidity_2m": 72,
-    "apparent_temperature": 2.1,
+    "relative_humidity_2m": 77,
+    "apparent_temperature": 2.2,
     "is_day": 0,
     "weather_code": 3,
-    "wind_speed_10m": 3.5
+    "wind_speed_10m": 3.2
    },
    "daily": {
     "time": [
-     "2026-12-31",
      "2027-01-01",
      "2027-01-02",
      "2027-01-03",
-     "2027-01-04"
+     "2027-01-04",
+     "2027-01-05"
     ],
     "weather_code": [
-     3,
      61,
      3,
      61,
-     61
+     61,
+     3
     ],
     "temperature_2m_max": [
-     7.8,
      13.4,
      10.5,
      11.8,
-     8.0
+     8.0,
+     4.7
     ],
     "temperature_2m_min": [
-     0.5,
-     3.9,
+     3.5,
      1.9,
      3.6,
-     0.6
+     0.6,
+     0.2
     ],
     "precipitation_probability_max": [
-     0,
      90,
      0,
      83,
-     87
+     87,
+     55
     ]
    }
   }
